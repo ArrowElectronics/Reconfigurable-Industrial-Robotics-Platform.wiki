@@ -48,7 +48,7 @@ The following resources are available for developers creating reference designs 
 * [FMC Card Reference Design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/FMC-Card-Reference-Design)
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-schematics)
-* [Connector Pinout](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-fmc-pinout)
+* [Connector Pinout](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-Connector-pinout)
 * [MitySom-5CSX Resources](https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki)
 
 ## Reference Designs
