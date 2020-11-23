@@ -2,7 +2,7 @@
 
 This board has four (4) LPC FMC Connectors.
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/lpc_fmc_1.png" width="300">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/lpc_fmc_1.png" width="700">
 
 <br><br>
 ## FMC #1 Pinout
