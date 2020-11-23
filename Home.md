@@ -1,8 +1,8 @@
 # Reconfigurable Industrial Robotics Platform
 
-# Arrow DataStorm DAQ Development Platform featuring technology from Analog Devices&reg; & Intel&reg;
+# Arrow Reconfigurable Industrial Robotics Development Platform featuring technology from Critical Link&reg;, Analog Devices&reg; & Intel&reg;
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_1.png" width="900" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL.png" width="900" />
 
 
 # Table of Contents
@@ -12,35 +12,32 @@
 4. [Terms of Use](#terms-of-use)
 
 ## Introduction
-The Trenz Electronic TE0022-02 is a SoC board based on Intel Cyclone V FPGA, an ethernet PHY, 1 GB DDR3 SDRAM per HPS and FPGA and one 32 MB Quad SPI Flash memory for configuration and operation per HPS and FPGA, and powerful switching-mode power supplies for all on-board voltages.
+The Critical Link Connected Motion and Robotics (CMR) Development Kit is based on MitySoM System on Module with an Intel Cyclone V SoC on-board. It contains an ethernet PHY capable of 1Gb speeds, HDMI transmitter, SD Card connector, Push Buttons, LED's, micro-USB Console port, and powerful switching-mode power supplies for all on-board voltages.
 
 ### Key Features
 
-#### __SoC FPGA__
-- Intel Cyclone&reg; V (5CSEMA5F31C8N)
+#### __MitySom__
+- Intel Cyclone&reg; V (800MHz Dual Core ARM&reg; Cortex-A9&reg;, 85KLE fabric, 1024MB SRAM)
 - Package: FBGA 896 pins
 - Speed Grade: 8
 - Temperature: Commercial (Tj = 0 °C to 85 °C)
-#### __Memory/Storage__
 - 1 GB DDR3 SDRAM for HPS
 - 1 GB DDR3 SDRAM for FPGA
-- 32 MB SPI for HPS
-- 32 MB SPI for FPGA
+- 32 MB QSPI for HPS
+
 #### __On Board__
 - up to 7 x SMA Connector
-- Temperature Sensor
-- Intel MAX&reg;10 for board management
-#### __Interfaces__
-- LPC FMC Connector
-- 4 x PMOD Connector
+- Analog Devices AD7415ARTZ I2C Temperature Sensor
+- Analog Devices ADV7511W HDMI Transmitter with Connector
+- Analog Devices ADIN1300BCPZ Industrial Ethernet PHY with RJ45+Mag Connector
+- 4x LPC FMC Connector
+- 1x PMOD Connector
+- 4x push buttons
+- 8x LED's
 - JTAG 
-- UART via micro USB B Connector (for FPGA)
-- UART via micro USB B Connector (for HPS)
-- 4 x USB 2.0 Host
-- Ethernet via RJ45 Connector
-- SD Card
-- HDMI output
-#### __Power__
+- UART via micro USB B Connector
+- 2-port USB 2.0 HUB
+- microSD Card Connector
 - 12 V Input supply voltage
 
 ## Developer Resources
