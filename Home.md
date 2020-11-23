@@ -54,7 +54,7 @@ The following resources are available for developers creating reference designs 
 ## Reference Designs
 The following platforms are available
 
-* [CMR Reference Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-Reference-Platform)
+* [Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-Reference-Platform)
 
   
 <br>  
