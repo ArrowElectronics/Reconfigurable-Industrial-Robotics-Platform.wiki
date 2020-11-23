@@ -46,7 +46,7 @@ The following resources are available for developers creating reference designs 
 
 * [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))
 * [FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)
-* [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-block-diagrams)
+* [Board Block Diagrams](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-schematics)
 * [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-fmc-pinout)
 * [TEI0022 Resources](https://wiki.trenz-electronic.de/display/PD/TEI0022)
