@@ -93,6 +93,11 @@ This board has four (4) LPC FMC Connectors.
 |J5-G39|VADJ|Vselect||||J5-H39|GND|GND|||
 |J5-G40|GND|GND||||J5-H40|VADJ|Vselect|||
 
+<br><br>
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/lpc_fmc_2.png" width="700">
+<br><br>
+
 ## FMC #2 Pinout
 
 |FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball||FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball|
@@ -101,6 +106,11 @@ This board has four (4) LPC FMC Connectors.
 |FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball||FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 
+<br><br>
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/lpc_fmc_3.png" width="700">
+<br><br>
+
 ## FMC #3 Pinout
 
 |FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball||FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball|
@@ -108,6 +118,11 @@ This board has four (4) LPC FMC Connectors.
 
 |FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball||FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+<br><br>
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/lpc_fmc_4.png" width="700">
+<br><br>
 
 ## FMC #4 Pinout
 
