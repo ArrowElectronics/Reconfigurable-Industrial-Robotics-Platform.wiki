@@ -101,16 +101,16 @@ This board has four (4) LPC FMC Connectors.
 
 | Pmod J9 Pin | Signal Schematic Name | FPGA Pin |
 | --- | --- | --- |
-| 1 | FMC2.18| B8A_TX_T4_N/FPLL_TL_CLKOUT1/FPLL_TL_CLKOUTn| 
-| 2 | FMC2.20| B3A_TX_B6_P/NC| 
-| 3 | FMC2.23| B5A_TX_R3_N/NC| 
-| 4 | FMC2.25| B3B_TX_B29_P/DQ2B/B_A_10| 
+| 1 | FMC2.18| B8A_TX_T4_N| D8 |
+| 2 | FMC2.20| B3A_TX_B6_P/NC| AC4 |
+| 3 | FMC2.23| B5A_TX_R3_N/NC| AD26 |
+| 4 | FMC2.25| B3B_TX_B29_P/DQ2B/B_A_10| AE8 |
 | 5 | GND | |
 | 6 | Vselect | |
-| 7 | FMC2.31| B5A_TX_R3_P/NC| 
-| 8 | FMC2.29| B3A_TX_B6_N/NC| 
-| 9 | FMC2.26| B8A_TX_T4_P/FPLL_TL_CLKOUT0/FPLL_TL_CLKOUTp/FPLL_TL_FB| 
-| 10 | FMC2.24| B5A_RX_R2_N/NC| 
+| 7 | FMC2.31| B5A_TX_R3_P/NC| AE25 |
+| 8 | FMC2.29| B3A_TX_B6_N/NC| AD4 |
+| 9 | FMC2.26| B8A_TX_T4_P| E8 |
+| 10 | FMC2.24| B5A_RX_R2_N/NC| Y19 |
 | 11 | GND | |
 | 12 | Vselect | |
 
