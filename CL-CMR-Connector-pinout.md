@@ -395,3 +395,15 @@ This board has four (4) LPC FMC Connectors.
 Vselect is chosen via jumpers:
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Vselect.png" width="500" hspace="40" />
+
+<br><br>
+## JTAG
+### J10 Pinout
+
+J10 is used in conjunction with JP_11, JP_15, JP18, and JP_32 to connect JTAG to devices on any of the FMC cards.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/jtag.png" width="800" />
+
+
+
+
