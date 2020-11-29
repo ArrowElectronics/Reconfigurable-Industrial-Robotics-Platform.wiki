@@ -747,6 +747,21 @@ J10 is used in conjunction with JP_11, JP_15, JP18, and JP_32 to connect JTAG to
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/jtag.png" width="800" />
 
+<br><br>
+## micro-SD
+
+<br><br>
+## USB Debug (J3)
+
+<br><br>
+## Dual USB-A (J4)
+
+<br><br>
+## Ethernet RJ-45 (J11)
+
+<br><br>
+## HDMI (U32)
+
 
 
 
