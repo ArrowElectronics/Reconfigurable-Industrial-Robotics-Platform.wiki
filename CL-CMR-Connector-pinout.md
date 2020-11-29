@@ -750,17 +750,27 @@ J10 is used in conjunction with JP_11, JP_15, JP18, and JP_32 to connect JTAG to
 <br><br>
 ## micro-SD
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/uSD.png" width="800" />
+
 <br><br>
 ## USB Debug (J3)
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/USB_debug.png" width="800" />
 
 <br><br>
 ## Dual USB-A (J4)
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/USB_A.png" width="800" />
+
 <br><br>
 ## Ethernet RJ-45 (J11)
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/ethernet.png" width="800" />
+
 <br><br>
 ## HDMI (U32)
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/hdmi.png" width="800" />
 
 
 
