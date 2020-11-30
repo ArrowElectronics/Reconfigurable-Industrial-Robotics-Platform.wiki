@@ -6,18 +6,7 @@ The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width="800" hspace="20">
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM 5CSX-H5-4YA-RI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module)
-  - Intel&reg; Cyclone&reg; V SX:
-    -	Single or Dual ARM Cortex&reg; A9 MPU
-    -   800MHz clock speed
-    -   Dual NEON SIMD Coprocessors
-    -   6 High-speed (3.125GHz) Transceivers
-    -   85KLE FPGA Fabric
-  - Memory
-    -   1GB DDR3 CPU RAM (x32 + ECC)
-    -   16MB Boot QSPI NOR Flash
-    -   16MB QSPI NOR Flash
-
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM-5CSx Module](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module) \
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  LPC FMC #4  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" />  LPC FMC #3  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" />  LPC FMC #2  
@@ -47,6 +36,17 @@ The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  [USB HUB]  
 
 ### [MitySoM 5CSX Module]
+  - Intel&reg; Cyclone&reg; V SX:
+    -	Single or Dual ARM Cortex&reg; A9 MPU
+    -   800MHz clock speed
+    -   Dual NEON SIMD Coprocessors
+    -   6 High-speed (3.125GHz) Transceivers
+    -   85KLE FPGA Fabric
+  - Memory
+    -   1GB DDR3 CPU RAM (x32 + ECC)
+    -   16MB Boot QSPI NOR Flash
+    -   16MB QSPI NOR Flash
+
 
 <br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
