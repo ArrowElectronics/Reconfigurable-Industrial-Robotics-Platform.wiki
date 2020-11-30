@@ -5,32 +5,28 @@ This document describes the No-OS Servo Drive demo from Analog Devices&reg;.
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
 
-The [AD4003](https://www.analog.com/en/products/ad4003.html)/[AD4007](https://www.analog.com/en/products/ad4007.html)/[AD4011](https://www.analog.com/en/products/ad4011.html)/[AD4020](https://www.analog.com/en/products/ad4020.html) are low noise, low power, high speed, 18-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The [AD4003](https://www.analog.com/en/products/ad4003.html), [AD4007](https://www.analog.com/en/products/ad4007.html), and [AD4011](https://www.analog.com/en/products/ad4011.html) offer 2 MSPS, 1 MSPS, and 500 kSPS throughputs, respectively. They incorporate ease of use features that reduce signal chain power consumption, reduce signal chain complexity, and enable higher channel density. The high-Z mode, coupled with a long acquisition phase, eliminates the need for a dedicated high power, high speed ADC driver, thus broadening the range of low power precision amplifiers that can drive these ADCs directly while still achieving optimum performance. The input span compression feature enables the ADC driver amplifier and the ADC to operate off common supply rails without the need for a negative supply while preserving the full ADC code range. The _serial peripheral interface (SPI)_ low clock rate requirement reduces the digital input/output power consumption, broadens processor options, and simplifies the task of sending data across digital isolation. 
-
-The [ADAQ4003](https://www.analog.com/en/products/adaq4003.html) is an 18/20-bit precision data acquisition sub-system SiP design on a laminate that includes the AD4003 ADC with a fully differential driver the [ADA4945](https://www.analog.com/en/products/ada4945-1.html), a reference buffer (the [ADA4807](https://www.analog.com/en/products/ada4807-1.html)), a precision resistor iPassive network on a separate die along with discrete capacitors and resistors. The device solves many design challenges for a wide range of applications similar to AD400x, yet it still provides flexibility. It offers over 75% area savings compared to a discrete design (i.e. Increased channel density and reduced signal chain BOM) and reduces TTM.
-
 ### Applications
-  * Automatic test equipment
-  * Machine automation
-  * Medical equipment
-  * Battery-powered equipment
-  * Precision data acquisition systems 
+  * Servo Motor Control
+
 
 ### Supported Devices
-  * [AD4003](https://www.analog.com/en/products/ad4003.html)
-  * [AD4007](https://www.analog.com/en/products/ad4007.html)
-  * [AD4011](https://www.analog.com/en/products/ad4011.html)
-  * [AD4020](https://www.analog.com/en/products/ad4020.html)
-  * [ADAQ4003](https://www.analog.com/en/products/adaq4003.html)
+  * [ADP2384](https://www.analog.com/en/products/adp2384.html)
+  * [LT4356-1](https://www.analog.com/en/products/lt4356-1.html)
+  * [ADUM7701-8](https://www.analog.com/en/products/adum7701.html)
+  * [ADN4662](https://www.analog.com/en/products/adn4662.html)
+  * [AD8628](https://www.analog.com/en/products/ad8628.html)
+  * [ADuM5000](https://www.analog.com/en/products/adum5000.html)
+  * [IRS2336DSTR](http://www.irf.com/part/HIGH-VOLTAGE-HIGH-SPEED-POWER-MOSFET-AND-IGBT-DRIVER-FOR-3-PHASE-APPLICATIONS/_/A~IRS2336)
+
 
 
 ### Evaluation Boards
-  * [EVAL-AD400x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html#eb-overview)
+  * [EV-MCS-LVDRV-FMCZ]()
 
 A platform is typically comprised of:
 * SoC FPGA SOM
-* Carrier card with FMC HPC connector
-* ADI&reg; FMC converter board
+* Carrier card with FMC LPC connector
+* ADI&reg; FMC Servo Drive board
 
 Example designs include:
 * FPGA HDL code 
@@ -42,13 +38,13 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 The following platforms are available
 
-* [AD40xx/ADAQ40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)
+* [Servo Drive Platform User Guide]()
 
 
   
-#### [Next- XXXX](https://github.com/ArrowElectronics/data-storm-daq/wiki)
-#### [Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
-#### [Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+#### [Next- XXXX]()
+#### [Return to Table of Contents]()
+#### [Return to Top of Page]()
   
 <br><br>  
 
