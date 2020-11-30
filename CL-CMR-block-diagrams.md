@@ -47,6 +47,7 @@ The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM
     -   16MB Boot QSPI NOR Flash
     -   16MB QSPI NOR Flash
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA_bd.png" width="800" hspace="20">
 
 <br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
