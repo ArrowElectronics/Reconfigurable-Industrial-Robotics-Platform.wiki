@@ -720,7 +720,7 @@ This board has four (4) LPC FMC Connectors.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/pmod_J9.png" width="500" hspace="40" />
 
-| Pmod J9 Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
+| PMOD J9 Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
 | --- | --- | --- | --- |
 | 1 | FMC2.18| B8A_TX_T4_N| D8 |
 | 2 | FMC2.20| B3A_TX_B6_P| AC4 |
@@ -752,25 +752,52 @@ J10 is used in conjunction with JP_11, JP_15, JP18, and JP_32 to connect JTAG to
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/uSD.png" width="800" />
 
+| microSD Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
+| --- | --- | --- | :-: |
+|DAT0|MMC0_DAT0|SDMMC_D0/USB0_D2/HPS_GPIO38|C13|
+|DAT1|MMC0_DAT1|SDMMC_D1/USB0_D3/HPS_GPIO39|B6|
+|DAT2|MMC0_DAT2|SDMMC_D2/USB0_DIR/HPS_GPIO46|B11|
+|CD/DAT3|MMC0_DAT3|SDMMC_D3/USB0_NXT/HPS_GPIO47|B9
+|CLK|MMC0_CLK|SDMMC_CLK/USB0_STP/HPS_GPIO45|B8|
+|CMD|MMC0_CMD|SDMMC_CMD/USB0_D0/HPS_GPIO36|D14|
+
 <br><br>
-## USB Debug (J3)
+## USB Serial (Debug) (J3)
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/USB_debug.png" width="800" />
+
+The USB Serial interface provides a "USB Device" connection between a microUSB-B (J3) and HPS/UART0 on the Cyclone V using a FTDI FT230XS-U device.
+
+| HPS/UART0 Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
+| --- | --- | --- | :-: |
+|UART0_RX|UART0_RX|UART0_RX/CAN0_RX/SPIM1_MISO/HPS_GPIO65|B19|
+|UART0_TX|UART0_TX|UART0_TX/CLKSEL0/CAN0_TX/SPIM1_SS0/HPS_GPIO66|C16|
 
 <br><br>
 ## Dual USB-A (J4)
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/USB_A.png" width="800" />
 
+This interface allows the HPS/USB1 OTGport to interface, via a HUB, to 2 USB-A connectors.
+
+| HPS/USB1 Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
+| --- | --- | --- | :-: |
+|
 <br><br>
 ## Ethernet RJ-45 (J11)
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/ethernet.png" width="800" />
 
+| microSD Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
+| --- | --- | --- | :-: |
+
 <br><br>
 ## HDMI (U32)
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/hdmi.png" width="800" />
+
+| microSD Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
+| --- | --- | --- | :-: |
 
 
 
