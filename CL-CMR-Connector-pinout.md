@@ -770,8 +770,8 @@ The USB Serial interface provides a "USB Device" connection between a microUSB-B
 
 | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
 | --- | --- | :-: |
-|UART0_RX|UART0_RX/CAN0_RX/SPIM1_MISO/HPS_GPIO65|B19|
-|UART0_TX|UART0_TX/CLKSEL0/CAN0_TX/SPIM1_SS0/HPS_GPIO66|C16|
+|UART0_RX|CAN0_RX/UART0_RX|B19|
+|UART0_TX|CAN0_TX,CLKSEL0/UART0_TX|C16|
 
 <br><br>
 ## Dual USB-A (J4)
