@@ -778,11 +778,8 @@ The USB Serial interface provides a "USB Device" connection between a microUSB-B
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/USB_A.png" width="800" />
 
-This interface allows the HPS/USB1 OTGport to interface, via a HUB, to 2 USB-A connectors.
+This interface allows the HPS/USB1 OTG port (via a PHY on the MitySOM) to expand theinterface, via a HUB, to a pair (2) of USB-A connectors.
 
-| HPS/USB1 Pin | Signal Schematic Name | FPGA Pin Name | FPGA Pin |
-| --- | --- | --- | :-: |
-|
 <br><br>
 ## Ethernet RJ-45 (J11)
 
