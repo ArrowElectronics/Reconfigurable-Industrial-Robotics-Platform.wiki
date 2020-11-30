@@ -1,8 +1,8 @@
 ## Introduction
 
-This document describes the No-OS software used to control the AD4003 part and includes an example of how to initialize a AD4003 part.
+This document describes the No-OS Servo Drive demo from Analog Devices&reg;.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_dk.png" width="900" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
 
 The [AD4003](https://www.analog.com/en/products/ad4003.html)/[AD4007](https://www.analog.com/en/products/ad4007.html)/[AD4011](https://www.analog.com/en/products/ad4011.html)/[AD4020](https://www.analog.com/en/products/ad4020.html) are low noise, low power, high speed, 18-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The [AD4003](https://www.analog.com/en/products/ad4003.html), [AD4007](https://www.analog.com/en/products/ad4007.html), and [AD4011](https://www.analog.com/en/products/ad4011.html) offer 2 MSPS, 1 MSPS, and 500 kSPS throughputs, respectively. They incorporate ease of use features that reduce signal chain power consumption, reduce signal chain complexity, and enable higher channel density. The high-Z mode, coupled with a long acquisition phase, eliminates the need for a dedicated high power, high speed ADC driver, thus broadening the range of low power precision amplifiers that can drive these ADCs directly while still achieving optimum performance. The input span compression feature enables the ADC driver amplifier and the ADC to operate off common supply rails without the need for a negative supply while preserving the full ADC code range. The _serial peripheral interface (SPI)_ low clock rate requirement reduces the digital input/output power consumption, broadens processor options, and simplifies the task of sending data across digital isolation. 
