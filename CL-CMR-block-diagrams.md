@@ -6,7 +6,7 @@ The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width="800" hspace="20">
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM 5CSX Module]
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM 5CSX-H5-4YA-RI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module)
   - Intel&reg; Cyclone&reg; V SX:
     -	Single or Dual ARM Cortex&reg; A9 MPU
     -   800MHz clock speed
@@ -45,6 +45,8 @@ The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_26.png" valign="middle" />  [HDMI Transmitter]  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_27.png" valign="middle" />  [Ethernet PHY]  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  [USB HUB]  
+
+### [MitySoM 5CSX Module]
 
 <br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
