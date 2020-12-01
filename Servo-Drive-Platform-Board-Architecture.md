@@ -16,6 +16,35 @@
 
 ## Critical Link CMR Development Kit
 
+#### Key Features 
+
+   - SoC FPGA 
+      - Intel Cyclone® V (Dual core 800MHz dual-core ARM, 85KLE fabric, 1024MB RAM) 
+      - Package: FBGA 896 pins 
+      - Speed Grade: 8 
+      - Temperature: Commercial (Tj = 0 °C to 85 °C) 
+   - Memory / Storage 
+      - 1 GB DDR3 SDRAM for HPS/FPGA 
+      - 32 MB QSPI NOR for HPS 
+      - Micro-SD Card slot 
+
+   - On Board 
+      - Analog Devices AD7415ARTZ I2C Temperature Sensor 
+      - 4 push buttons 
+      - 8 user-programmable LEDs 
+      - Micro-USB connection for SoC console 
+
+   - Interfaces 
+      - Four (4) FMC-Low Pin Count (LPC) connectors 
+      - HDMI interface (via Analig Devices ADV7511WBSWZ-RL) 
+      - 2 USB 2.0 jacks 
+      - Gigabit Ethernet interface (via Analog Devices ADIN1300BCPZ Ethernet Phy) 
+      - JTAG 
+      - Peripheral Module (PMOD) Connector 
+
+   - Power 
+      - Standard 2.1x5.5mm barrel connector with included 12 volt 90W power supply. 
+
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width=900 />
 
 
