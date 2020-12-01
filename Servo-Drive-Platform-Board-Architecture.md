@@ -8,20 +8,13 @@
 # Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Critical Link MitySOM-5CSx](#critical-link-mitysom-5csx)
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Critical Link CMR Development Kit](#critical-link-cmr-development-kit)  
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Critical Link CMR Carrier Board](#critical-link-cmr-carrier-board)  
-
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" />  [Analog Devices Motor Control Board](#analog-devices-motor-control-board)  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Motor Control Board](#analog-devices-motor-control-board)  
 
 <br><br>
 
-## Critical Link MitySOM-5CSx()
-
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA.png" width=700 />
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA_bd.png" width=700 />
-
-## Critical Link CMR Carrier Board
+## Critical Link CMR Development Kit
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width=900 />
 
@@ -58,8 +51,15 @@
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=900 />
 
+### Critical Link MitySOM-5CSx()
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA.png" width=700 />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA_bd.png" width=700 />
+
 
 
 ## Analog Devices Motor Control Board
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MCS_n.png" width=900 />
+
+
