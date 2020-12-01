@@ -1,6 +1,7 @@
-# Critical Link CMR Carrier Card Block Diagram
+# Critical Link CMR Carrier Board Block Diagram
 
-The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM card, Four (4) LPC FMC expansion connectors, Ethernet, USB-A, microUSB-B, HDMI, PMOD, and SD Card connections.
+The Critical Link CMR carrier board contains a 314-pin card edge connector for a MitySOM-5CSx module, Four (4) LPC FMC expansion connectors, Ethernet, USB-A, microUSB-B, HDMI, PMOD, and SD Card connections.
+
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd.png" width="800" hspace="20">
 
@@ -35,7 +36,7 @@ The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_27.png" valign="middle" />  [Ethernet PHY]  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  [USB HUB]  
 
-### [MitySoM 5CSX Module]
+### [MitySoM 5CSx Module]
   - Intel&reg; Cyclone&reg; V SX:
     -	Single or Dual ARM Cortex&reg; A9 MPU
     -   800MHz clock speed
@@ -53,7 +54,7 @@ The Critical Link CMD board contains an SODIMM connector for a Cyclone V SoC SOM
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
 
 
-[MitySoM 5CSX Module]: <https://www.criticallink.com/product/mitysom-5csx/>
+[MitySoM 5CSx Module]: <https://www.criticallink.com/product/mitysom-5csx/>
 [HDMI Transmitter]: <https://www.analog.com/en/products/adv7511W.html#>
 [Ethernet PHY]: <https://www.analog.com/en/products/adin1300.html>
 [USB HUB]: <https://www.microchip.com/wwwproducts/en/USB2512B>
