@@ -54,7 +54,7 @@ The following resources are available for developers creating reference designs 
 ## Reference Designs
 The following platforms are available
 
-* [Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform)
+* [3-Phase DC Motor Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform)
 
   
 <br>  
