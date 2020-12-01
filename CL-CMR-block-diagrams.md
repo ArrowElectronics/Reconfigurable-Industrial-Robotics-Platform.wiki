@@ -19,11 +19,11 @@ The Critical Link CMR carrier board contains a 314-pin card edge connector for a
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_10.png" valign="middle" />  User LED's  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  JTAG Connector  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_12.png" valign="middle" />  microUSB Console Connector  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_13.png" valign="middle" />  HDMI Connector  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_14.png" valign="middle" />  RJ45 Ethernet Connector  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_15.png" valign="middle" />  I2C Temp. Sensor  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_16.png" valign="middle" />  2x USB-A Host Connectors  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_17.png" valign="middle" />  micro-SD Card Connector  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_13.png" valign="middle" />  USB-UART bridge  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_14.png" valign="middle" />  HDMI Connector  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_15.png" valign="middle" />  [HDMI Transmitter]  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_16.png" valign="middle" />  RJ45 Ethernet Connector  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_17.png" valign="middle" />  [Ethernet PHY]  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_18.png" valign="middle" />  FMC-1 JTAG Jumpers  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_19.png" valign="middle" />  FMC-2 JTAG Jumpers  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_20.png" valign="middle" />  FMC-3 JTAG Jumpers  
@@ -32,9 +32,10 @@ The Critical Link CMR carrier board contains a 314-pin card edge connector for a
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_23.png" valign="middle" />  Power Switch  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_24.png" valign="middle" />  Power Jack (+12V Center)  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_25.png" valign="middle" />  PMOD Connector  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_26.png" valign="middle" />  [HDMI Transmitter]  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_27.png" valign="middle" />  [Ethernet PHY]  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  [USB HUB]  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_26.png" valign="middle" />  2x USB-A Host Connectors  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_27.png" valign="middle" />  [USB HUB]  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  micro-SD Card Connector  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  I2C Temp. Sensor  
 
 ### [MitySoM 5CSx Module]
   - Intel&reg; Cyclone&reg; V SX:
