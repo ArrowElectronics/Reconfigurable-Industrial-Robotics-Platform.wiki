@@ -4,6 +4,11 @@ This document describes the No-OS Servo Drive demo from Analog Devices&reg;.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
+The Servo Drive Demo is based on the Arrow Reconfigurable Industrial Robotics Platform which uses the Critical Link CMR board with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices Servo Drive FMC mezzanine board. 
+
+The CMR board is designed to facilitate development of Connected Motion and Robotics (CMR) using the Critical Link MitySoM System on Module and up to 4 FPGA Mezzanine Card (FMC) daughter cards. 
+
+The Analog Devices Servo Drive board has the logic needed to drive a 24VDC 3-phase motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
 
 ### Applications
   * Servo Motor Control
@@ -38,7 +43,7 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 The following platforms are available
 
-* [Servo Drive Platform User Guide]()
+* [Servo Drive Platform User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform-User-Guide)
 
 
   
