@@ -1,17 +1,15 @@
 ## Introduction
 
-This document describes the No-OS Servo Drive demo from Analog Devices&reg;.
-
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
-The Servo Drive Demo is based on the Arrow Reconfigurable Industrial Robotics Platform which uses the Critical Link CMR board with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices Servo Drive FMC mezzanine board. 
+The Servo Drive Demo is based on the Arrow Reconfigurable Industrial Robotics Platform which uses the Critical Link Connected Motion and Robotics (CMR) board with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices Servo Drive FMC mezzanine board. 
 
-The CMR board is designed to facilitate development of Connected Motion and Robotics (CMR) using the Critical Link MitySoM System on Module and up to 4 FPGA Mezzanine Card (FMC) daughter cards. 
+The CMR board is designed to facilitate development of Connected Motion and Robotics using the Critical Link MitySoM System on Module and up to 4 FMC LPC Mezzanine daughter cards. 
 
-The Analog Devices Servo Drive board has the logic needed to drive a 24VDC 3-phase motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
+The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brushless servo motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
 
 ### Applications
-  * Servo Motor Control
+  * Brushless Servo Motor Control
 
 
 ### Supported Devices
@@ -35,11 +33,9 @@ A platform is typically comprised of:
 
 Example designs include:
 * FPGA HDL code 
-* Linux operating system
-* Custom [IIO] Linux device drivers with [LibIIO] libraries  
-* [IIO Oscilloscope], a Linux user space application 
+* Linux operating system, or No-OS software
 
-Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
+Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories.
 
 The following platforms are available
 
