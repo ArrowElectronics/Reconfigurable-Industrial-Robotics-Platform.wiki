@@ -35,7 +35,7 @@ The Critical Link CMR carrier board contains a 314-pin card edge connector for a
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_26.png" valign="middle" />  2x USB-A Host Connectors  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_27.png" valign="middle" />  [USB HUB]  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  micro-SD Card Connector  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  I2C Temp. Sensor  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  [I2C Temp. Sensor]  
 
 ### [MitySoM 5CSx Module]
   - Intel&reg; Cyclone&reg; V SX:
@@ -61,3 +61,4 @@ The Critical Link CMR carrier board contains a 314-pin card edge connector for a
 [HDMI Transmitter]: <https://www.analog.com/en/products/adv7511W.html#>
 [Ethernet PHY]: <https://www.analog.com/en/products/adin1300.html>
 [USB HUB]: <https://www.microchip.com/wwwproducts/en/USB2512B>
+[I2C Temp. Sensor]: <https://www.analog.com/en/products/ad7415.html>
