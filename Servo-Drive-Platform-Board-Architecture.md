@@ -75,7 +75,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_26.png" valign="middle" />  2x USB-A Host Connectors  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_27.png" valign="middle" />  [USB HUB]  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  micro-SD Card Connector  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  I2C Temp. Sensor  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  [I2C Temp. Sensor]  
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=900 />
 
@@ -97,10 +97,25 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_10.png" valign="middle" />  FMC LPC Connector  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  LT4356-1 Surge Stopper  
 
-The Servo Drive board has the necessary components to drive and sense current from a 3-phase DC servo motor.
+The Servo Drive board has the necessary components to drive and sense a 3-phase DC servo motor.
+Three (3) PWM signals from the FPGA drive the High-Voltage Gate Driver ([IRS2336D])which activates the 3 phases of the H-Bridge.
+Hall Effect sensors and encoders in the Servo pass through this board where they are buffered using [ADN4662] and [AD8628], then sent to the FPGA to implement a Quardature Encoder for position measurements.
+Current is measured, in each of the 3 phases driving the Servo Motor and the motor power, using an isolated 16-bit Sigma-Delta modulator ([ADuM7701-8]). The four (4) 1-bit data go to the FPGA where they are used to implement a SINC Filter.
+The board has a Servo Motor power surge stopper ([LT4356-1]) which provides overcurrent protection and stop high voltage surges.
+The power supply stage gets 12VDC through the FMC connector and steps it down to 5V using the [ADP2384]. The 5V goes through a pair of 5V-5V DC isolation converters ([ADuM5000]), before it gets used by the digital and analog logic.
 
 <br><br>
 
 [Cyclone&reg; V SX SOC]: <https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/pt/cyclone-v-product-table.pdf> 
 [MitySoM-5CSx Module]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module>
-
+[HDMI Transmitter]: <https://www.analog.com/en/products/adv7511W.html#>
+[Ethernet PHY]: <https://www.analog.com/en/products/adin1300.html>
+[USB HUB]: <https://www.microchip.com/wwwproducts/en/USB2512B>
+[I2C Temp. Sensor]: <https://www.analog.com/en/products/ad7415.html>
+[ADP2384]: <https://www.analog.com/en/products/adp2384.html>
+[LT4356-1]: <https://www.analog.com/en/products/lt4356-1.html>
+[ADUM7701-8]: <https://www.analog.com/en/products/adum7701.html>
+[ADN4662]: <https://www.analog.com/en/products/adn4662.html>
+[AD8628]: <https://www.analog.com/en/products/ad8628.html>
+[ADuM5000]: <https://www.analog.com/en/products/adum5000.html>
+[IRS2336D]: <http://www.irf.com/part/HIGH-VOLTAGE-HIGH-SPEED-POWER-MOSFET-AND-IGBT-DRIVER-FOR-3-PHASE-APPLICATIONS/_/A~IRS2336>
