@@ -99,8 +99,8 @@
 
 The Servo Drive board has the necessary components to drive and sense a 3-phase DC servo motor.
 Three (3) PWM signals from the FPGA drive the High-Voltage Gate Driver ([IRS2336D])which activates the 3 phases of the H-Bridge.
-Hall Effect sensors and encoders in the Servo pass through this board where they are buffered using [ADN4662] and [AD8628], then sent to the FPGA to implement a Quardature Encoder for position measurements.
-Current is measured, in each of the 3 phases driving the Servo Motor and the motor power, using an isolated 16-bit Sigma-Delta modulator ([ADuM7701-8]). The four (4) 1-bit data go to the FPGA where they are used to implement a SINC Filter.
+Hall Effect sensors and encoders in the Servo pass through this board where they are buffered using [ADN4662], then sent to the FPGA to implement a Quardature Encoder for position measurements.
+Current is measured, in each of the 3 phases driving the Servo Motor, using an isolated 16-bit Sigma-Delta modulator ([ADuM7701-8]), and through the motor using the [AD8628] OpAmp which feeds back to the ISR2336D. The four (4) 1-bit data go to the FPGA where they are used to implement a SINC Filter.
 The board has a Servo Motor power surge stopper ([LT4356-1]) which provides overcurrent protection and stop high voltage surges.
 The power supply stage gets 12VDC through the FMC connector and steps it down to 5V using the [ADP2384]. The 5V goes through a pair of 5V-5V DC isolation converters ([ADuM5000]), before it gets used by the digital and analog logic.
 
