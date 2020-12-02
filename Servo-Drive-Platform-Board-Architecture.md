@@ -9,7 +9,7 @@
 
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Critical Link CMR Development Kit](#critical-link-cmr-development-kit)  \
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Motor Control Board](#analog-devices-motor-control-board)  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Servo Drive Board](#analog-devices-servo-drive-board)  
 
 <br><br>
 
@@ -80,9 +80,24 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=900 />
 
 
-## Analog Devices Motor Control Board
+## Analog Devices Servo Drive Board
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MCS_n.png" width=900 />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MCS_bd_n.png" width=700 />
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  24VDC Motor Power input (J1)  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  Motor terminals (J2)  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" />  Motor Hall Effect Encoders (J3)  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" />  H-Bridge Lower FETs  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_5.png" valign="middle" />  H-Bridge Upper FETs  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_6.png" valign="middle" />  High-Voltage 3-Phase Gate Driver  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_7.png" valign="middle" />  ADuM7701 16-bit Isolated Sigma-Delta Modulator  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_8.png" valign="middle" />  ADuM5000 500mW Isolated DC-DC Converter  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_9.png" valign="middle" />  ADN4662 Differential Line Receiver  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_10.png" valign="middle" />  FMC LPC Connector  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  LT4356-1 Surge Stopper  
+
+The Servo Drive board has the necessary components to drive and sense current from a 3-phase DC servo motor.
 
 <br><br>
 
