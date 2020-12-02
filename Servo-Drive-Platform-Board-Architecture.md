@@ -8,8 +8,7 @@
 # Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Critical Link CMR Development Kit](#critical-link-cmr-development-kit)  
-
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Critical Link CMR Development Kit](#critical-link-cmr-development-kit)  \
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Motor Control Board](#analog-devices-motor-control-board)  
 
 <br><br>
@@ -48,7 +47,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width=900 />
 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM-5CSx Module](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#mitysom-5csx-module) \
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM-5CSx Module](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module) \
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  LPC FMC #4  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" />  LPC FMC #3  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" />  LPC FMC #2  
@@ -80,12 +79,6 @@
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=900 />
 
-### [MitySoM-5CSx Module]
-
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA.png" width=700 />
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA_bd.png" width=700 />
-
-The MitySOM-5CSx (5CSX-H5-4YA-RI) module is based on the 85KLE Intel&reg; [Cyclone&reg; V SX SOC] in a U672 package, with 1GB of HPS DDR3 memory.
 
 ## Analog Devices Motor Control Board
 
