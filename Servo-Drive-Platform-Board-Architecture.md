@@ -20,9 +20,9 @@
 
    - SoC FPGA 
       - Intel Cyclone® V (Dual core 800MHz dual-core ARM, 85KLE fabric, 1024MB RAM) 
-      - Package: FBGA 896 pins 
-      - Speed Grade: 8 
-      - Temperature: Commercial (Tj = 0 °C to 85 °C) 
+      - Package: UBGA 672 pins 
+      - Speed Grade: 7
+      - Temperature: Industrial(Tj = -40 °C to 100°C) 
    - Memory / Storage 
       - 1 GB DDR3 SDRAM for HPS/FPGA 
       - 32 MB QSPI NOR for HPS 
@@ -36,9 +36,9 @@
 
    - Interfaces 
       - Four (4) FMC-Low Pin Count (LPC) connectors 
-      - HDMI interface (via Analig Devices ADV7511WBSWZ-RL) 
+      - HDMI interface (via Analog Devices ADV7511WBSWZ-RL) 
       - 2 USB 2.0 jacks 
-      - Gigabit Ethernet interface (via Analog Devices ADIN1300BCPZ Ethernet Phy) 
+      - Gigabit Ethernet interface (via Analog Devices ADIN1300BCPZ Ethernet PHY) 
       - JTAG 
       - Peripheral Module (PMOD) Connector 
 
@@ -80,15 +80,18 @@
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=900 />
 
-### Critical Link MitySOM-5CSx()
+### [MitySoM-5CSx Module]
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA.png" width=700 />
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MitySom_5CSX-H5-4YA_bd.png" width=700 />
 
-
+The MitySOM-5CSx (5CSX-H5-4YA-RI) module is based on the 85KLE Intel&reg; [Cyclone&reg; V SX SOC] in a U672 package, with 1GB of HPS DDR3 memory.
 
 ## Analog Devices Motor Control Board
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MCS_n.png" width=900 />
 
+<br><br>
 
+[Cyclone&reg; V SX SOC](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/pt/cyclone-v-product-table.pdf)
+[MitySoM-5CSx Module](https://www.criticallink.com/product/mitysom-5csx/)
