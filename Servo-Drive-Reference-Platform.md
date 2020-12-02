@@ -2,7 +2,7 @@
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
-The Servo Drive Demo is based on the Arrow Reconfigurable Industrial Robotics Platform which uses the Critical Link [Connected Motion and Robotics (CMR) board] with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices Servo Drive FMC mezzanine board. 
+The Servo Drive Demo is based on the Arrow Reconfigurable Industrial Robotics Platform which uses the Critical Link [Connected Motion and Robotics (CMR) board] with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices [Servo Drive FMC mezzanine board]. 
 
 The CMR board is designed to facilitate development of Connected Motion and Robotics using the Critical Link MitySoM System on Module and up to 4 FMC LPC Mezzanine daughter cards. 
 
@@ -24,7 +24,7 @@ The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brush
 
 
 ### Evaluation Boards
-  * [EV-MCS-LVDRV-FMCZ]()
+  * [Servo Drive FMC mezzanine board] (EV-MCS-LVDRV-FMCZ)
 
 A platform is typically comprised of:
 * SoC FPGA SOM
@@ -52,6 +52,7 @@ The following platforms are available
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
+[Servo Drive FMC mezzanine board]: <>
 [Connected Motion and Robotics (CMR) board]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams>
 [IIO Oscilloscope]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope>
 [IIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio>
