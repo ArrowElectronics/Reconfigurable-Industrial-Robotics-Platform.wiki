@@ -18,10 +18,10 @@
 #### Key Features 
 
    - SoC FPGA 
-      - Intel Cyclone® V (Dual core 800MHz dual-core ARM, 85KLE fabric, 1024MB RAM) 
-      - Package: UBGA 672 pins 
-      - Speed Grade: 7
-      - Temperature: Industrial(Tj = -40 °C to 100°C) 
+      - Intel Cyclone® V (Dual core 800MHz dual-core ARM, 85KLE fabric, 1024MB RAM)  
+      - Package: UBGA 672 pins  
+      - Speed Grade: 7  
+      - Temperature: Industrial(Tj = -40 °C to 100°C)  
    - Memory / Storage 
       - 1 GB DDR3 SDRAM for HPS/FPGA 
       - 32 MB QSPI NOR for HPS 
