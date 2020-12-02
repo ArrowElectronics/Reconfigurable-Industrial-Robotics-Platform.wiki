@@ -105,6 +105,11 @@ The board has a Servo Motor power surge stopper ([LT4356-1]) which provides over
 The power supply stage gets 12VDC through the FMC connector and steps it down to 5V using the [ADP2384]. The 5V goes through a pair of 5V-5V DC isolation converters ([ADuM5000]), before it gets used by the digital and analog logic.
 
 <br><br>
+  
+__[Return to Servo Motor Platform Architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Motor-Demo-Platform-Architecture)  \
+__[Return to Servo Drive Platform User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform-User-Guide)__  \
+__[Return to Reconfigurable Industrial Robotics Platform Home](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki)__
+
 
 [Cyclone&reg; V SX SOC]: <https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/pt/cyclone-v-product-table.pdf> 
 [MitySoM-5CSx Module]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module>
