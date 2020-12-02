@@ -48,7 +48,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width=900 />
 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM-5CSx Module](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module) \
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM-5CSx Module](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#mitysom-5csx-module) \
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  LPC FMC #4  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" />  LPC FMC #3  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" />  LPC FMC #2  
@@ -94,4 +94,4 @@ The MitySOM-5CSx (5CSX-H5-4YA-RI) module is based on the 85KLE Intel&reg; [Cyclo
 <br><br>
 
 [Cyclone&reg; V SX SOC](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/pt/cyclone-v-product-table.pdf)
-[MitySoM-5CSx Module](https://www.criticallink.com/product/mitysom-5csx/)
+[MitySoM-5CSx Module](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module)
