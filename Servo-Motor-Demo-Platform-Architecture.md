@@ -10,7 +10,7 @@
   
 <br>  
   
-__[Return to Servo Drive Platform User Guide]()__
+__[Return to Servo Drive Platform User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform-User-Guide)__
 
 __[Return to Reconfigurable Industrial Robotics Platform Home](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki)__
 
