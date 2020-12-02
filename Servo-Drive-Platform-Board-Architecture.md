@@ -77,7 +77,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  micro-SD Card Connector  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  [I2C Temp. Sensor]  
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=900 />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=700 />
 
 
 ## Analog Devices Servo Drive Board
@@ -96,6 +96,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_9.png" valign="middle" />  ADN4662 Differential Line Receiver  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_10.png" valign="middle" />  FMC LPC Connector  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  LT4356-1 Surge Stopper  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_12.png" valign="middle" />  AD8628 RIO OpAmp  
 
 The Servo Drive board has the necessary components to drive and sense a 3-phase DC servo motor.
 Three (3) PWM signals from the FPGA drive the High-Voltage Gate Driver ([IRS2336D])which activates the 3 phases of the H-Bridge.
