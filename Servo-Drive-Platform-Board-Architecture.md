@@ -91,7 +91,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" />  H-Bridge Lower FETs  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_5.png" valign="middle" />  H-Bridge Upper FETs  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_6.png" valign="middle" />  High-Voltage 3-Phase Gate Driver  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_7.png" valign="middle" />  ADuM7701 16-bit Isolated Sigma-Delta Modulator  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_7.png" valign="middle" />  ADuM7701 16-bit Isolated &Sigma;-&Delta; Modulator  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_8.png" valign="middle" />  ADuM5000 500mW Isolated DC-DC Converter  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_9.png" valign="middle" />  ADN4662 Differential Line Receiver  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_10.png" valign="middle" />  FMC LPC Connector  
@@ -104,7 +104,7 @@ Three (3) PWM signals from the FPGA drive the High-Voltage Gate Driver ([IRS2336
 
 Hall Effect sensors in the servo motor send back 120 degree commutation signals, and an optical quadrature encoder which sends back pulses along with 1-pulse per revolution index. These signals pass through this board where they are buffered, or converted from differential to single-ended using the [ADN4662], then sent to the FPGA to implement a Quardature Encoder for position measurements. The board has jumper option (JP1) for using either single-ended or differential encoder outputs from the motor.
 
-Current is measured, in two (2) of the phases driving the Servo Motor, and the servo motor using an isolated 16-bit Sigma-Delta modulator ([ADuM7701-8]). An Op-Amp ([AD8628]) measures current through the H-Bridge and feeds it back to the ISR2336D. The three (3) 1-bit data from the modulators go to the FPGA where they are used to implement a SINC Filter.
+Current is measured, in two (2) of the phases driving the Servo Motor, and the servo motor using an isolated 16-bit &Sigma;-&Delta; modulator ([ADuM7701-8]). An Op-Amp ([AD8628]) measures current through the H-Bridge and feeds it back to the ISR2336D. The three (3) 1-bit data from the modulators go to the FPGA where they are used to implement a SINC Filter.
 
 The board has a Servo Motor power surge stopper ([LT4356-1]) which provides overcurrent protection and stops high voltage surges.
 
