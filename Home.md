@@ -61,7 +61,7 @@ The following platforms are available
 
 ***
 
-#### [Return to Table of Contents](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home#table-of-contents)
-#### [Return to Top of Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home)
+__[Return to Table of Contents](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home#table-of-contents)__  \
+__[Return to Top of Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home)__
   
 
