@@ -6,6 +6,8 @@ Board information is available [here], and demo kit information is available in 
 
 ***
 
+__[Return to Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)__
+
 [here]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#analog-devices-servo-drive-board>
 [Quick Start Guide]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide>
 
