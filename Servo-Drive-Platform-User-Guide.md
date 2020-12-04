@@ -18,5 +18,5 @@ The platform is comprised of four (4) components:
 
 <br>  
   
-__[Return to Servo Drive Reference Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#reference-designs)__\
+__[Return to Servo Drive Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#reference-designs)__\
 __[Return to Arrow Reconfigurable Industrial Robotics Platform Home](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki)__
