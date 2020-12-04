@@ -33,7 +33,7 @@ A platform is typically comprised of:
 
 Example designs include:
 * FPGA HDL code 
-* Linux operating system, or No-OS software
+* BareMetal software
 
 Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories.
 
