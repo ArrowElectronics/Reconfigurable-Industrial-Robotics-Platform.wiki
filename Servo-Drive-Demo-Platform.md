@@ -39,7 +39,7 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 The following platforms are available
 
-* [Servo Drive Platform User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform-User-Guide)
+* [Servo Drive Platform User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-User-Guide)
 
 
 ***
