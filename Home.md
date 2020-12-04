@@ -44,8 +44,7 @@ The Critical Link Connected Motion and Robotics (CMR) Development Kit is based o
 
 The following resources are available for developers creating reference designs for the DataStorm DAQ
 
-* [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Golden-System-Reference-Design-(GSRD))
-* [FMC Card Reference Design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/FMC-Card-Reference-Design)
+
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-schematics)
 * [Connector Pinout](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-Connector-pinout)
