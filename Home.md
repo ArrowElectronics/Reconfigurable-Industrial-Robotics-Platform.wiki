@@ -20,7 +20,7 @@ The Critical Link Connected Motion and Robotics (CMR) Development Kit is based o
 - Intel Cyclone&reg; V (800MHz Dual Core ARM&reg; Cortex-A9&reg;, 85KLE fabric, 1024MB SRAM)
 - Package: UBGA 672 pins
 - Speed Grade: 8
-- Temperature: Commercial (Tj = 0 °C to 85 °C)
+- Temperature: Industrial (Tj = 0 °C to 100 °C)
 - 1 GB DDR3 SDRAM for HPS
 - 1 GB DDR3 SDRAM for FPGA
 - 32 MB QSPI for HPS
