@@ -8,7 +8,7 @@
 # Table of Contents
 1. [Introduction](#introduction)  
 2. [Developer Resources](#developer-resources)
-3. [Reference Designs](#reference-designs)
+3. [Demo Design](#demo-design)
 4. [Terms of Use](#terms-of-use)
 
 ## Introduction
@@ -50,7 +50,7 @@ The following resources are available for developers creating reference designs 
 * [Connector Pinout](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-Connector-pinout)
 * [MitySom-5CSX Resources](https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki)
 
-## Reference Designs
+## Demo Design
 The following platforms are available
 
 * [Brushless Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)
