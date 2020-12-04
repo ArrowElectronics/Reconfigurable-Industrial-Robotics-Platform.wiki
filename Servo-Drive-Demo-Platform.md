@@ -9,7 +9,7 @@ The CMR board is designed to facilitate development of Connected Motion and Robo
 The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brushless servo motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
 
 ### Applications
-  * Brushless Servo Motor Control
+  * Servo Motor Control
 
 
 ### Supported Devices
