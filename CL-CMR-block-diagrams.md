@@ -55,7 +55,6 @@ The Critical Link CMR carrier board contains a 314-pin card edge connector for a
 
 ***
 
-<br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
 
 
