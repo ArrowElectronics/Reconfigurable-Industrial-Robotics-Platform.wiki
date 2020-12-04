@@ -42,10 +42,10 @@ The following platforms are available
 * [Servo Drive Platform User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform-User-Guide)
 
 
+***
+
+__[Return to Home Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home)__
   
-#### [Next- XXXX]()
-#### [Return to Table of Contents]()
-#### [Return to Top of Page]()
   
 <br><br>  
 
