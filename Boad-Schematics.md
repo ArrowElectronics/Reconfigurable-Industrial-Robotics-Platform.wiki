@@ -4,6 +4,6 @@ Board design files are available. Contact your Arrow Electronics FAE team.
 
 ***
 
-__[Return to Developer Resources]()__
+__[Return to Table of Contents](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home#table-of-contents)__  
 
 [here]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/80-001318RI-3_SCH_RevB.PDF>
