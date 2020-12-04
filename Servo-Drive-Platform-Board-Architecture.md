@@ -91,12 +91,12 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" />  H-Bridge Lower FETs  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_5.png" valign="middle" />  H-Bridge Upper FETs  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_6.png" valign="middle" />  High-Voltage 3-Phase Gate Driver  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_7.png" valign="middle" />  ADuM7701 16-bit Isolated &Sigma;-&Delta; Modulator  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_8.png" valign="middle" />  ADuM5000 500mW Isolated DC-DC Converter  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_9.png" valign="middle" />  ADN4662 Differential Line Receiver  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_7.png" valign="middle" />  [ADuM7701-8] 16-bit Isolated &Sigma;-&Delta; Modulator  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_8.png" valign="middle" />  [ADuM5000] 500mW Isolated DC-DC Converter  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_9.png" valign="middle" />  [ADN4662] Differential Line Receiver  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_10.png" valign="middle" />  FMC LPC Connector  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  LT4356-1 Surge Stopper  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_12.png" valign="middle" />  AD8628 RIO OpAmp  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  [LT4356-1] Surge Stopper  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_12.png" valign="middle" />  [AD8628] RIO OpAmp  
 
 The Servo Drive board has the necessary components to drive and sense a 3-phase DC servo motor.
 
