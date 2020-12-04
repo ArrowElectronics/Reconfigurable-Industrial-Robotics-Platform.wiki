@@ -5,7 +5,7 @@ The platform is comprised of four (4) components:
 
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" /> Critical Link CMR Development Kit (includes 12VDC power adapter and MitySOM-5CSx Module),
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" /> Analog Devices Servo Motor Control Board,
-   - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" /> 24VDC Servo Motor ([M-2310P-LN-04D]),
+   - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" /> 24VDC Permanent Magnet Servo Motor ([M-2310P-LN-04D]),
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" /> 24VDC @ 5A Power Supply for the motor drive
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit_n.png" width="900" />
