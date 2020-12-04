@@ -26,10 +26,11 @@ The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brush
 ### Evaluation Boards
   * [Servo Drive FMC mezzanine board] (EV-MCS-LVDRV-FMCZ)
 
-A platform is typically comprised of:
+This platform is comprised of:
 * SoC FPGA SOM
 * Carrier card with FMC LPC connector
 * ADI&reg; FMC Servo Drive board
+* 24VDC Permanent Magnet Servo Motor
 
 Example designs include:
 * FPGA HDL code 
