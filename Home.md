@@ -53,7 +53,7 @@ The following resources are available for developers creating reference designs 
 ## Reference Designs
 The following platforms are available
 
-* [Brushless Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Reference-Platform)
+* [Brushless Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)
 
   
 <br>  
