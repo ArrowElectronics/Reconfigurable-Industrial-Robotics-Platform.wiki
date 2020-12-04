@@ -31,6 +31,7 @@ This platform is comprised of:
 * Carrier card with FMC LPC connector
 * ADI&reg; FMC Servo Drive board
 * 24VDC Permanent Magnet Servo Motor
+* 24VDC @ 5A Power Supply
 
 Example designs include:
 * FPGA HDL code 
