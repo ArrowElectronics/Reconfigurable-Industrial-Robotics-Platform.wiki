@@ -824,5 +824,8 @@ The HDMI interface uses FPGA I/O pins to interface with an Analog Devices ADV751
 |HDMI_D6|IO|AF7|
 |HDMI_D7|IO|AF6|
 
+***
+
+#### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
 
 
