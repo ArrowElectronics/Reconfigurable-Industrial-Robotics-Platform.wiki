@@ -1,0 +1,22 @@
+# Table of Contents
+
+Follow the steps in the order shown below.
+
+1. [Introduction](#introduction)
+2. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Prepare-and-Install-the-SD-Card)
+3. [Install Required Hardware](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Hardware)
+4. [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software)
+5. [Run the Demonstration](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Run-the-Demonstration)
+
+## Introduction
+
+This _Quick Start Guide_ describes the hardware and software setup needed to run the _Demo Design_.
+<br>  
+
+***
+
+__[Next- Prepare and Install the SD Card](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Prepare-and-Install-the-SD-Card)__  \
+__[Return to Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)__\
+__[Return to Arrow Reconfigurable Industrial Robotics Platform Home](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki)__
+
+
