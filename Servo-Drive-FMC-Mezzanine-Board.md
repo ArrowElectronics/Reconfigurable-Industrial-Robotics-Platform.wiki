@@ -2,7 +2,9 @@
 
 The Servo Drive FMC Mezzanine Board from Analog Devices is only available as a component of the complete demo kit available from Arrow Electronics.
 
-Board information is available [here], and demo kit information is available in the [Quick Start Guide].
+Board information is available [here].
+
+Demo kit information is available in the [Quick Start Guide].
 
 ***
 
