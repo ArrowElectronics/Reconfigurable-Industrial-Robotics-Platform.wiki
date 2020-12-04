@@ -54,14 +54,14 @@ The following resources are available for developers creating reference designs 
 ## Demo Design
 The following platforms are available
 
-* [Brushless Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)
+* [Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)
 
   
 <br>  
 
 ***
 
-#### [Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
-#### [Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+#### [Return to Table of Contents](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home#table-of-contents)
+#### [Return to Top of Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Home)
   
 
