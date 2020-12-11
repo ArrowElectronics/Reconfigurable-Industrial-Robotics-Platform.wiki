@@ -2,7 +2,7 @@
 
 The Servo Drive Demo Kit is comprised of three (3) components:
 * Analog Devices [Servo Drive mezzanine board]
-* [Critical Link CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
+* Critical Link [CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
 * 24VDC Permanent Magnet Servo Motor ([M-2310P-LN-04D])
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
@@ -66,5 +66,5 @@ __[Install Required Software](https://github.com/ArrowElectronics/Reconfigurable
 __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)__
 
 [Servo Drive mezzanine board]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#analog-devices-servo-drive-board>
-[Critical Link CMR Development Kit]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#critical-link-cmr-development-kit>
+[CMR Development Kit]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#critical-link-cmr-development-kit>
 [M-2310P-LN-04D]: <https://www.teknic.com/files/product_info/N23_Industrial_Grade_Motors_v6.3.pdf>
