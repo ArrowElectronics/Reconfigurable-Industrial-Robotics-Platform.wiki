@@ -33,6 +33,19 @@ Note: If step 2 was done first, support the bottom of the Servo Drive board whil
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/all_connected.png" width=300 />
 
+#### 4. Connect USB
+
+Connect a micro-USB-B to J3 on the Critical Link CMR Dev. kit, and it USB-A end to a PC
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/hardware_usb.png" width=300 />
+
+#### 4. Connect Dev. kit power
+
+Use the supplied AC-DC 12V power supply and plug its barrel connector in J12
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/hardware_power.png" width=300 />
+
+Slide Switch S7 in the direction indicated on the PCB to apply power to the kit.
 
 
 ***
