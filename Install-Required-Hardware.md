@@ -13,6 +13,10 @@ Booting from the SD Card requires that the BSEL pins be set tp 101b on the Cyclo
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/boot_select.png" width=300 />
 
+The CSEL and MSEL pins have been pre-configured for this kit at the factory as shown below:
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/cl_config.png" width=600 />
+
 ### Assemble the Hardware
 
 #### 1. Remove the nuts from the mounting studs of FMC1
