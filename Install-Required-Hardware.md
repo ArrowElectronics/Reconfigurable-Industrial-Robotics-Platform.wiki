@@ -2,8 +2,14 @@
 
 The Servo Drive Demo Kit is comprised of three (3) components:
 * Analog Devices [Servo Drive mezzanine board]
-* Critical Link CMR Develpment Kit (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
+* [Critical Link CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
 * 24VDC Permanent Magnet Servo Motor ([M-2310P-LN-04D])
+
+### Switch Configuration
+
+Booting from the SD Card requires that the BSEL pins be set tp 101b on the Cyclone-V SoC. This is done via SW1 (BOOT SELECT) where positions 1 and 3 are OFF and 2 is ON. Position 4 is not used and its default is ON.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/boot_select.png" width=300 />
 
 ### Assemble the Hardware
 
@@ -54,4 +60,5 @@ __[Install Required Software](https://github.com/ArrowElectronics/Reconfigurable
 __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)__
 
 [Servo Drive mezzanine board]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#analog-devices-servo-drive-board>
+[Critical Link CMR Development Kit]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#critical-link-cmr-development-kit>
 [M-2310P-LN-04D]: <https://www.teknic.com/files/product_info/N23_Industrial_Grade_Motors_v6.3.pdf>
