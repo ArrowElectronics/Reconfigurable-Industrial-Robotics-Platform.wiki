@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Developer Resources](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
 <br>
 
-<br>
+
 [Servo Motor Demo Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)
-<br>
+
 
