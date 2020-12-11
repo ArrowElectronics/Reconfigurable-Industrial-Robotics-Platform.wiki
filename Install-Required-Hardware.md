@@ -7,6 +7,32 @@ The Servo Drive Demo Kit is comprised of three (3) components:
 
 ### Assemble the Hardware
 
+#### 1. Remove the nuts from the mounting studs of FMC1
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/nuts.png" width=300 />
+
+#### Note: Step 3 could be performed prior to step 2.
+
+#### 2. Insert the Servo Motor Drive board into FMC1 by aligning the 2 holes to the 2 mounting studs and pressing the board into the FMC1 connector. Replace the nuts and tighten them.
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/studs.png" width=300 />
+
+#### 3. Insert Motor Cables into Motor Drive board
+
+Note: If step 2 was done first, support the bottom of the Servo Drive board while plugging in the connectors.
+
+   - Insert the wide 12-pin connector into J3
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J3.png" width=300 />
+
+   - Insert the 4-pin connector into J2
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J2.png" width=300 />
+
+   - Insert the 3-pin Motor power connector into J1
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J1.png" width=300 />
+
+#### All motor connectors are now in place.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/all_connected.png" width=300 />
+
 
 
 ***
