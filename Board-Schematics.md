@@ -1,6 +1,6 @@
 The Critical Link CMR board schematics can be found [here].
 
-Board design files are available. Contact your Arrow Electronics FAE team.
+Board design files are available. Contact your Arrow Electronics FAE team. fpga_platform_support@arrow.com
 
 ***
 
