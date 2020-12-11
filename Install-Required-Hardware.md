@@ -5,6 +5,8 @@ The Servo Drive Demo Kit is comprised of three (3) components:
 * [Critical Link CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
 * 24VDC Permanent Magnet Servo Motor ([M-2310P-LN-04D])
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
+
 ### Switch Configuration
 
 Booting from the SD Card requires that the BSEL pins be set tp 101b on the Cyclone-V SoC. This is done via SW1 (BOOT SELECT) where positions 1 and 3 are OFF and 2 is ON. Position 4 is not used and its default is ON.
