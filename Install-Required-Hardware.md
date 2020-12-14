@@ -1,4 +1,4 @@
-## Install Required Hardware
+# Install Required Hardware
 
 The Servo Drive Demo Kit is comprised of three (3) components:
 * Analog Devices [Servo Drive mezzanine board]
@@ -7,7 +7,7 @@ The Servo Drive Demo Kit is comprised of three (3) components:
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
-### Switch Configuration
+## Switch Configuration
 
 Booting from the SD Card requires that the BSEL pins be set tp 101b on the Cyclone-V SoC. This is done via SW1 (BOOT SELECT) where positions 1 and 3 are OFF and 2 is ON. Position 4 is not used and its default is ON.
 
@@ -17,9 +17,9 @@ The CSEL and MSEL pins have been pre-configured for this kit at the factory as s
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/cl_config.png" width=600 />
 
-### Assemble the Hardware
+## Assemble the Hardware
 
-#### 1. Insert Motor Cables into Motor Drive board
+### 1. Insert Motor Cables into Motor Drive board
 
    - Insert the wide 12-pin connector into J3
 
@@ -31,19 +31,21 @@ The CSEL and MSEL pins have been pre-configured for this kit at the factory as s
    - Insert the 3-pin Motor power connector into J1
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J1.png" width=300 />
 
-#### 2. Remove the nuts from the mounting studs of FMC1
+### 2. Remove the nuts from the mounting studs of FMC1
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/nuts.png" width=300 />
 
-#### 3. Insert the Servo Motor Drive board into FMC1 by aligning the 2 holes to the 2 mounting studs and pressing the board into the FMC1 connector. Replace the nuts and tighten them.
+### 3. Insert the Servo Motor Drive board into FMC1 
+
+Align the 2 holes on the Servo Drive board to the 2 mounting studs and pressing the board into the __FMC1__ connector. Replace the nuts and tighten them.
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/studs.png" width=300 />
 
-#### 4. Connect USB
+### 4. Connect USB
 
 Connect a micro-USB-B to J3 on the Critical Link CMR Dev. kit, and it USB-A end to a PC
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/hardware_usb.png" width=300 />
 
-#### 5. Connect Dev. kit power
+### 5. Connect Dev. kit power
 
 Use the supplied AC-DC 12V power supply and plug its barrel connector in J12
 
