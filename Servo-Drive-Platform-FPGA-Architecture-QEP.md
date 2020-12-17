@@ -76,7 +76,7 @@ Here is a functional block diagram of the QEP IP implementation in the Intel FPG
 |||| _N_ is number of _PL_CLKs_ since last capture |
 |||| Low-noise speed measurement, especially effective at higher speed |
 | QEP_N_BY_1 | R | 32 | Number (_N_) of _PL_CLKs_ between two _A/B_ count events​ |
-|||| _N_ is number of _PL_CLKs_ since last capture ([see note 1](note-1)) |  
+|||| _N_ is number of _PL_CLKs_ since last capture ([see note 1](#note-1)) |  
 |||| ​
 
 ##### note 1 
