@@ -169,7 +169,7 @@ With dead-time insertion, the PWM periods can start to overlap -> turn off for p
 
 No matter what, dead time is always inserted, even if it overlaps with the following period.
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/high_mod_index.png" width="500" hspace="30">  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/pwm_high_mod_index.png" width="500" hspace="30">  
   
 <br><br>  
   
@@ -177,7 +177,7 @@ No matter what, dead time is always inserted, even if it overlaps with the follo
   
 At low modulation (`TON =~ TOFF`) pulses may be skipped.  With a narrow pulse, dead time is inserted twice.  With a skipped pulse, dead time is inserted once (unless full off, i.e. _clamp_).  Dead time is always inserted.
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/low_mod_index.png" width="500" hspace="30">  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/pwm_low_mod_index.png" width="500" hspace="30">  
 
 <br><br>  
 
