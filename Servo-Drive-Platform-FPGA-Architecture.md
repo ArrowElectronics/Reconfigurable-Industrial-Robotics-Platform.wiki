@@ -22,10 +22,13 @@
 ## PWM Implementation  
 
 * Sync generation is split from the actual PWM timer
-* AXI (Arm eXtensible Interface) for interaction with the software application on embedded Arm Cortex-A9 HPS (Hard Processor System)
+* AXI (Advanced eXtensible Interface) for interaction with the software application on embedded Arm Cortex-A9 HPS (Hard Processor System)
 * Interrupts go through AXI as well  
   
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/pwm_ip.png" width="800">  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/pwm_ip.png" width="800" hspace="30">  
+  
+<br>  
+
   
 ### PWM IP I/O  
 
@@ -118,11 +121,66 @@
   
 <br>  
 
+### PWM Timing  
+
+With the _PWM Scheduler_ the user defines a _turn_on_ event and a _turn_off_ event.  There are no assumptions made on modulation.  
+The scheduler runs from [0...MASTER_CNT_MAX].  For symmetric PWM, `t-off = TM-t-on`    
 
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/pwm_timing_diagram.png" width="700" hspace="30">    
+  
+### Dead Time  
+  
+The PWM module inserts dead time under all circumstances​
+* Normal modulation​
+* At modulation index ~0/~max​
+* Transition to/from constantly on/off​
+  * After having entered full on/off we do NOT want to insert dead time​
+* When external sync comes earlier than expected​
+* When external sync comes later than expected  
 
+With external sync it is not known how long the PWM period is going to be, which makes it harder to schedule dead time.​
+At high modulation, dead time can extend into the follow-on PWM period -> dead time cannot be scheduled off the main timer​
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/pwm_dead_time.png" width="500" hspace="30">  
+  
+  
+<br><br>  
+  
+  
+  
+### Calculating Duty Cycles  
 
+Typically a motor-control algorithm outputs duty-cycles (D) for each phase.  Applied phase voltage increases proportionally with D. 
+`D=0.5` means zero voltage, `D<0.5` means negative voltage and `D>0.5` is positive voltage.  
+
+The implemented PWM timer takes _turn-on_ and _turn-off_ time as input. That means the application must _translate_ duty-cycles into _turn-on/turn-off_ times.  With symmetrical PWM and 16-bit fixed-point representation of the duty-cycle, the calculation per phase looks like this:  
+  
+
+        temp = ((uint32_t)duty * PWM_CNT_MAX) >> 17;  
+
+        TON = MASTER_CNT_MAX>>1 - temp;  
+        TOFF = MASTER_CNT_MAX>>1 + temp;  
+
+  
+### High Modulation Index  
+  
+
+At high modulation (`TON=~0` and `TOFF=~ MASTER_CNT_MAX`) pulses may be narrow or skipped.  
+  
+With dead-time insertion, the PWM periods can start to overlap -> turn off for period 1 happens in period 2.  With a narrow pulse, dead time is inserted twice.  And with a skipped pulse dead time is inserted once (unless full on, i.e. _clamp_)
+
+No matter what, dead time is always inserted, even if it overlaps with the following period.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/high_mod_index.png" width="500" hspace="30">  
+  
+<br><br>  
+  
+### Low Modulation Index  
+  
+At low modulation (`TON =~ TOFF`) pulses may be skipped.  With a narrow pulse, dead time is inserted twice.  With a skipped pulse, dead time is inserted once (unless full off, i.e. _clamp_).  Dead time is always inserted.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/low_mod_index.png" width="500" hspace="30">  
 
 <br><br>  
 
