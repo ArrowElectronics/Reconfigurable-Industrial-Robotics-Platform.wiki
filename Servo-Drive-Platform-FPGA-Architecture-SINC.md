@@ -322,6 +322,143 @@ Data are always captured at the update rate of the SINC filter
 
 ### Measurement 1: Continous Mode Without Synchronization
 
+* DECIMATION_RATE = 125​
+* MCLK_DIV  = 4​
+* SCALE = 5​
+* EN_CNT = 5000 (enable at some point within the PWM period)​
+* CFG = 0​
+* IRQ_RATE = 6  
+  
+###### Note: the SINC update rate here is 16.67kHz and data are captured at this rate. ​  The control algorithm and PWM are updated at 10kHz so results are fully comparable with the measurements on the following pages   
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_measure1.png" width="800" hspace="30">  
+  
+<br><br>  
+  
+### Measurement 2: Continous Mode Without Synchronization
+
+* DECIMATION_RATE = 125​
+* MCLK_DIV  = 4​
+* SCALE = 5​
+* EN_CNT = 1500
+* CFG = 0​
+* IRQ_RATE = 10  
+  
+###### SINC and PWM rate are 10KHz   
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_measure2.png" width="800" hspace="30">  
+  
+<br><br>  
+  
+### Measurement 3: Flush Mode
+
+* DECIMATION_RATE = 125​
+* MCLK_DIV  = 4​
+* SCALE = 5​
+* EN_CNT = 8500
+* CFG = 1
+* IRQ_RATE = 3  
+  
+###### SINC and PWM rate are 10KHz   
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_measure3.png" width="800" hspace="30">  
+  
+<br><br>  
+  
+### Comparing Cont. Mode w/o Synchronization and Flush mode at 0 RPM  
+  
+* Noise level with _Continuous Mode_ without synchronization is ~140 cnts
+* Noise level with _Flush_ is ~7 cnts  
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_measure4.png" width="800" hspace="30">  
+  
+<br><br>  ### Comparing Cont. Mode w/o Synchronization and Flush mode at 600 RPM  
+  
+* Notice how the noise amplitude varies over a fundamental period
+* At times measurement point is close to the ideal at other times it is not  
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_measure5.png" width="800" hspace="30">  
+  
+<br><br>  
+
+  
+## Implementation of Integrators and Differentiators  
+  
+### Integrators and Differentiators  
+  
+In it’s purest form a SINC3 filter consists of 3 integrators (accumulators) and 3 differentiators​.  Both accumulators and differentiators are cascaded. ​Accumulators are updated at the modulator clock rate and differentiators are updated at the decimated clock rate.  
+  
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_integrator_differentiator.png" width="800" hspace="30">  
+  
+<br><br>  
+  
+### Integrator Implementation  
+  
+A pure integrator in the z-domain: `1/(1-z)^-1`  
+  
+The integrator has the difference equation: `y[n]=u[n]+y[n-1]`.  To Realize an integrator on an FPGA, a DFF (Type-D Flip Flop) accumulator is commonly used: 
+  
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_integrator_dff.png" width="400" hspace="30">  
+
+<br>  
+  
+This block has the same differential equation as the pure integrator.  
+  
+Cascading 3 integrators in the z-domain:  `(y(z)/u(z))(1/(1-z^-1))^3 = 1/(1-3z^-2 - z^-3)`  
+  
+Giving the difference equation:  `y[n]=u[n]+3y[n-1]-3y[n-2]+y[n-3]  
+  
+Notice how a change in the input at sample _n_ will also change the output at sample _n_.  
+  
+Cascading 3 accumulators:  
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_accumulators.png" width="600" hspace="30">  
+  
+<br>  
+  
+Since this is a clocked circuit, it will take several clocks for a change on the input to affect the output.  
+  
+The difference equations for the cascade accumulators are:    
+
+        y1[n]=u[n]+y1[n-1]  
+        y2[n]=y1[n-1]+y2[n-1]=u[n-1]+y1[n-2]+y2[n-1]  
+        y3[n]=y2[n-1]+y3[n-1]=u[n-2]+y1[n-3]+y2[n-2]+y3[n-1]  
+  
+  
+The figure below shows the step response of 3 cascaded integrators and 3 cascaded accumulators:  
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_step_response.png" width="450" hspace="30">  
+  
+<br>  
+  
+Notice how the accumulators are 2 sample delayed compared to the integrators.  The integrator stage of the SINC filter is running at the modulator clock frequency, so a 2 MCLK delay has little influence on the total delay.  Delay has significant impact on the filter's ability to attenuate higher frequencies.  With the accumulator implementation, we are not getting the expected ENOB (effective number of bits).  
+  
+To get the ideal SINC3 response the cascaded integrators are implemented as pure integrators as shown in the figure below​.  Note how the block consists of two parts: a clocked logic part (flip-flops) and a combinatorial part (summation)​.  This realization requires more gates on the FPGA but it has the desired filter performance​.  
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_integrator.png" width="600" hspace="30">  
+  
+<br><br>  
+  
+### Differentiator Implementation  
+  
+A pure differentiator in the z-domain is:  `y(z)/u(z) = 1 - z^-1`  
+  
+The differentiator has the difference equation `y[n]=u[n]-u[n-1]`  
+  
+To realize a differentiator in an FPGA, a DFF (D Flip Flop) is commonly used: 
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_differentiator.png" width="600" hspace="30">  
+  
+<br>
+
+  
+
+ 
+
+ 
+  
 
 <br>  
 
