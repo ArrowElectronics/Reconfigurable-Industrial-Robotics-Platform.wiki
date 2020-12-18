@@ -6,7 +6,11 @@
 
 
 
+
+
 <br><br>  
+
+***
 
 __[Back to Platform Architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform-Architecture)__  
 
