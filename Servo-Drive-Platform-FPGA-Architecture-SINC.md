@@ -449,15 +449,45 @@ The differentiator has the difference equation `y[n]=u[n]-u[n-1]`
   
 To realize a differentiator in an FPGA, a DFF (D Flip Flop) is commonly used: 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_differentiator.png" width="600" hspace="30">  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_differentiator.png" width="350" hspace="30">  
   
 <br>
 
   
+The previous ADI implementation of a SINC3 cascaded the differentiator like this:​  
+  
+        always @(posedge clk)​  
+            begin​  
+                y1 <= u - u_d;​  
+                y2 <= y1 – y1_d;​  
+                y3 <= y2 – y2_d;  
+                u_d  <= u;​  
+                y1_d <= y1;​  
+                y2_d <= y2;​  
+            end  
+  
+Since everything is clocked, what you effectively get is this:  
 
- 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_cascade_differentiator_old.png" width="700" hspace="30">  
+  
+<br>  
+  
+The differentiator implementation in the ADI demodulation filter has 6 clock settling time and the filter does not have the response of a SINC3.  To get the desired response the differentiators is split into a clocked part and a combinatorial part. The 3 summations are combinatorial and can be put outside the clocked block:  
+  
+        always @ (posedge clk)​  
+            begin​  
+                u_d <= u;​  
+                y1_d <= y1;​  
+                y2_d <= y2;​  
+            end​  
+  
+        assign y1 = u – u_d;​  
+        assign y2= y1 – y1_d;  
+        assign y3 = y2 – y2_d;  
+  
 
- 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/sinc_cascade_differentiator_new.png" width="700" hspace="30">   
+  
   
 
 <br>  
