@@ -98,17 +98,19 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  [LT4356-1] Surge Stopper  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_12.png" valign="middle" />  [AD8628] RIO OpAmp  
 
-The Servo Drive board has the necessary components to drive and sense a 3-phase DC servo motor.
+The Servo Drive option card has the necessary circuits to drive and sense a 3-phase  AC permanent magnet servo motor.
 
-Three (3) PWM signals from the FPGA drive the High-Voltage Gate Driver ([IRS2336D]) which activates the 3 phases of the H-Bridge.
+Six (6) PWM signals from the FPGA drive the High-Voltage Gate Driver ([IRS2336D]) which activates the 3 phases of the power inverter.
 
-Hall Effect sensors in the servo motor send back 120 degree commutation signals, and an optical quadrature encoder which sends back pulses along with 1-pulse per revolution index. These signals pass through this board where they are buffered, or converted from differential to single-ended using the [ADN4662], then sent to the FPGA to implement a Quardature Encoder for position measurements. The board has jumper option (JP1) for using either single-ended or differential encoder outputs from the motor.
+Hall Effect sensors in the servo motor send back 120 degree commutation signals, and an optical quadrature encoder which sends back pulses along with 1-pulse per revolution index. These signals pass through this board where they are buffered, or converted from differential to single-ended using the [ADN4662], then sent to the FPGA to implement a Quadrature Encoder for position measurements. The board has jumper option (JP1) for using either single-ended or differential encoder outputs from the motor.
 
-Current is measured, in two (2) of the phases driving the Servo Motor, and the servo motor using an isolated 16-bit &Sigma;-&Delta; modulator ([ADuM7701-8]). An Op-Amp ([AD8628]) measures current through the H-Bridge and feeds it back to the ISR2336D. The three (3) 1-bit data from the modulators go to the FPGA where they are used to implement a SINC Filter.
+Current is measured, in two (2) of the phases driving the Servo Motor using resistive shunts and isolated 16-bit &Sigma;-&Delta; modulator ([ADuM7701-8]). For overcurrent protection, an Op-Amp ([AD8628]) measures the DC-link current and feeds it back to the ISR2336D. The DC-link voltage is also measured with an isolated 16-bit &Sigma;-&Delta; modulator (ADuM7701-8). The three (3) 1-bit data from the modulators go to the FPGA where modulation is done with SINC Filters.
 
 The board has a Servo Motor power surge stopper ([LT4356-1]) which provides overcurrent protection and stops high voltage surges.
 
-The power supply stage gets 12VDC through the FMC connector and steps it down to 5V using the [ADP2384] which then goes through a pair of 5V-5V DC isolation converters ([ADuM5000]) which independently power 2 modulators sensing servo windings W and V. 3.3V is supplied via the VADJ_3 and VADJ_4 pins of FMC connector.
+The power supply stage gets 12VDC through the FMC connector and steps it down to 5V using the [ADP2384] which then goes through a pair of 5V-5V DC isolation converters ([ADuM5000]) which independently power 2 modulators sensing servo windings W and V. 3.3V is supplied via the VADJ_3 and VADJ_4 pins of the FMC connector.
+
+The Servo Drive option card’s maximum ratings are 48VDC input and 4.5ARMS output current.
 
 <br><br>
 
