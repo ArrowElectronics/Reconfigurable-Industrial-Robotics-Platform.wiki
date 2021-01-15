@@ -1,4 +1,4 @@
-
+Instructions for build the software are detailed on the [Critical Link Repository](https://github.com/CriticalLink/ArrowCMR)
 
 ***
 
