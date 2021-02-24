@@ -1,4 +1,4 @@
-
+What needs to be installed?? Python ?? Command line  / IDE ??
 
 ***
 
