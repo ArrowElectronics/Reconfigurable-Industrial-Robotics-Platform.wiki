@@ -40,4 +40,9 @@ The main functions implemented on the ARM Cortex A9 are:
 -	**Current Control**: field-oriented motor-control algorithm based on _d-axis_ and _q-axis_ current control.
 -	**Speed Control**: motor-speed control loop.
   
-<br>  
+
+<br><br>  
+
+***
+
+__[Back to Platform Architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform-Architecture)__  
