@@ -4,6 +4,8 @@
 1. [Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-uboot)
 1. [Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Update-the-SD-Card)
   
+
+https://github.com/CriticalLink/ArrowCMR#cmr-bare-metal-application
 <br>  
   
 
