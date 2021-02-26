@@ -2,10 +2,11 @@
 
 
 # Table of Contents
+1. [System architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-System-Architecture)
 1. [Theory of Operation](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Theory-of-Operation)
 1. [Board architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture)
 1. [FPGA architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-FPGA-Architecture)
-1. [System architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-System-Architecture)
+
 
 
   
