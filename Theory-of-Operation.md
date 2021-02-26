@@ -1,54 +1,64 @@
-Motor Control Demo 
+# _Under construction_  
+## Motor Control Demo 
 
-The Motor Control Demo utilizes 4 different Demo Modes that illustrate the importance of SINC filter and control algorithm synchronization. The Demo Modes configure the system to showcases both optimal as well as non-optimal current measurement and its relation to execution of the motor control algorithm. The user can interact with the servo drive and monitor the performance of current feedback in real time. The following sections describe the details of the demo and the various demo modes. Following that, the GUI is introduced and a step by step guide to running the demo is presented. 
+The Motor Control Demo utilizes 4 different _Demo Modes_ that illustrate the importance of _SINC_ filter and control algorithm synchronization. The _Demo Modes_ configure the system to showcases both optimal as well as non-optimal current measurement and its relation to execution of the motor control algorithm. The user can interact with the servo drive and monitor the performance of current feedback in real time. The following sections describe the details of the demo and the various demo modes. Following that, the GUI is introduced and a step by step guide to running the demo is presented.  
+  
+When it comes to feedback for the motor control algorithm, the most critical part is phase-current measurement. _Figure 1_ shows the servo drive system consisting of a 3-phase AC motor which is driven by a switching inverter. Two resistive shunts in series with the phases together with two isolated sigma-delta ADCs are used to measure the phase currents and provide feedback for the motor control algorithm. The quality of the feedback is directly related to both dynamic and steady-state performance of the system. As control performance increases, the system becomes more and more sensitive to non-ideal effects such as timing accuracy, offset/gain errors and synchronization of multiple feedback channels. While the performance of the ADC is important, there is a high risk of introducing non-ideal effects in the rest of the feedback path as well.  
+  
+<br>  
 
-When it comes to feedback for the motor control algorithm, the most critical part is phase current measurement. Figure 1 show the servo drive system consisting of a 3 phase AC motor which is driven by a switching inverter. Two resistive shunts in series with the phases together with two isolated sigma-delta ADC are used to measure the phase currents and provide feedback for the motor control algorithm. The quality of the feedback is directly related to both dynamic and steady-state performance of the system. As control performance increases, the system becomes more and more sensitive to non-ideal effects such as timing accuracy, offset/gain errors and synchronization of multiple feedback channels. While the performance of the ADC is important, there is a high risk of introducing non-ideal effects in the rest of the feedback path as well.  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig1_motor_control_system.png" width="600" hspace="80" />  
+  
+<br><br>  
+  
+  
 
- 
+The typical signal chain, when using a sigma-delta ADC, is shown in Figure 2. An analog input voltage is created by letting the phase current pass through a resistive shunt. The sigma-delta ADC converts the analog signal into 1-bit data stream and provides galvanic isolation so everything that follows the ADC is isolated from the motor phase potential. Following the converter is demodulation in the form of a filter. The filter converts the 1-bit signal into a multi-bit signal (M—bit) and brings the data update rate down through the process of decimation. While the decimation in the filter lowers the data rate, typically it is still too high to match the update rate of the control algorithm. To solve this a final down-sampling stage is added.   
 
-Figure 1 Motor control system with isolated sigma-delta ADC for phase current feedback. 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig2_sigma_delta_chain.png" width="800" hspace="80" />  
+    
+<br>  
+    
 
-The typical signal chain, when using a sigma-delta ADC, is shown in Figure 2. An analog input voltage is created by letting the phase current pass through a resistive shunt. The sigma-delta ADC converts the analog signal into 1-bit data stream and provides galvanic isolation so everything that follows the ADC is isolated from the motor phase potential. Following the converter is demodulation in the form of a filter. The filter converts the 1-bit signal into a multi-bit signal (M—bit) and brings the data update rate down through the process of decimation. While the decimation in the filter lowers the data rate, typically it is still too high to match the update rate of the control algorithm. To solve this a final down-sampling stage is added. 
+## SINC Filter Synchronization 
 
- 
+_Sigma-delta ADCs_ and _SINC filters_ are often criticized for being difficult to control in the time domain and for their lack of a defined sampling instant. When compared to a conventional ADC, with a dedicated sample-hold circuit, there is some reason for these concerns. However, there are ways to work around this. As will be shown in this section, it is crucial to synchronize the _SINC filter_ to the rest of the system and to _sample_ the phase current at the right instant. If this is not done correctly the resulting measurement will suffer from significant distortion.  
 
-Figure 2 Sigma-delta signal chain for phase current measurement. 
+The output from a SINC filter is not a representation of what the input to the sigma-delta ADC is at that instant. Rather, the output is a weighted average of what the input was during a windowed period in the past. This behavior is due to the filter’s impulse response. The left side of _Figure 3_ shows the impulse response of a _SINC3_ with a decimation rate of 5. The figure shows how the filter output is a weighted sum of the input sequence which gives most weight to samples at the center and less weight to samples at the beginning/end. 
 
-SINC Filter Synchronization 
-
-Sigma-delta ADCs and SINC filters are often criticized for being difficult to control in the time domain and for their lack of a defined sampling instant. When compared to a conventional ADC, with a dedicated sample-hold circuit, there is some reason for these concerns. However, there are ways to work around this. As will be shown in this section, it is crucial to synchronize the SINC filter to the rest of the system and to ‘sample’ the phase current at the right instant. If this is not done correctly the resulting measurement will suffer from significant distortion.  
-
-The output from a SINC filter is not a representation of what the input to the sigma-delta ADC is at that instant. Rather, the output is a weighted average of what the input was during a windowed period in the past. This behavior is due to the filter’s impulse response. The left side of Figure 3 shows the impulse response of a SINC3 with a decimation rate of 5. The figure shows how the filter output is a weighted sum of the input sequence which gives most weight to samples at the center and less weight to samples at the beginning/end. 
-
-Before proceeding, a few basic definitions are needed. The sigma-delta ADC clock, also called the modulator clock, is referred to as fmod. The decimation rate (DR) determines the decimation frequency (fdec) and is linked to fmod as shown in equation : 
+Before proceeding, a few basic definitions are needed. The _sigma-delta ADC clock_, also called the _modulator clock_, is referred to as _fmod_. The decimation rate (DR) determines the decimation frequency (fdec) and is linked to fmod as shown in equation (1.1):  
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/decimation_rate.png" width="450" hspace="200" /> 
 
 	 
 
 The right side of Figure 3 shows the effect the impulse response has on the filter’s step response. As the step is applied, the filter output is unaffected, and it takes 3 full decimation cycles before the filter reaches steady state. Based on this, some important properties of a SINC3 filter can be stated: 
 
-The group delay is 1.5 decimation cycles long 
+* The group delay is 1.5 decimation cycles long 
 
-The settling time is 3 decimation cycles long 
+* The settling time is 3 decimation cycles long 
 
 These properties are very important when it comes to synchronizing the filter to the control system. 
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig3_SINC_filter_IR.png" width="800" hspace="80" />
+
+
+
+Before discussing SINC filter synchronization, the characteristics of the input signal must be defined. This, in turn, will define what the filter must be synchronized to.  
+
+_Figure 4_ shows a simulated phase current of a 3-phase permanent magnet motor driven by a voltage source inverter. The modulation scheme is Space Vector PWM, and the switching frequency is 10kHz. The motor is loaded to 5A peak phase current and the rotational speed is 3000rpm. With 3 pole-pairs this results in an electrical fundamental period of 6.67ms. 
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig4_motor_phase_current.png" width="500" hspace="80" />
+  
+<br><br>  
+
+The phase current can be seen as two components: an _averagecomponent_ and a _switching component_. For control purposes, only the average component of the current is of interest, so the switching component must be fully removed. The most common way to extract the average component is to sample the signal synchronized to the PWM waveform applied to the motor terminals. This is illustrated in _Figure 5_. The top signal shows the switching waveform of a phase current, the middle signal shows a high-side PWM signal for the corresponding inverter phase-leg and the lower signal shows the synchronizing signal from the PWM timer. The PWM Synchronization signal is asserted at the beginning- and the center of a PWM-cycle. For simplicity, it is assumed that all three phases run with a duty-cycle of 50% which means there is only one rising slope and one falling slope of the current.  At the rising edge of PWM Synchronization signal the current assumes its average value so if the currents are sampled at exactly this instant, the switching component is fully suppressed.  Effectively, the sample-hold circuit is equivalent to a filter with infinite attenuation at the switching frequency. 
+
  
 
-Figure 3 Left: SINC filter impulse response for a filter with decimation rate of 5. Right: SINC filter step response and relation to impulse response. 
-
-Before discussing SINC filter synchronization the characteristics of the input signal must be defined. This in turn will define what the filter must be synchronize to.  
-
-Figure 4 shows a simulated phase current of a 3-phase permanent magnet motor driven by a voltage source inverter. The modulation scheme is Space Vector PWM, and the switching frequency is 10kHz. The motor is loaded to 5A peak phase current and the rotational speed is 3000rpm. With 3 pole-pairs this results in an electrical fundamental period of 6.67ms. 
-
- 
-
-Figure 4 Motor phase current with Space Vector Pulse Width Modulation. 
-
-The phase current can be seen as two components; an average- and a switching component. For control purposes, only the average component of the current is of interest so the switching component must be fully removed. The most common way to extract the average component is to sample the signal synchronized to the PWM waveform applied to the motor terminals. This is illustrated in Figure 5. The top signal shows the switching waveform of a phase current, the middle signal shows a high-side PWM signal for the corresponding inverter phase-leg and the lower signal shows the synchronizing signal from the PWM timer. The PWM Synchronization signal is asserted at the beginning- and the center of a PWM-cycle. For simplicity, it is assumed that all three phases run with a duty-cycle of 50% which means there is only one rising slope and one falling slope of the current.  At the rising edge of PWM Synchronization signal the current assumes its average value so if the currents are sampled at exactly this instant, the switching component is fully suppressed.  Effectively, the sample-hold circuit is equivalent to a filter with infinite attenuation at the switching frequency. 
-
- 
-
-Figure 5 Measuring phase current at the beginning and center point of a PWM period attenuates the current ripple. 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig5_measuring_phase_current.png" width="700" hspace="80" />
+  
+<br><br> 
 
 When this kind of sampling is applied to the waveform shown in Figure 4, the result is shown on the left of Figure 6. The right side shows a close-up of the actual phase current and the sampled current. Note how the sample-hold process completely removes the ripple.   
 
