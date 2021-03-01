@@ -115,54 +115,65 @@ A sigma-delta ADC samples continuously and the SINC filter outputs multiple meas
 
 The source of the problem is that the impulse response is not locked to the switching component of current which in turn is locked to PWM. The solution is to select the decimation rate so that there are a fixed integer number of decimation cycles per PWM period. For example, with a PWM frequency of 10kHz, a modulator clock of 20MHz and a decimation rate of 200, there is exactly 10 decimation cycles per PWM period. With a fixed number of decimation cycles per PWM period, the impulse response is always locked to PWM  and the measurement used for feedback is captured at the same point within the PWM cycle.  
 
-However, not only does the impulse response need to be locked to PWM. It is also very important to correctly align the phase of the impulse response with respect to PWM. With the center of the impulse response located around the beginning or around the center of a PWM period, where the phase current is exactly at its average value, the harmonic error is eliminated. Around these points the switching waveform is symmetrical so by having an equal number of measurement points on either side, the ripple component averages average out. 
+However, not only does the impulse response need to be locked to PWM. It is also very important to correctly align the phase of the impulse response with respect to PWM. With the center of the impulse response located around the beginning or around the center of a PWM period, where the phase current is exactly at its average value, the harmonic error is eliminated. Around these points the switching waveform is symmetrical, so by having an equal number of measurement points on either side, the ripple component averages average out. 
 
 _Figure 10_ shows the impulse response centered at the beginning of a switching period. Around this point the switching waveform is symmetrical so by having an equal number of measurement points on either side, the ripple component averages out to zero around this point. 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig10_impulse_response.png" width="750" hspace="80" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig10_impulse_response.png" width="780" hspace="60" />  
   
 <br>  
  
 
-With the impulse response locked and centered around the instant of average current the resulting measurement is shown in Figure 11 A and the measurement error is shown in Figure 11 B. Similar to an ideally sampled measurement the signal is free of both white noise and gain error. 
+With the impulse response locked and centered around the instant of average current, the resulting measurement is shown in _Figure 11 A_ and the measurement error is shown in _Figure 11 B_. Similar to an ideally sampled measurement the signal is free of both white noise and gain error. 
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig11_sampled_output_From SINC.png" width="780" hspace="60" />  
+  
+<br>  
 
  
 
-Figure 11 (A) Sampled output from SINC filter when the SINC filter impulse response is locked to PWM and centered around the instant of average current. (B) Measurement error. 
+The presented results show the quality of a sigma-delta measurement relies on much more than just the decimation rate. The common belief that increasing the decimation rate will result in higher effective number of bits is only true in the absence of aliasing. Controlling the filter update rate and phase with respect to the input signal is much more important than the decimation rate. As an example, compare _Figure 8_, which was based on a decimation rate of `256`, and _Figure 11_, which was based on a decimation rate of `200`. Lowering the decimation rate improved the measurement significantly. 
 
-The presented results show the quality of a sigma-delta measurement relies on much more than just the decimation rate. The common belief that increasing the decimation rate will result in higher effective number of bits is only true in the absence of aliasing. Controlling the filter update rate and phase with respect to the input signal is much more important than the decimation rate. As an example, compare Figure 8, which was based on a decimation rate of 256, and Figure 11, which was based on a decimation rate of 200. Lowering the decimation rate improved the measurement significantly. 
+## SINC Filters Optimized for Synchronization 
 
-SINC Filters Optimized for Synchronization 
+An alias-free sigma-delta measurement is possible by correct alignment of the SINC filter impulse response to PMW. While the method is straight forward it is difficult, and in many cases impossible, to find a system configuration that gives the desired result. To illustrate this, assume the SINC filter and the PWM block shares a common system clock source that runs at _fsys_. The modulator clock, `fmclk`, is then determined by equation (1.2). 
 
-An alias free sigma-delta measurement is possible by correct alignment of the SINC filter impulse response to PMW. While the method is straight forward it is difficult, and in many cases impossible, to find a system configuration that gives the desired result. To illustrate this, assume the SINC filter and the PWM block shares a common system clock source that runs at fsys. The modulator clock, fmclk, is then determined by equation . 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fmclk.png" width="450" hspace="200" />  
+  
+	 
+
+Where `Dmclk` is the clock divider for the modulator clock. Similarly, the PWM frequency, `fpwm`, is determined by equation (1.3).  
+   
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fpwm.png" width="450" hspace="215" />  
+  
+	 
+Where `Dpwm` is the clock divider determining the PWM frequency. Finally, the _decimation rate_ (data rate) from the SINC filter is given by equation (1.4).  
+ 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fdec.png" width="450" hspace="210" />  
+  
+	 
+
+Where `Ddec` is the clock divider for the decimated clock. By:  
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fdec_divby_fwm.png" width="450" hspace="210" />  
+  
+	 
+
+Where `N` is an integer. By combining , and :  
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Dpwm_divby_DmclkxDdec.png" width="450" hspace="210" />  
 
 	 
 
- Where Dmclk is the clock divider for the modulator clock. Similarly, the PWM frequency, fpwm, is determined by equation . 
+Clearly, only a limited selection of clock scalers, `Dx`, satisfy . Furthermore, most often there are tight restrictions on how the clock scalers can be selected. For example, a system may be required to run at a certain PWM frequency (say 10kHz) or use a certain modulator clock (say 20MHz). Another complication is the limited number of options when it comes to selecting the modulator clock. For example, if `fsys` is `100MHz` the only reasonable choices for `Dmclk` falls in a limited range of integers `5` to `10` (20MHz down to 10MHz). 
 
-	 
-
-Where Dpwm is the clock divider determining the PWM frequency. Finally, the decimation rate (data rate) from the SINC filter is given by equation . 
-
-	 
-
-Where Ddec is the clock divider for the decimated clock. By: 
-
-	 
-
-Where N is an integer. By combining , and : 
-
-	 
-
-Clearly, only a limited selection of clock scalers, Dx, satisfy . Furthermore, most often there are tight restrictions on how the clock scalers can be selected. For example, a system may be required to run at a certain PWM frequency (say 10kHz) or use a certain modulator clock (say 20MHz). Another complication is the limited number of options when it comes to selecting the modulator clock. For example, if fsys is 100MHz the only reasonable choices for Dmclk falls in a limited range of integers 5 to 10 (20MHz down to 10MHz). 
-
-Given all these restrictions it is very difficult, if not impossible, to find clock scales that give the desired alignment between impulse response and PWM. What typically happens is the user is forced to select clock scalers that satisfy equation rather than selecting clock scales that results in desired PWM frequency, modulator clock and signal-to-noise ratio. Also, if one of the frequencies changes over time it is becomes impossible to find a valid configuration. This is quite common in multi-axes systems where a single motion controller synchronizes multiple motor controllers in a network. 
+Given all these restrictions it is very difficult, if not impossible, to find clock scales that give the desired alignment between impulse response and PWM. What typically happens is the user is forced to select clock scalers that satisfy the equation rather than selecting clock scales that results in desired PWM frequency, modulator clock and signal-to-noise ratio. Also, if one of the frequencies changes over time it becomes impossible to find a valid configuration. This is quite common in multi-axes systems where a single motion controller synchronizes multiple motor controllers in a network. 
 
 While the alignment scheme gives excellent measurement performance it can prove to be impractical. In the following section a new type of SINC filter is presented. The filter offers optimum measurement performance and at the same time allows the user to select all clock dividers independently. 
 
-Flushing SINC Filter 
+### Flushing SINC Filter 
 
-A traditional 3rd order SINC filter is shown in Figure 12. The filter generates the modulator clock to the ADC by scaling the system clock and in return the ADC generates a 1-bit data stream to the filter.  The filter function itself consist of 3 cascaded integrators, 1/(1-z-1), clocked at the same rate as the modulator, and 3 cascaded differentiators, 1-z-1, clocked at the decimated clock. 
+A traditional 3rd-order SINC filter is shown in Figure 12. The filter generates the modulator clock to the ADC by scaling the system clock and in return the ADC generates a 1-bit data stream to the filter.  The filter function itself consist of 3 cascaded integrators, 1/(1-z-1), clocked at the same rate as the modulator, and 3 cascaded differentiators, 1-z-1, clocked at the decimated clock. 
 
  
 
