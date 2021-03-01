@@ -7,7 +7,7 @@ When it comes to feedback for the motor control algorithm, the most critical par
   
 <br>  
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig1_motor_control_system.png" width="600" hspace="80" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig1_motor_control_system.png" width="600" hspace="100" />  
   
 <br><br>  
   
@@ -48,7 +48,7 @@ Before discussing SINC filter synchronization, the characteristics of the input 
 
 _Figure 4_ shows a simulated phase current of a 3-phase permanent magnet motor driven by a voltage source inverter. The modulation scheme is Space Vector PWM, and the switching frequency is 10kHz. The motor is loaded to 5A peak phase current and the rotational speed is 3000rpm. With 3 pole-pairs this results in an electrical fundamental period of 6.67ms. 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig4_motor_phase_current.png" width="500" hspace="80" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig4_motor_phase_current.png" width="500" hspace="100" />
   
 <br><br>  
 
@@ -56,39 +56,44 @@ The phase current can be seen as two components: an _averagecomponent_ and a _sw
 
  
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig5_measuring_phase_current.png" width="700" hspace="80" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig5_measuring_phase_current.png" width="700" hspace="60" />
   
 <br><br> 
 
 When this kind of sampling is applied to the waveform shown in Figure 4, the result is shown on the left of Figure 6. The right side shows a close-up of the actual phase current and the sampled current. Note how the sample-hold process completely removes the ripple.   
 
- 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig6_ideal_sampling_phase_current.png" width="800" hspace="80" />  
+  
+<br><br>  
+  
 
-Figure 6 Ideal sampling of phase current. (A) fundamental period of ideally sampled phase current. (B) close-up look at phase current and sampled phase current 
+A per-unit representation of the sampled current is used where `0A` is mapped to `0.5` and _full scale_ is `8A`. This scaling is chosen for easier comparison to the sigma-delta measurements that follow. The result shown in Figure 6 is the ideal scenario with only the fundamental component left after sampling. As such, these data can be considered the benchmark to which the sigma-delta measurements will be compared.  
+  
 
-A per-unit representation of the sampled current is used where 0A is mapped to 0.5 and full scale is 8A. This scaling is chosen for easier comparison to the sigma-delta measurements that follow. The result shown in Figure 6 is the ideal scenario with only the fundamental component left after sampling. As such, these data can be considered the benchmark to which the sigma-delta measurements will be compared. 
 
-Sigma-delta measurement and aliasing 
+### Sigma-delta measurement and aliasing 
 
 With the ideal sample-hold ADC, it is possible to extract the fundamental component because of tight control of the sampling instant. However, sigma-delta conversion is a continuous sampling process and the ripple component will inevitably be part of the measurement.  
 
-With sigma-delta conversation there is a close link between decimation rate and signal-to-noise ratio (SNR). The higher the decimation rate is, the more effective number of bits (ENOB) of the output. The downside is as decimation rate increases the group delay also increases so the designer has to compromise between signal resolution and delay in the feedback chain. As a general rule the delay must be kept small compared to the control cycle period. For motor control, typical decimation rates fall in the range of 128 to 256 which provides a good compromise between SNR and group delay.  
+With sigma-delta conversation there is a close link between _decimation rate_ and _signal-to-noise ratio_ (_SNR_). The higher the decimation rate is, the more effective number of bits (_ENOB_) of the output. The downside is as decimation rate increases the group delay also increases so the designer has to compromise between signal resolution and delay in the feedback chain. As a general rule the delay must be kept small compared to the control cycle period. For motor control, typical decimation rates fall in the range of 128 to 256 which provides a good compromise between SNR and group delay.  
 
-Suppose the phase current shown in Figure 4 is measured with a sigma-delta ADC clocked at 20MHz and the data stream is demodulated by a SINC3 using a decimation rate of 256. The result is shown in Figure 7 A. 
+Suppose the phase current shown in Figure 4 is measured with a sigma-delta ADC clocked at 20MHz and the data stream is demodulated by a SINC3 using a decimation rate of 256. The result is shown in Figure 7 A.   
 
- 
-
-Figure 7 (A) output from SINC filter. (B) close-up look at actual phase current and decimated output from SINC filter. 
-
-The fundamental component of the phase current is obvious, but the measured signal is very noisy when compared to the ideal sampling shown in Figure 6 A. So while the ADC and SINC filter by themselves provide impressive ENOB numbers, the quality of the feedback signal is quite poor. The reason for this can be seen in Figure 7 (B) which shows a close-up of the SINC filter output and the actual phase current. Notice how the 10kHz switching component of the phase current is phase shifted but hardly attenuated by the SINC filter. Now, suppose the motor control algorithm is executed once per PWM period and that the latest SINC filter output is read at the beginning of the period. Effectively the SINC filter output is down sampled to match the update rate of the control algorithm. The down sampling and resulting signal are shown as ‘Sampled SINC Output’ in Figure 7 (B). When a full fundamental period is filtered and sampled at the PWM rate, the result is shown in Figure 8 (A). 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig7_output_from_SINC.png" width="800" hspace="80" />  
+  
+<br><br>  
 
  
 
+The fundamental component of the phase current is obvious, but the measured signal is very noisy when compared to the ideal sampling shown in Figure 6 A. So while the ADC and SINC filter by themselves provide impressive ENOB numbers, the quality of the feedback signal is quite poor. The reason for this can be seen in Figure 7 (B) which shows a close-up of the SINC filter output and the actual phase current. Notice how the _10kHz switching component_ of the phase current is phase shifted but hardly attenuated by the SINC filter. Now, suppose the motor control algorithm is executed once per PWM period and that the latest SINC filter output is read at the beginning of the period. Effectively the SINC filter output is down sampled to match the update rate of the control algorithm. The down sampling and resulting signal are shown as _Sampled SINC Output_ in Figure 7 (B). When a full fundamental period is filtered and sampled at the PWM rate, the result is shown in Figure 8 (A).  
+
  
-
-Figure 8 (A) Sampled output from SINC filter. (B) Measurement error. 
-
-It is clear the phase current measurement is highly distorted and would lead to poor control performance. Increased torque ripple and a need to reduce bandwidth of the current control loop should be expected. If the measurement in Figure 8 A is subtracted from the ideal measurement (Figure 5 A) the error is obtained, see Figure 8 B. The error is approximately 7% of the full scale signal which is very far from matching the expected 14 ENOB.  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig8_sampled_output_from SINC.png" width="800" hspace="80" />  
+  
+<br><br>  
+ 
+ 
+It is clear the phase current measurement is highly distorted and would lead to poor control performance. Increased torque ripple and a need to reduce bandwidth of the current control loop should be expected. If the measurement in Figure 8 A is subtracted from the ideal measurement (Figure 5 A) the error is obtained, see Figure 8 B. The error is approximately `7%` of the full scale signal which is very far from matching the expected `14 ENOB`.  
 
 The example demonstrates a very common operating mode of sigma-delta based current measurement and it has led designers to conclude sigma-delta ADCs are unsuited for motor drives. However, the example does not demonstrate the poor performance of the ADC itself. Rather, it demonstrates poor performance of the remaining signal chain because it is not properly set up for phase current measurement.  
 
@@ -96,13 +101,15 @@ The ADC samples the input signal at several mega-hertz (typically 10-20MHz), and
 
 To avoid aliasing the signal must be free of energy above half the down-sampling frequency, as per standard sampling theory. In the example the signal was down-sampled to 10kHz so any noise at 5kHz or higher will fold into the measurement. As shown, there was plenty of 10kHz switching noise left in the signal after the SINC filter. One option to attenuate the 10kHz noise is to increase the decimation rate but doing so would result in unacceptable long group delay. A different approach is needed. 
 
-Improving Measurement Through Synchronization 
+### Improving Measurement Through Synchronization 
 
-The main problem with the approach discussed in the previous section is illustrated in Figure 9. The output from the SINC filter is read at some instant uncorrelated to the switching component of the phase current. When the output is read, the filter delivers a weighted average of the input signal according to the impulse response. Sometimes this weighted average spans the low point of the switching waveform and sometimes it spans the highpoint.  As a result, the signal used as feedback contains significant random noise with frequencies from 0Hz to half the PWM frequency. 
-
+The main problem with the approach discussed in the previous section is illustrated in _Figure 9_. The output from the SINC filter is read at some instant uncorrelated to the switching component of the phase current. When the output is read, the filter delivers a weighted average of the input signal according to the impulse response. Sometimes this weighted average spans the low point of the switching waveform and sometimes it spans the highpoint.  As a result, the signal used as feedback contains significant random noise with frequencies from 0Hz to half the PWM frequency. 
+  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig9_impulse_response.png" width="700" hspace="80" />  
+  
+<br><br>  
  
 
-Figure 9 The impulse response is uncorrelated to the switching waveform. 
 
 A sigma-delta ADC samples continuously and the SINC filter outputs multiple measurements per PWM cycle (typically 10-20). Since each measurement spans 3 decimation cycles the impulses responses overlap. For simplification, only 3 of these measurement/impulses responses are shown Figure 9. 
 
@@ -110,11 +117,12 @@ The source of the problem is that the impulse response is not locked to the swit
 
 However, not only does the impulse response need to be locked to PWM. It is also very important to correctly align the phase of the impulse response with respect to PWM. With the center of the impulse response located around the beginning or around the center of a PWM period, where the phase current is exactly at its average value, the harmonic error is eliminated. Around these points the switching waveform is symmetrical so by having an equal number of measurement points on either side, the ripple component averages average out. 
 
-Figure 10 shows the impulse response centered at the beginning of a switching period. Around this point the switching waveform is symmetrical so by having an equal number of measurement points on either side, the ripple component averages out to zero around this point. 
+_Figure 10_ shows the impulse response centered at the beginning of a switching period. Around this point the switching waveform is symmetrical so by having an equal number of measurement points on either side, the ripple component averages out to zero around this point. 
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig10_impulse_response.png" width="750" hspace="80" />  
+  
+<br>  
  
-
-Figure 10 The impulse response is locked to the switching period and aligned to the ideal measurement point. 
 
 With the impulse response locked and centered around the instant of average current the resulting measurement is shown in Figure 11 A and the measurement error is shown in Figure 11 B. Similar to an ideally sampled measurement the signal is free of both white noise and gain error. 
 
