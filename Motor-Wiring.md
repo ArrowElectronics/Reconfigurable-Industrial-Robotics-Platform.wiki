@@ -1,4 +1,4 @@
-# Motor Wiring
+# Moons SM0401HE2-KCD-NNV 3-phase Permanent Magnet Servo Motor Wiring
 
 The Servo Motor has two (2) wire harnesses which are terminated by Phoenix connectors.
 
