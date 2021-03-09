@@ -2,7 +2,7 @@
 
 This board has four (4) LPC FMC Connectors.
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/lpc_fmc_1.png" width="700">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/motor_encoder.png" width="400">
 
 <br><br>
 ## FMC #1 Pinout
@@ -11,3 +11,7 @@ This board has four (4) LPC FMC Connectors.
 | --- | --- | --- | --- | --- |
 |J5-C1|GND|GND|||
 |J5-C2|DP0_C2M_P||||
+
+***
+
+#### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
