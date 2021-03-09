@@ -1,16 +1,46 @@
-# Critical Link CMR Connector Pin Assignments
+# Motor Wiring
 
-This board has four (4) LPC FMC Connectors.
-
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/motor_encoder.png" width="400">
+The Servo Motor has two (2) wire harnesses which are terminated by Phoenix connectors.
 
 <br><br>
-## FMC #1 Pinout
 
-|FMC Pin|FMC Signal name|Signal Name|FPGA Pin|FPGA Ball|
-| --- | --- | --- | --- | --- |
-|J5-C1|GND|GND|||
-|J5-C2|DP0_C2M_P||||
+## Servo Motor Encoder wiring connections
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder.png" width="400">
+
+
+|Signal|Wire Color|Connector Pin #|
+| :-: | --- | :-: |
+|+5V|Red|1|
+|GND|Black|2|
+|U+|Brown|3|
+|U-|Brown/Black|NC|
+|V+|Grey|4|
+|V-|Grey/Black|NC|
+|W+|White|5|
+|W-|White/Black|NC|
+|A+|Blue/Black|6|
+|A-|Blue|7|
+|B+|Green|8|
+|B-|Breen/Black|9|
+|Z+|Yellow|10|
+|Z-|Yellow/Black|11|
+|Shield|Exposed Wire|NC|
+
+<br><br>
+
+## Servo Motor Winding wiring connections
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Winding.png" width="200">
+
+|Signal|Wire Color|Connector Pin #|
+| :-: | --- | :-: |
+|U|Red|1|
+|V|Yellow|2|
+|W|Blue|3|
+|Earth|Yellow/Green|4|
+
+<br><br>
 
 ***
 
