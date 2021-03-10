@@ -3,7 +3,7 @@
 The Servo Drive Demo Kit is comprised of three (3) components:
 * Analog Devices [Servo Drive mezzanine board]
 * Critical Link [CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
-* 24VDC Permanent Magnet Servo Motor ([M-2310P-LN-04D])
+* Moons 24VDC Permanent Magnet Servo Motor ([SM0801AE4-KCD-NNV])
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
@@ -19,7 +19,52 @@ The CSEL and MSEL pins have been pre-configured for this kit at the factory as s
 
 ## Assemble the Hardware
 
-### 1. Insert Motor Cables into Motor Drive board
+### 1. Moons SM0401HE2-KCD-NNV 3-phase Permanent Magnet Servo Motor Wiring
+
+The Servo Motor has two (2) wire harnesses which are terminated by Phoenix connectors.
+<br><br>
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/SM0401HE2-KCD-NNV.jpg" width="400">
+
+<br>
+
+####    Servo Motor Encoder wiring connections
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder.png" width="400">
+
+
+|Signal|Wire Color|Connector Pin #|
+| :-: | --- | :-: |
+|+5V|Red|1|
+|GND|Black|2|
+|U+|Brown|3|
+|U-|Brown/Black|NC|
+|V+|Grey|4|
+|V-|Grey/Black|NC|
+|W+|White|5|
+|W-|White/Black|NC|
+|A+|Blue/Black|6|
+|A-|Blue|7|
+|B+|Green|8|
+|B-|Breen/Black|9|
+|Z+|Yellow|10|
+|Z-|Yellow/Black|11|
+|Shield|Exposed Wire|NC|
+
+<br><br>
+
+####    Servo Motor Winding wiring connections
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Winding.png" width="200">
+
+|Signal|Wire Color|Connector Pin #|
+| :-: | --- | :-: |
+|U|Red|1|
+|V|Yellow|2|
+|W|Blue|3|
+|Earth|Yellow/Green|4|
+
+### 2. Insert Motor Cables into Motor Drive board
 
    - Insert the wide 12-pin connector into J3
 
@@ -31,21 +76,21 @@ The CSEL and MSEL pins have been pre-configured for this kit at the factory as s
    - Insert the 3-pin Motor power connector into J1
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J1.png" width=300 />
 
-### 2. Remove the nuts from the mounting studs of FMC1
+### 3. Remove the nuts from the mounting studs of FMC1
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/nuts.png" width=300 />
 
-### 3. Insert the Servo Motor Drive board into FMC1 
+### 4. Insert the Servo Motor Drive board into FMC1 
 
 Align the 2 holes on the Servo Drive board to the 2 mounting studs and pressing the board into the __FMC1__ connector. Replace the nuts and tighten them.
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/studs.png" width=300 />
 
-### 4. Connect USB
+### 5. Connect USB
 
 Connect a micro-USB-B to J3 on the Critical Link CMR Dev. kit, and it USB-A end to a PC
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/hardware_usb.png" width=300 />
 
-### 5. Connect Dev. kit power
+### 6. Connect Dev. kit power
 
 Use the supplied AC-DC 12V power supply and plug its barrel connector in J12
 
@@ -61,4 +106,4 @@ __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurab
 
 [Servo Drive mezzanine board]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#analog-devices-servo-drive-board>
 [CMR Development Kit]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#critical-link-cmr-development-kit>
-[M-2310P-LN-04D]: <https://www.teknic.com/files/product_info/N23_Industrial_Grade_Motors_v6.3.pdf>
+[SM0801AE4-KCD-NNV]: <https://www.moonsindustries.com/p/m2dv-series-ac-servo-motors/sm0801ae4-kcd-nnv-000004611170000229>
