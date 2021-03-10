@@ -106,4 +106,4 @@ __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurab
 
 [Servo Drive mezzanine board]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#analog-devices-servo-drive-board>
 [CMR Development Kit]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#critical-link-cmr-development-kit>
-[SM0401HE4-KCD-NNV]: <https://www.moonsindustries.com/p/m2dv-series-ac-servo-motors/sm0401he4-kcd-nnv>
+[SM0401HE4-KCD-NNV]: <https://www.moonsindustries.com/p/m2dc-series-dc-low-voltage-servo-motors/sm0401he4-kcd-nnv-000004611170000383>
