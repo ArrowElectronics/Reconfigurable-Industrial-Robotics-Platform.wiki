@@ -3,7 +3,7 @@
 The Servo Drive Demo Kit is comprised of three (3) components:
 * Analog Devices [Servo Drive mezzanine board]
 * Critical Link [CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
-* Moons 24VDC Permanent Magnet Servo Motor ([SM0801AE4-KCD-NNV])
+* Moons 24VDC Permanent Magnet Servo Motor ([SM0401AE4-KCD-NNV])
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
 
@@ -106,4 +106,4 @@ __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurab
 
 [Servo Drive mezzanine board]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#analog-devices-servo-drive-board>
 [CMR Development Kit]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#critical-link-cmr-development-kit>
-[SM0801AE4-KCD-NNV]: <https://www.moonsindustries.com/p/m2dv-series-ac-servo-motors/sm0801ae4-kcd-nnv-000004611170000229>
+[SM0401AE4-KCD-NNV]: <https://www.moonsindustries.com/p/m2dv-series-ac-servo-motors/sm0401ae4-kcd-nnv-000004611170000213>
