@@ -173,125 +173,143 @@ While the alignment scheme gives excellent measurement performance it can prove 
 
 ### Flushing SINC Filter 
 
-A traditional 3rd-order SINC filter is shown in Figure 12. The filter generates the modulator clock to the ADC by scaling the system clock and in return the ADC generates a 1-bit data stream to the filter.  The filter function itself consist of 3 cascaded integrators, 1/(1-z-1), clocked at the same rate as the modulator, and 3 cascaded differentiators, 1-z-1, clocked at the decimated clock. 
+A traditional 3rd-order SINC filter is shown in _Figure 12_. The filter generates the modulator clock to the ADC by scaling the system clock, and in return the ADC generates a 1-bit data stream to the filter.  The filter function itself consist of 3 cascaded integrators, `1/(1-z-1)`, clocked at the same rate as the modulator, and 3 cascaded differentiators, `1-z-1`, clocked at the decimated clock. 
 
  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig12_traditional_3rd_order_SINC.png" width="650" hspace="60" />  
+  
+<br><br>  
+ 
+The SINC filter and ADC are operated by continuously applying a clock to both. As a result, the filter outputs data continuously at a fixed rate determined by the decimated clock. The data rate from the filter is typically higher than the update rate of the motor control algorithm, so a number of the filter outputs are rejected. Only when the impulse response is centered around the ideal measurement is the output captured and used as feedback. 
 
-Figure 12 Traditional 3rd order SINC filter. 
+With space-vector modulation the phase current only assumes its average value two times per PWM period. Following this, there are only two possible alias-free SINC data output per PWM cycle, so there really is no need to let the filter run continuously. It is actually sufficient to only enable the measurement when the feedback is needed and then disable at all other times. In other words, the measurement operates in an _on/off_ mode not unlike a conventional ADC.  
 
-The SINC filter and ADC are operated by continuously applying a clock to both. As a result, the filter outputs data continuously at a fixed rate determined by the decimated clock. The data rate from the filter is typically higher than the update rate of the motor control algorithm so a number of the filter outputs are rejected. Only when the impulse response is centered around the ideal measurement is the output captured and used as feedback. 
-
-With space vector modulation the phase current only assumes its average value two times per PWM period. Following this, there are only two possible alias free SINC data output per PWM cycle so there really is no need to let the filter run continuously. It is actually sufficient to only enable the measurement when the feedback is needed and then disable at all other times. In other words, the measurement operates in an on/off mode not unlike a conventional ADC.  
-
-A problem with the on/off mode of operation is the modulator- and filter clocks are derived from the same system clock. That means both the filter and the ADC operate in an on/off mode which is not recommended because it will result in reduced performance. The reason is the modulator in the ADC is a higher order system with a certain settling time and damping. So when first applying a clock to the ADC the modulator needs to settle before the output bit-stream can be trusted. To solve these problems a new filter structure is proposed, see Figure 13. 
+A problem with the _on/off_ mode of operation is the modulator clock and filter clock are derived from the same system clock. That means both the filter and the ADC operate in an _on/off_ mode, which is not recommended because it will result in reduced performance. The reason is the modulator in the ADC is a higher order system with a certain settling time and damping. So when first applying a clock to the ADC, the modulator needs to settle before the output bit-stream can be trusted. To solve these problems a new filter structure is proposed, see _Figure 13_. 
 
  
-
-Figure 13 SINC filter designed for on/off operation and flush of all states 
-
-As the standard SINC filter, the core consists of 3 cascaded integrators and 3 cascaded differentiators. However, the filter has several features that allow for new operating modes. Firstly, the filter has a new Clock Generator function that separates the modulator clock from the integrator clock. That makes it possible to continuously clock the ADC but only enable the integrator clock when obtaining a measurement. Secondly, the filter has a new Filter Control function. With reference to a Synchronization Pulse the control block handles all timing and trigging needed to operate the filter. The primary function of the filter controller is flushing the filter which involves initializing all filter states and timers filter ahead of starting a new measurement as well as enable/disable the integrator clock at the right instances. Finally, the filter has a new Buffer and Interrupt Control unit which sorts through the output data and captures the correct measurement. The Buffer and Interrupt unit also notifies the motor control application by interrupt when a new measurement is ready to be consumed. The timing diagram in Figure 14 shows how the filter operates. 
-
  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig13_SINC_filter.png" width="700" hspace="60" />  
+  
+<br><br>  
+  
+As the standard SINC filter, the core consists of 3 cascaded integrators and 3 cascaded differentiators. However, the filter has several features that allow for new operating modes. Firstly, the filter has a new _Clock Generator_ function that separates the modulator clock from the integrator clock. That makes it possible to continuously clock the ADC but only enable the integrator clock when obtaining a measurement. Secondly, the filter has a new _Filter Control_ function. With reference to a _Synchronization Pulse_ the control block handles all timing and trigging needed to operate the filter. The primary function of the filter controller is flushing the filter which involves initializing all filter states and timers, filter ahead of starting a new measurement, as well as enable/disable the integrator clock at the right instances. Finally, the filter has a new _Buffer and Interrupt Control unit_ which sorts through the output data and captures the correct measurement. The _Buffer and Interrupt unit_ also notifies the motor control application by interrupt when a new measurement is ready to be consumed. The timing diagram in Figure 14 shows how the filter operates.  
+  
 
-Figure 14 Timing diagram of SINC filter operating in an on/off mode. 
-
-To start a measurement a Synchronization Pulse (Sync Pulse) is applied to the Filter Controller. Typically, this pulse indicates the start of a new PWM cycle. The Sync Pulse starts a timer which is configured to expire exactly 1.5 Decimation cycles before the desired measurement point. At this point, the Integrator Clock and Decimated Clock are enabled and the filtering process begins. After 3 Decimation Cycles (settling time of a 3rd order SINC filter) the Buffer and Interrupt Controller captures the Data Output and asserts the Interrupt. In the figure, notice how the measurement is centered around the Synchronization Pulse. The sequence repeats itself at the next Synchronization Pulse.  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig14_timing_diagram_of_SINC.png" width="750" hspace="60" />  
+  
+<br><br>  
+  
+To start a measurement, a _Synchronization Pulse_ (Sync Pulse) is applied to the _Filter Controller_. Typically, this pulse indicates the start of a new PWM cycle. The _Sync Pulse_ starts a timer which is configured to expire exactly 1.5 _Decimation cycles_ before the desired measurement point. At this point, the _Integrator Clock_ and _Decimated Clock_ are enabled and the filtering process begins. After 3 _Decimation Cycles_ (settling time of a 3rd order SINC filter) the _Buffer and Interrupt Controller_ captures the Data Output and asserts the Interrupt. In the figure, notice how the measurement is centered around the _Synchronization Pulse_. The sequence repeats itself at the next Synchronization Pulse.  
 
 The proposed SINC filter solves the problem of synchronization of a conventional SINC filter. The filter and its operating mode do not make any assumptions about PWM frequency, modulator clock or decimation rate. It works equally well with all system configuration and even if the PWM frequency varies over time. Since the filter is effectively reset for every measurement it is also insensitive to drift between the clocks.  
+  
 
-Demo Modes 
 
-The demo system contains 4 preconfigured operating modes (Mode 1 - Mode 4) which the user can preselect from the GUI. The demo modes highlight the phase current measurement techniques discussed above and lets the user monitor the results in real time through plotting window in the GUI.  
+### Demo Modes 
 
-While the control system supports closed loop field-oriented control, some Modes configure the system to run in open loop control (no speed- or current control). A closed current loop is sensitive to measurement noise and the noise will couple through the current loop. By operating in open loop, any effects from the current controllers are eliminated which makes it possible to compare results directly.  
+The demo system contains 4 preconfigured operating modes (_Mode 1_ - _Mode 4_) which the user can preselect from the GUI. The demo modes highlight the phase current measurement techniques discussed above and lets the user monitor the results in real time through plotting window in the GUI.  
 
-For phase current measurement the system has 2 isolated sigma-delta ADC (ADuM7701) followed by two 3rd order SINC filters. The SINC filters are implemented using the design recommendation discussed above including the flushing SINC mode of operation. For comparison, the Modes illustrate both the traditional continuously operating filter as well as the flushing filter. 
+While the control system supports closed-loop field-oriented control, some _Modes_ configure the system to run in open-loop control (no speed- or current control). A closed current loop is sensitive to measurement noise and the noise will couple through the current loop. By operating in open loop, any effects from the current controllers are eliminated which makes it possible to compare results directly.  
 
-Except for alignment to PWM, the Modes configure the system with identical parameters, including decimation rate which is set to 125 in all modes. Any difference in the measurement results can therefore be contributed to the effect of aligning the SINC3 impulse response correctly to PWM or not. The control algorithm is executed at 10kHz and the modulator clock is 12.5MHz. 
+For phase current measurement the system has 2 isolated sigma-delta ADC (ADuM7701) followed by two 3rd order SINC filters. The SINC filters are implemented using the design recommendation discussed above including the flushing SINC mode of operation. For comparison, the _Modes_ illustrate both the traditional continuously operating filter as well as the flushing filter. 
 
-The details and expected results of each Mode are listed below. 
+Except for alignment to PWM, the _Modes_ configure the system with identical parameters, including decimation rate which is set to `125` in all modes. Any difference in the measurement results can therefore be contributed to the effect of aligning the SINC3 impulse response correctly to PWM or not. The control algorithm is executed at `10kHz` and the modulator clock is `12.5MHz`. 
 
-Mode 1: Closed loop FOC with optimum settings of flushing SINC filter 
+The details and expected results of each _Mode_ are listed below. 
 
-In Mode 1 the system operates with full closed loop field-oriented control. Mode 1 is the only close-loop mode and as such not comparable to Mode 2, Mode 3 and Mode 4. It is however, the mode that offers best control performance and demonstrates the capability of the system. A block diagram of the closed loop control algorithm is shown in Figure 15. 
-
+#### Mode 1: Closed loop FOC with optimum settings of flushing SINC filter  
  
 
-Figure 15 The Field Oriented Control Loop Algorithm. 
+In _Mode 1_ the system operates with full closed-loop field-oriented control. _Mode 1_ is the only close-loop mode and as such not comparable to _Mode 2_, _Mode 3_ and _Mode 4_. It is, however, the mode that offers best control performance and demonstrates the capability of the system. A block diagram of the closed loop control algorithm is shown in Figure 15. 
 
-The voltage fed Inverter drives a three-phase ac motor under the control of a PWM modulator. Utilizing Space Vector Modulation (SVPWM), the inverter produces fixed frequency variable duty cycle waveforms, vu, vv and vw, modulated with the target motor voltage and frequency. The motor windings filter the high frequency components and motor current is at the modulation fundamental frequency with some residual ripple.  
+ 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig15_FOC_ctrl_loop.png" width="750" hspace="70" />  
+  
+<br><br> 
 
-As feedback for the control algorithm, the motor currents iv and iw are measured with sigma-delta ADC and the rotor position qr is measured with an incremental encoder. The 3 phase currents are projected on to a 2-phase reference frame using the Clarke transform, which produces ia and ib. Finally, Reverse Park transform is used to project the phase currents onto a rotating reference frame locked to the rotor position. Hereby the feedback for the current controller, id and iq, are obtained. id is aligned with the flux of the permanent magnet on the rotor of the motor and iq is torque producing component of the current. 
+The voltage fed Inverter drives a three-phase ac motor under the control of a PWM modulator. Utilizing _Space Vector Modulation_ (SVPWM), the inverter produces fixed frequency variable duty cycle waveforms, `vu`, `vv` and `vw`, modulated with the target motor voltage and frequency. The motor windings filter the high frequency components, and motor current is at the modulation fundamental frequency with some residual ripple.  
 
-The system has 3 control loops. An outer Velocity Loop and two inner Current Loops. The Velocity Loop controls the motor speed wr by generating a torque command Iq* for the current loop. The Current Loops control the d- and q components of the phase currents by generating voltage references, vd* and vq* for the motor. In this system, the reference for the d-axes current controller, Id*, is always set 0, meaning no field-weakening. 
+As feedback for the control algorithm, the motor currents `iv` and `iw` are measured with sigma-delta ADC and the rotor position `qr` is measured with an incremental encoder. The 3 phase currents are projected on to a 2-phase reference frame using the _Clarke transform_, which produces `ia` and `ib`. Finally, _Reverse Park transform_ is used to project the phase currents onto a rotating reference frame locked to the rotor position. Hereby the feedback for the current controller, `id` and `iq`, are obtained. `id` is aligned with the flux of the permanent magnet on the rotor of the motor and `iq` is the torque producing component of the current. 
 
-The reference voltages, vd* and vq*, are aligned to the rotor position using Forward Park transformation which produces va and vb. These 2-phase AC quantities are transformed into 3 phase quantities using Forward Clark Transform which produces reference voltages, vu, vv and vw, for the Power Inverter. 
+The system has 3 control loops: An outer _Velocity Loop_ and two inner _Current Loops_. The _Velocity Loop_ controls the motor speed `wr` by generating a torque command `Iq*` for the current loop. The _Current Loops_ control the d- and q components of the phase currents by generating voltage references, `vd*` and `vq*` for the motor. In this system, the reference for the d-axes current controller, `Id*`, is always set `0`, meaning no field-weakening. 
+
+The reference voltages, `vd*` and `vq*`, are aligned to the rotor position using _Forward Park transformation_ which produces `va` and `vb`. These 2-phase AC quantities are transformed into 3 phase quantities using _Forward Clark Transform_ which produces reference voltages, `vu`, `vv` and `vw`, for the _Power Inverter_. 
 
 The PWM modulator provides synchronizing triggers for the whole system, including SINC filter, Encoder interface, and execution of the control algorithm. The update rate of the control system is 10kHz. However, the speed loop is down sampled to an update rate of 10kHz. 
 
-The current loops are tuned to a bandwidth of 1kHz. Figure 16 shows measured step responses of both the iq loop (left) and id loop (right). 
+The current loops are tuned to a bandwidth of 1kHz. Figure 16 shows measured step responses of both the `iq` loop (left) and `id` loop (right). 
 
  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig16_current_loop_step_resp.png" width="750" hspace="70" />  
+  
+<br><br>  
+ 
+Control performance of the speed loop is shown in _Figure 17_. Note how the speed reference is rate limited to avoid unrealistic acceleration rates. 
+  
+  
 
-Figure 16 Current Loop step responses. 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig17_speed_loop_step_response.png" width="400" hspace="220" />  
+  
+<br>  
+  
+  
+
+In _Mode 1_, the system operates with optimum settings and a flushing SINC3 filter correctly aligned to PWM. A timing diagram of the SINC filter operating mode is shown in _Figure 18_. 
 
  
-
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig18_SINC_filter_operation.png" width="700" hspace="80" />  
+  
+<br>  
+  
+  
  
+#### Mode 2: Open loop control with optimum settings of flushing SINC filter   
 
-Control performance of the speed loop is shown in Figure 17. Note how the speed reference is rate limited to avoid unrealistic acceleration rates. 
 
- 
-
-Figure 17 Speed Loop step response.  
-
-In Mode 1, the system operates with optimum settings and a flushing SINC3 filter correctly aligned to PWM. A timing diagram of the SINC filter operating mode is shown in Figure 18. 
-
- 
-
-Figure 18 SINC filter operation in Mode 1 and Mode 2. 
-
-Mode 2: Open loop control with optimum settings of flushing SINC filter 
-
-In Mode 2 the SINC filter and current feedback operates with optimum settings and a flushing SINC3 filter exactly like Mode 1, see Figure 18. However, in Mode 2 the control algorithm is open loop, meaning the control algorithm does not utilize any feedback (phase current and rotor angle).  The algorithm simply applies 3 AC voltages to the motor with a frequency determined by the speed reference and an amplitude proportional to the speed reference. 
+In _Mode 2_ the SINC filter and current feedback operates with optimum settings and a flushing SINC3 filter exactly like _Mode 1_, see _Figure 18_. However, in _Mode 2_ the control algorithm is open loop, meaning the control algorithm does not utilize any feedback (phase current and rotor angle).  The algorithm simply applies 3 AC voltages to the motor with a frequency determined by the speed reference and an amplitude proportional to the speed reference. 
 
 Control performance in open loop is quite poor and especially at low speed the motor is not likely to follow the speed reference. In open loop it is recommended to run the motor at ~250rpm which gives stable operation and reasonable current amplitudes. In open loop the speed reference is limited to 500rpm. 
 
 By operating in open loop, any effects from the current controllers are eliminated which makes it possible to compare results from the different operating Modes directly. 
 
-Figure 19 shows the expected results when operating in Mode 2. The left side of Figure 19, shows the phase current measurements when the motor is stopped but the power inverter is switching with a duty-cycle of 50% on all phases (0 rpm). In this operating mode the measurement shows the noise level of the measurement. The right side of Figure 19, shows the phase currents when the motor is running open-loop at 250RPM.  
+_Figure 19_ shows the expected results when operating in _Mode 2_. The left side of Figure 19, shows the phase current measurements when the motor is stopped but the power inverter is switching with a duty-cycle of 50% on all phases (0 rpm). In this operating mode the measurement shows the noise level of the measurement. The right side of Figure 19, shows the phase currents when the motor is running open-loop at `250RPM`.  
 
-The filter is configured to only run for 3 decimation cycles around the ideal measurement point but otherwise disabled. The result is optimal performance of the current feedback system. 
+The filter is configured to only run for 3 decimation cycles around the ideal measurement point but otherwise disabled. The result is optimal performance of the current feedback system.  
+
+  
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig19_mode2.png" width="700" hspace="80" />  
+  
+<br><br>  
+  
+#### Mode 3: Open loop control with optimum settings of continuously operating SINC filter   
+
+
+In _Mode 3_ the motor control algorithm runs open loop and the SINC filter runs continuously. The SINC filter impulse response is locked and correctly aligned to PWM. With the center of the impulse response located around the beginning of a PWM period, where the phase current is exactly at its average value, the harmonic error is eliminated.  
+
+A timing diagram of _Mode 3_ is shown in _Figure 20_. In this example there is an integer number of decimation cycles per PWM period (4) and the impulse response is aligned with the ideal measurement point. Note that once the filter has been started, it runs continuously. 
+
+ 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig20_SINC_filter_mode3.png" width="700" hspace="80" />  
+  
+<br><br>  
+
+
+_Figure 21_ shows measurement results when operating in _Mode 3_. The results in _Figure 21_ are directly comparable with the results in _Figure 19_. As expected, the measurement performance is identical. 
 
  
 
- 
-
-Figure 19 Mode 2: Flushing SINC filter with SINC filter impulse response aligned to PWM. Left 0 RPM; Right 250 RPM. 
-
-Mode 3: Open loop control with optimum settings of continuously operating SINC filter 
-
-In Mode 3 the motor control algorithm runs open loop and the SINC filter runs continuously. The SINC filter impulse response is locked and correctly aligned to PWM. With the center of the impulse response located around the beginning of a PWM period, where the phase current is exactly at its average value, the harmonic error is eliminated.  
-
-A timing diagram of Mode 3 is shown in Figure 20. In this example there is an integer number of decimation cycles per PWM period (4) and the impulse response is aligned with the ideal measurement point. Note that once the filter has been started, it runs continuously. 
+ <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig21_mode3_cont_op.png" width="700" hspace="80" />  
+  
+<br><br> 
 
  
 
-Figure 20 SINC filter operation in Mode 3. 
+#### Mode 4: Open loop control with non-optimum settings of continuously operating SINC filter   
 
-Figure 21 shows measurement results when operating in Mode 3. The results in Figure 21 are directly comparable with the results in Figure 19. As expected, the measurement performance is identical. 
+In _Mode 4_ the motor control algorithm is open loop and the SINC filter runs continuously. In contrast to _Mode 3_, where the SINC filter impulse response was correctly aligned to PWM, the SINC filter is unaligned to PMW in _Mode 4_. There is a non-integer number of decimation cycles per PWM cycle and the phase between SINC filter impulse response and PWM drift over time.  
 
- 
-
- 
-
-Figure 21 Mode 3: Continuous operating mode with SINC filter impulse response aligned to PWM. Left 0 RPM; Right 250 RPM. 
-
-Mode 4: Open loop control with non-optimum settings of continuously operating SINC filter 
-
-In Mode 4 the motor control algorithm is open loop and the SINC filter runs continuously. In contrast to Mode 3, where the SINC filter impulse response was correctly aligned to PWM, the SINC filter is unaligned to PMW in Mode 4. There is a non-integer number of decimation cycles per PWM cycle and the phase between SINC filter impulse response and PWM drift over time.  
-
-A timing diagram of Mode 4 is shown in Figure 20. In this example there is 4 decimation cycles per PWM period. Note that once the filter has been started, it runs continuously. 
+A timing diagram of _Mode 4_ is shown in _Figure 22_. In this example there is 4 decimation cycles per PWM period. Note that once the filter has been started, it runs continuously. 
 
  
 
