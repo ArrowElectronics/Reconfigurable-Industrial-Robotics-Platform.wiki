@@ -1,4 +1,3 @@
-# _Under construction_  
 ## Motor Control Demo 
 
 The Motor Control Demo utilizes 4 different _Demo Modes_ that illustrate the importance of _SINC_ filter and control algorithm synchronization. The _Demo Modes_ configure the system to showcases both optimal as well as non-optimal current measurement and its relation to execution of the motor control algorithm. The user can interact with the servo drive and monitor the performance of current feedback in real time. The following sections describe the details of the demo and the various demo modes. Following that, the GUI is introduced and a step by step guide to running the demo is presented.  
