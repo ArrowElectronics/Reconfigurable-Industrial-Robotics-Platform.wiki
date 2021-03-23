@@ -3,13 +3,13 @@
 The Servo Motor has two (2) wire harnesses which are terminated by Phoenix connectors.
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/SM0401HE2-KCD-NNV.jpg" width="400">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/SM0401HE2-KCD-NNV.png" width="400">
 
 <br>
 
 ## Servo Motor Encoder wiring connections
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder.png" width="400">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder_moons.jpg" width="400">
 
 
 |Signal|Wire Color|Connector Pin #|
@@ -34,7 +34,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 
 ## Servo Motor Winding wiring connections
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Winding.png" width="200">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_winding_moons.jpg" width="200">
 
 |Signal|Wire Color|Connector Pin #|
 | :-: | --- | :-: |
