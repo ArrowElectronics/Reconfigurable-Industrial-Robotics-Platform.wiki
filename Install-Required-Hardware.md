@@ -55,7 +55,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 
 ####    Servo Motor Winding wiring connections
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Winding_moons.jpg" width="200">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_winding_moons.jpg" width="200">
 
 |Signal|Wire Color|Connector Pin #|
 | :-: | --- | :-: |
