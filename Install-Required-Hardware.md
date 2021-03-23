@@ -5,7 +5,7 @@ The Servo Drive Demo Kit is comprised of three (3) components:
 * Critical Link [CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
 * Moons 24VDC Permanent Magnet Servo Motor ([SM0401HE4-KCD-NNV])
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit_moons.png" width="900" />
 
 ## Switch Configuration
 
@@ -24,13 +24,13 @@ The CSEL and MSEL pins have been pre-configured for this kit at the factory as s
 The Servo Motor has two (2) wire harnesses which are terminated by Phoenix connectors.
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/SM0401HE2-KCD-NNV.jpg" width="400">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/SM0401HE2-KCD-NNV.png" width="400">
 
 <br>
 
 ####    Servo Motor Encoder wiring connections
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder.png" width="400">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder_moons.png" width="400">
 
 
 |Signal|Wire Color|Connector Pin #|
@@ -55,7 +55,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 
 ####    Servo Motor Winding wiring connections
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Winding.png" width="200">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Winding_moons.png" width="200">
 
 |Signal|Wire Color|Connector Pin #|
 | :-: | --- | :-: |
@@ -68,13 +68,13 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 
    - Insert the wide 12-pin connector into J3
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J3.png" width=300 />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J3_moons.png" width=300 />
 
    - Insert the 4-pin connector into J2
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J2.png" width=300 />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J2_moons.png" width=300 />
 
    - Insert the 3-pin Motor power connector into J1
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J1.png" width=300 />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/insert_J1_moons.png" width=300 />
 
 ### 3. Remove the nuts from the mounting studs of FMC1
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/nuts.png" width=300 />
@@ -82,7 +82,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 ### 4. Insert the Servo Motor Drive board into FMC1 
 
 Align the 2 holes on the Servo Drive board to the 2 mounting studs and pressing the board into the __FMC1__ connector. Replace the nuts and tighten them.
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/studs.png" width=300 />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/studs_moons.png" width=300 />
 
 ### 5. Connect USB
 
