@@ -1,6 +1,6 @@
 ## Introduction
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit.png" width="900" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit_moons.png" width="900" />
 
 The Servo Drive Demo is based on the Arrow Reconfigurable Industrial Robotics Platform which uses the Critical Link [Connected Motion and Robotics (CMR) board] with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices [Servo Drive FMC mezzanine board]. 
 
