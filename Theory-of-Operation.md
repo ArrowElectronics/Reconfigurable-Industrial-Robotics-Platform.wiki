@@ -395,7 +395,7 @@ The _Hold Frame_ option is used alongside the FFT plot, by saving a freeze-frame
 
 An example of the FFT with _Hold Frame_ is shown in the figure below. This plot was obtained by first running the motor in Mode 2 at 250 RPM (Frame 1 Mode 2: U, V) and second by running the motor in _Mode 4_ at 250 RPM (Phase U, Phase V). Notice how _Mode 4_ shows significant more noise ~3200Hz due to incorrect alignment of the SINC filter impulse response.  
 
- <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig28_comparing_fft.PNG" width="800" hspace="80" />  
+ <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig28_comparing_fft.PNG" width="600" hspace="80" />  
   
 <br>   
 
