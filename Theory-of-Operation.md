@@ -330,7 +330,7 @@ This section details the basic use of the Python Motor Control GUI application. 
 
 There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the _Python Setup_ section. The simpler option is to run the executable (.exe), which has been designed to run on a Windows machine.   
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.png" width="600" hspace="80" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="600" hspace="80" />  
   
 ### Connecting to the Board   
 
