@@ -337,7 +337,7 @@ There are two options available to the user to run this application. There is th
 Once the application launches, the first step is to connect to the board. In the connect frame, there is a dropdown, which contains a list of all available _Serial Ports_ on the computer, and a connect button. Select the port of the board (which can be found on a Windows machine in _Device Manager_) and click __connect__. If a connection is correctly established, the connect button turns green and now displays the text `Disconnect`. You can disconnect from the board either by clicking this button or simply by closing the window.  
   
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig25_connection_ser_port.png" width="700" hspace="80" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig25_connection_ser_port.PNG" width="700" hspace="80" />  
   
 <br>  
   
