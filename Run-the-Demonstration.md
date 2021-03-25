@@ -128,15 +128,7 @@ You can then run this IDE in the current environment from the anaconda prompt by
 
 <br>  
 
-  
-***
-  
-<br>  
-  
-**[Back to Servo Drive Demo Platform Architecture](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform-Architecture)**
  
-
-
 ***
 
 __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)__
