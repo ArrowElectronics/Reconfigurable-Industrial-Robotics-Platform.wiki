@@ -353,7 +353,7 @@ When you have finished using the motor, ensure that the motor is stopped before 
 ### Setting Motor Options  
   
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig27_motor_options_frame.png" width="350" hspace="210" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig27_motor_options_frame.PNG" width="350" hspace="210" />  
   
 <br>  
  
