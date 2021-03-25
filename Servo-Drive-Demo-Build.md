@@ -1,10 +1,10 @@
 # Introduction
 
-This section describes how to download the HDL design from the github repository. The designs can be built by using *make* in a *shell*. The following steps describe how to do this which conclude by calling a makefile with the make command.
+This section describes how to download the HDL and Software design from the github repository. The designs can be built by using *make* in a *shell*. The following steps describe how to do this which conclude by calling a makefile with the make command.
 	
 This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*) and **Quartus&reg;** projects, and then generate and compile them. This approach guarantees quality of results for anyone initially working with these designs.
 
-# Building A Cloned HDL Project
+# Building A Cloned Project using the Virtual Machine
 
 ### 1 - Create a working directory
 
@@ -19,20 +19,20 @@ Create a directory where all the project repositories can be cloned from github.
 
         $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
 
-### 2 - Clone the HDL repository  
+### 3 - Clone the repository  
 - navigate to the directory where the project will be stored  
   
         $ cd servo_motor
         $ git clone  https://github.com/CriticalLink/ArrowCMR.git 
-  
-- then do the following to update the files in the working tree...  
-
-        $ cd ArrowCMR/hw/fpga/cmr_motor_demo
+        $ cd ArrowCMR
         $ git checkout moons_motor
 
-### 3 - Execute the build  
+### 4 - Execute the build  
 
-        $ make rbf  
+        $ cd hw/fpga/cmr_motor_demo
+        $ make rbf
+        This will take a few minutes to complete.
+
         $ make uboot ubootenv
   
 This will actually build 4 components that are required to boot.
@@ -45,6 +45,21 @@ This will actually build 4 components that are required to boot.
 | software/preloader/ubootenv.bin | u-boot environment |
 
 As the preloader is responsible for configuring the FPGA IO pins, you will need to update this image if you change any IO assignments. You will only need to rebuild uboot if you are adding functionality to it. The same is true for the ubootenv target, the default setup will load cmr.bin from the FAT filesystem. If you change the executable name or want to change other boot settings, this target will update the binary uboot environment file, which you can reload onto the sd card.
+
+# Building A Cloned Software Project
+
+The u-boot bootloader is used to load and execute user applications on the MitySoM 5CSX platform. As the ARM CPU is integrated with the FPGA on the CycloneV, building the preloader and u-boot is done as part of the FPGA development process. 
+
+Building u-Boot and the preloader (note the correct MitySoM variant is 5CSX-H5-4YA) is detailed in the following wiki: 
+
+https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Boot_and_Preloader 
+
+### Build the demo application
+
+        $ cd ~/servo_motor/ArrowCMR/sw/ARM/bare-metal/ 
+        $ make
+
+This will build cmr.bin, which you can copy to the SD card to load onto the dev board. 
 
 <br>  
    
