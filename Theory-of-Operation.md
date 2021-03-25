@@ -328,7 +328,7 @@ This section details the basic use of the Python Motor Control GUI application. 
 
 ### Launching The GUI  
 
-There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the _Python Setup_ section. The simpler option is to run the executable (.exe), which has been designed to run on a Windows machine.   
+There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the _Python Setup_ section. The the preferred and simpler option is to run the executable (app.exe), which has been designed to run on a Windows machine.   
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="600" hspace="80" />  
   
@@ -378,7 +378,7 @@ __Log Data__ can be enabled while data is being plotted and continuously logs th
 
 __FFT__ is an option which plots the _Fast Fourier Transform_ of the motor current data. This replaces the _Current-against-time_ data and instead plots _Current-against-frequency_.  
  
-The _Hold Frame_ option is used alongside the FFT plot, by saving a freeze-frame of the current FFT data. This allows the user to compare data from one mode to another. As the motor cannot update it’s mode while it is running the process for displaying one mode against another is as follows:  
+The _Hold Frame_ option is used alongside the FFT plot, by saving a freeze-frame of the current FFT data. This allows the user to compare data from one mode to another. As the motor cannot update its mode while it is running the process for displaying one mode against another is as follows:  
 
 *	Select initial desired mode (e.g. _Mode 2_)
 *	Start the motor 
