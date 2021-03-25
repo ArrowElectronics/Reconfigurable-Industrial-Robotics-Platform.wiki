@@ -346,7 +346,7 @@ Once the application launches, the first step is to connect to the board. In the
 Once connected, the motor can be controlled via the _Motor Control_ frame. Click __Start__ to begin motor operation with the default configuration (_Mode 1_). The motor speed is set to `0 RPM` each time it is started. To change the speed, simply move the slider, or enter a specific value in the motor text field. If the motor does not rotate, ensure that you have correctly connected, and that the motor and carrier board are being powered correctly.
 When you have finished using the motor, ensure that the motor is stopped before closing the program.   
   
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig26_starting_the_motor.png" width="700" hspace="80" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig26_starting_the_motor.PNG" width="700" hspace="80" />  
   
 <br>  
   
