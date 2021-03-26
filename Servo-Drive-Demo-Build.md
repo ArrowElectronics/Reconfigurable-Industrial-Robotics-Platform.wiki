@@ -15,9 +15,9 @@ Create a directory where all the project repositories can be cloned from github.
         $ cd ~
         $ mkdir servo_motor
   
-### 2 - Launch a Nios II Command Shell  
+### 2 - Launch an Embedded Command Shell  
 
-        $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
+        $ ~/intelFPGA_lite/18.1/nembedded/embedded_command_shell.sh
 
 ### 3 - Clone the repository  
 - navigate to the directory where the project will be stored  
@@ -34,6 +34,7 @@ Create a directory where all the project repositories can be cloned from github.
         This will take a few minutes to complete.
 
         $ make uboot ubootenv
+        This will also take a few minutes to complete.
   
 This will actually build 4 components that are required to boot.
 
