@@ -237,7 +237,9 @@ The current loops are tuned to a bandwidth of 1kHz. Figure 16 shows measured ste
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig16_current_loop_step_resp.PNG" width="600" hspace="70" />  
   
 <br> 
+
 Control performance of the speed loop is shown in _Figure 17_. Note how the speed reference is rate limited to avoid unrealistic acceleration rates. 
+
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig17_speed_loop_step_response.PNG" width="600" hspace="70" />  
   
