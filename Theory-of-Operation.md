@@ -236,10 +236,9 @@ The reference voltages, `vd*` and `vq*`, are aligned to the rotor position using
 
 The PWM modulator provides synchronizing triggers for the whole system, including SINC filter, Encoder interface, and execution of the control algorithm. The update rate of the control system is 10kHz. However, the speed loop is down sampled to an update rate of 10kHz. 
 
-The current loops are tuned to a bandwidth of 1kHz. Figure 16 shows measured step responses of both the `iq` loop (left) and `id` loop (right). 
-
+The current loops are tuned to a bandwidth of 1kHz. Figure 16 shows measured step responses of the `iq` current control loop.
  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig16_current_loop_step_resp.png" width="750" hspace="70" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig16_current_loop_step_resp.PNG" width="750" hspace="70" />  
   
 <br><br>  
  
@@ -247,7 +246,7 @@ Control performance of the speed loop is shown in _Figure 17_. Note how the spee
   
   
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig17_speed_loop_step_response.png" width="400" hspace="220" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig17_speed_loop_step_response.PNG" width="400" hspace="220" />  
   
 <br>  
   
