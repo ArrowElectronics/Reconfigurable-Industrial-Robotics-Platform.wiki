@@ -17,19 +17,17 @@ Create a directory where all the project repositories can be cloned from github.
   
 ### 2 - Launch an Embedded Command Shell  
 
-        $ ~/intelFPGA_lite/18.1/nembedded/embedded_command_shell.sh
+        $ ~/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh
 
 ### 3 - Clone the repository  
 - navigate to the directory where the project will be stored  
   
         $ cd servo_motor
         $ git clone  https://github.com/CriticalLink/ArrowCMR.git 
-        $ cd ArrowCMR
-        $ git checkout moons_motor
 
 ### 4 - Execute the build  
 
-        $ cd hw/fpga/cmr_motor_demo
+        $ cd ArrowCMR/hw/fpga/cmr_motor_demo
         $ make rbf
         This will take a few minutes to complete.
 
