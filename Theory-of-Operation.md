@@ -238,19 +238,15 @@ The PWM modulator provides synchronizing triggers for the whole system, includin
 
 The current loops are tuned to a bandwidth of 1kHz. Figure 16 shows measured step responses of the `iq` current control loop.
  
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig16_current_loop_step_resp.PNG" width="750" hspace="70" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig16_current_loop_step_resp.PNG" width="600" hspace="70" />  
   
 <br><br>  
  
 Control performance of the speed loop is shown in _Figure 17_. Note how the speed reference is rate limited to avoid unrealistic acceleration rates. 
-  
-  
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig17_speed_loop_step_response.PNG" width="400" hspace="220" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig17_speed_loop_step_response.PNG" width="600" hspace="70" />  
   
 <br>  
-  
-  
 
 In _Mode 1_, the system operates with optimum settings and a flushing SINC3 filter correctly aligned to PWM. A timing diagram of the SINC filter operating mode is shown in _Figure 18_. 
 
