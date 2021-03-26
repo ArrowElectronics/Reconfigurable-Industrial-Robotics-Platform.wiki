@@ -129,8 +129,6 @@ With the impulse response locked and centered around the instant of average curr
   
 <br>  
 
- 
-
 The presented results show the quality of a sigma-delta measurement relies on much more than just the decimation rate. The common belief that increasing the decimation rate will result in higher effective number of bits is only true in the absence of aliasing. Controlling the filter update rate and phase with respect to the input signal is much more important than the decimation rate. As an example, compare _Figure 8_, which was based on a decimation rate of `256`, and _Figure 11_, which was based on a decimation rate of `200`. Lowering the decimation rate improved the measurement significantly. 
 
 ## SINC Filters Optimized for Synchronization 
@@ -138,8 +136,6 @@ The presented results show the quality of a sigma-delta measurement relies on mu
 An alias-free sigma-delta measurement is possible by correct alignment of the SINC filter impulse response to PMW. While the method is straight forward it is difficult, and in many cases impossible, to find a system configuration that gives the desired result. To illustrate this, assume the SINC filter and the PWM block shares a common system clock source that runs at _fsys_. The modulator clock, `fmclk`, is then determined by equation (1.2). 
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fmclk.png" width="450" hspace="200" />  
-  
-	 
 
 Where `Dmclk` is the clock divider for the modulator clock. Similarly, the PWM frequency, `fpwm`, is determined by equation (1.3).  
    
@@ -240,8 +236,7 @@ The current loops are tuned to a bandwidth of 1kHz. Figure 16 shows measured ste
  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig16_current_loop_step_resp.PNG" width="600" hspace="70" />  
   
-<br><br>  
- 
+<br> 
 Control performance of the speed loop is shown in _Figure 17_. Note how the speed reference is rate limited to avoid unrealistic acceleration rates. 
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig17_speed_loop_step_response.PNG" width="600" hspace="70" />  
