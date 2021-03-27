@@ -1,7 +1,8 @@
 # Table of Contents
 1. [Build Demo](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Build)
 1. [Update the SD Card](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Build-Update-the-SD-Card)
-  
+1. [Run the Demonstration](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Run-the-Demonstration)
+
 <br>
 
 https://github.com/CriticalLink/ArrowCMR#cmr-bare-metal-application
