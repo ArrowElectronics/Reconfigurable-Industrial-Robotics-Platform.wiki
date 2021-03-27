@@ -11,8 +11,6 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
 Create a directory where all the project repositories can be cloned from github.
 
 - Open a shell in the VM player (Ctrl+Alt+T)
-
-        $ cd ~
   
 ### 2 - Launch an Embedded Command Shell  
 
