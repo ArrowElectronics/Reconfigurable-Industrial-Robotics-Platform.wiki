@@ -48,6 +48,9 @@ https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Bo
 ### Build the demo application
 
         $ cd ~/ArrowCMR/sw/ARM/bare-metal/ 
+        $ source environment_setup.sh
+          - Enter /opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
+
         $ make
 
 This will build cmr.bin, which you can copy to the SD card to load onto the dev board. 
