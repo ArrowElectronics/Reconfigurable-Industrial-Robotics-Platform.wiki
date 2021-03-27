@@ -12,7 +12,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-5. Select the ___Image File___. Navigate to _servo_demo_sd_card.img_
+5. Select the ___Image File___. Navigate to ___sd_card.img___
 
 6. Press the ___Write___ button
 
