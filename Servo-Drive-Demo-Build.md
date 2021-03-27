@@ -13,7 +13,6 @@ Create a directory where all the project repositories can be cloned from github.
 - Open a shell in the VM player (Ctrl+Alt+T)
 
         $ cd ~
-        $ mkdir servo_motor
   
 ### 2 - Launch an Embedded Command Shell  
 
@@ -22,7 +21,6 @@ Create a directory where all the project repositories can be cloned from github.
 ### 3 - Clone the repository  
 - navigate to the directory where the project will be stored  
   
-        $ cd servo_motor
         $ git clone  https://github.com/CriticalLink/ArrowCMR.git 
 
 ### 4 - Execute the build  
@@ -55,7 +53,7 @@ https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Bo
 
 ### Build the demo application
 
-        $ cd ~/servo_motor/ArrowCMR/sw/ARM/bare-metal/ 
+        $ cd ~/ArrowCMR/sw/ARM/bare-metal/ 
         $ make
 
 This will build cmr.bin, which you can copy to the SD card to load onto the dev board. 
