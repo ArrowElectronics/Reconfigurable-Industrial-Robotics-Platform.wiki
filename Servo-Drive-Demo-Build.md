@@ -6,11 +6,7 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
 
 # Building A Cloned Project using the Virtual Machine
 
-### 1 - Create a working directory
-
-Create a directory where all the project repositories can be cloned from github.
-
-- Open a shell in the VM player (Ctrl+Alt+T)
+### 1 - Open a shell in the VM player (Ctrl+Alt+T)
   
 ### 2 - Launch an Embedded Command Shell  
 
