@@ -123,3 +123,9 @@ To Eject the media :
 <br><br>
   
 ***  
+
+
+**[Next - Run the demo]()**   
+
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform-Build-the-Example-Design)**  
+**[Return to Reconfigurable Industrial Robotics Platform User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform-User-Guide)**
