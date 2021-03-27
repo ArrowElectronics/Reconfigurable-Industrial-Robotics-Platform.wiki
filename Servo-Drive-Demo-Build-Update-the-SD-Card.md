@@ -3,9 +3,9 @@ In the previous sections methods are described to build the FPGA image, the Linu
 # Table of Contents
 
 1. [Insert the SD card adapter](#insert-the-sd-card-adapter)
-1. [Prerequisits](#prerequisites)
+1. [Prerequisits](#prerequisits)
 1. [SD card structure](#sd-card-structure)
-1. [Building the SD cars image](#building-the-sd-card-image)
+1. [Building the SD card image](#building-the-sd-card-image)
 1. [Updating the full SD card](#updating-the-full-sd-card)
 1. [Eject the SD card adapter](#eject-the-sd-card-adapter)
 
