@@ -105,10 +105,8 @@ As the CMR demo app is a bare-metal application, the filesystem tarball is not u
 
 ## Updating the full SD card
 
-Use dd utility to write the SD image to the SD card. Use soceds1 as the password when prompted. Substitute the letter x with the actual drive letter discovered above.
+Copy the ___sd_card.img___ file to the windows Host and follow the steps in [Update the SD Card](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Prepare-and-Install-the-SD-Card) starting at step #3.
 
-       sudo dd if=sd_card.img of=/dev/sdx bs=4M status=progress   
-       sync 
 
 ## Eject the SD card adapter
 
