@@ -90,6 +90,23 @@ Requirements:
 *	Anaconda 3 
 *	The project file (MotorControlGUI)   
 
+
+1. Open _Anaconda Navigator_ by typing its name in the Windows Search bar.
+
+1. Click the ___Environments___ symbol in the left margin and navigate to the __MotorControlGUI/Python/environmet.yml__ for Specificatio File fiels, on the PC and click ___Import___.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
+
+__Note:__ This may take a while for the first time import.
+
+1. Click the ___Home___ symbol in the left margin and Launch the __Spyder__ Application.
+
+1. In the Spyder App widow, open the MotorControlGUI/Python/app.py file.
+
+1. Click the ___Run___ button.
+
+## Recreating the Python environment
+
 In order to recreate the environment used for the project, simply download the _MotorControlGUI_ folder. Take note of the folder into which you download this file. Within the _MotorControlGUI_ folder, there should be a file called “environment.yml”. Once you have installed Anaconda, open your anaconda navigator by typing _anaconda navigator_ into the search bar. This opens a command prompt.  
   
 To create the anaconda environment:   
