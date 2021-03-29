@@ -84,8 +84,11 @@ The _Down Sample_ option consists of an entry box and a submission button. The e
 
 An alternative way to running the GUI is using a provided Python script. __Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
 
+Python can be run using the GUI or a command shell.
 
-1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.
+#### Using Anaconda GUI
+
+1. Open the Anaconda GUI by typing _Anaconda Navigator_ in the Windows Search bar and running it.
 
 1. Click the ___Environments___ symbol in the left margin and navigate to the __MotorControlGUI/Python/environmet.yml__ for Specificatio File fiels, on the PC and click ___Import___.
 
@@ -99,34 +102,18 @@ __Note:__ This may take a while for the first time import.
 
 1. Click the ___Run___ button.
 
-## Recreating the Python environment
+#### Using Anaconda Command Shell
 
-In order to recreate the environment used for the project, simply download the _MotorControlGUI_ folder. Take note of the folder into which you download this file. Within the _MotorControlGUI_ folder, there should be a file called “environment.yml”. Once you have installed Anaconda, open your anaconda navigator by typing _anaconda navigator_ into the search bar. This opens a command prompt.  
-  
-To create the anaconda environment:   
-  
-        $ conda env create -f Your/Path/Here/MotorControlGUI/environment.yml  
-  
+1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.    
 
+1. If the project environment has not been established, import the pre-created one using:   
+   `$ conda create -n motorGUI_env -f <folder location>/MotorControlGUI/Python/environment.yml`
 
-Where _Your/Path/Here_ indicates the directories in which _MotorControlGUI_ was downloaded.  
+1. Activate the environment:   
+   `$ conda activate motorGUI_env`
   
-For example  
-  
-        $ C:/Software/MotorControlGUI/environment.yml  
-
-  
-This creates a new anaconda environment. To see if it has been successfully created, use the command:  
- 
-        $ conda env list  
-
-This prints all available anaconda directories, with a (*) symbol next to the active environment. By default, this is the base environment. Activate your new environment with the command:   
-
-        $ conda activate motorGUI_env  
-
-You are now ready to launch the project. If you simply want to run the application, use the following commands.  
-  
-        $ python Your/Path/Here/MotorControlGUI/app.py  
+1. Run the application, use the commands:   
+    `$ python <folder location>/MotorControlGUI/Python/app.py`   
 
 If you want to look at the source code, in the anaconda-supported IDE of your choice (Spyder is recommended for this project), open the _app.py_ file in the _MotorControlGUI_ folder. If you need to install an _IDE_, use the following command, and hit `[y]` on the keyboard when prompted:  
   
