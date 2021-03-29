@@ -80,18 +80,12 @@ An example of the FFT with _Hold Frame_ is shown in the figure below. This plot 
 
 The _Down Sample_ option consists of an entry box and a submission button. The entry box takes an integer argument and updates the motor down sampling factor by this amount. This increases the sampling time for individual data points. Essentially, this multiplies the base timescale of the data (0.02 seconds) by the down sampling factor, to show data over a longer period of time. The number of data samples remains the same (200).  
  
-### Python Setup  
+### Using Python 
 
-An alternative to running the GUI as an executable is to run it as a Python script. To do so the user need to install required tools and set up the environment. Note, this is optional and only required to run the GUI as a Python script.  
-
-The service used for package management and code distribution in this project is Anaconda. This allows for the user to recreate the python environment used for this project with ease. The environment created for this project can be imported using Anaconda and a _.yml_ file. If you wish to create an environment from scratch to run the project yourself, simply consult the _requirements.txt_ file in the _MotorControlGUI_ folder, which lists all the python modules requires to run the project.  
- 
-Requirements:  
-*	Anaconda 3 
-*	The project file (MotorControlGUI)   
+An alternative way to running the GUI is using a provided Python script. __Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
 
 
-1. Open _Anaconda Navigator_ by typing its name in the Windows Search bar.
+1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.
 
 1. Click the ___Environments___ symbol in the left margin and navigate to the __MotorControlGUI/Python/environmet.yml__ for Specificatio File fiels, on the PC and click ___Import___.
 
