@@ -12,7 +12,7 @@ Anaconda 3
 
 The project file (MotorControlGUI)  
 
-In order to recreate the environment used for the project, simply download the MotorControlGUI folder. Take note of the folder into which you download this file. Within the MotorControlGUI folder, there should be a file called “environment.yml”. Once you have installed Anaconda, open your anaconda navigator by typing “anaconda navigator” into the search bar. This opens a command prompt. To create the anaconda environment: 
+In order to recreate the environment used for the project, simply download the MotorControlGUI folder. Take note of the folder into which you download this file. Within the MotorControlGUI folder, there should be a file called “environment.yml”. Once you have installed Anaconda, open your anaconda navigator by typing “anaconda prompt” into the search bar. This opens a command prompt. To create the anaconda environment: 
 
 “conda env create -f Your/Path/Here/MotorControlGUI/environment.yml” 
 
