@@ -20,11 +20,10 @@ The service used for package management and code distribution in this project is
 
 The environment pre-created for this project can be imported using Anaconda. This environment file is MotorControlGUI/Python/environment.yml.  
 
-Requirements: 
+__Requirements:__
 
-Anaconda 3  
-
-The project file (MotorControlGUI) acquired from cloning the repository.
+   - Anaconda 3  
+   - The project file (MotorControlGUI) acquired from cloning the repository.
 
 
 
