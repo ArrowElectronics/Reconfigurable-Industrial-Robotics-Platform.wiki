@@ -99,6 +99,7 @@ Use the supplied AC-DC 12V power supply and plug its barrel connector in J12
 
 Slide Switch S7 in the direction indicated on the PCB to apply power to the kit.
 
+### 7. Plug the Motor's AC to 24VDC supply in an AC outlet.
 
 ***
 
