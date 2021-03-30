@@ -1,10 +1,12 @@
 ## Running the Demo  
 
-This section details the basic use of the Python Motor Control GUI application. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
+This section details the basic use of the Windows executable and the Python Motor Control GUI applications. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
 
 ### Launching The GUI  
 
-There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the _Python Setup_ section. The the preferred and simpler option is to run the executable (app.exe), which has been designed to run on a Windows machine.   
+There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the [_Using Python_](#using-python) section, and the preferred and simpler option is to run the executable (App.exe), which has been designed to run on a Windows machine.   
+
+   * Launch the MotorControlGUI/Executable/App.exe 
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="600" hspace="80" />  
   
