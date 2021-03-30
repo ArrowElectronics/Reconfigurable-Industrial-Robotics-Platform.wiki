@@ -1,9 +1,10 @@
 # Install Required Hardware
 
-The Servo Drive Demo Kit is comprised of three (3) components:
+The Servo Drive Demo Kit is comprised of three (4) components:
 * Analog Devices [Servo Drive mezzanine board]
 * Critical Link [CMR Development Kit] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
 * Moons 24VDC Permanent Magnet Servo Motor ([SM0401HE4-KCD-NNV])
+* AC-to-DC 24VDC@ 2A power supply for the Motor
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit_moons.png" width="900" />
 
