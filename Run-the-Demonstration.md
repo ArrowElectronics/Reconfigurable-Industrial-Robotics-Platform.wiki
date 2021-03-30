@@ -84,9 +84,14 @@ The _Down Sample_ option consists of an entry box and a submission button. The e
  
 ### Using Python 
 
-An alternative way to running the GUI is using a provided Python script. __Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
+An alternative way to running the GUI is using a provided Python script.
+
+__Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
 
 The Python script can be run using the GUI or a command shell.
+
+   - [Using Anaconda GUI](#using-anaconda-gui)
+   - [Using Anaconda Command Shell](#using-anaconda-command-shell)
 
 #### Using Anaconda GUI
 
