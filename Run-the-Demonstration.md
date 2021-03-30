@@ -2,15 +2,15 @@
 
 This section details the basic use of the Windows executable and the Python Motor Control GUI applications. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
 
-### Launching The GUI  
+### Launch The GUI  
 
 There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the [_Using Python_](#using-python) section, and the preferred and simpler option is to run the executable (App.exe), which has been designed to run on a Windows machine.   
 
-   * Launch the MotorControlGUI/Executable/App.exe 
+   * Launch the ___\<folder location\>/MotorControlGUI/Executable/App.exe___ 
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="600" hspace="80" />  
   
-### Connecting to the Board   
+### Connect to the Board   
 
 Once the application launches, the first step is to connect to the board. In the connect frame, there is a dropdown, which contains a list of all available _Serial Ports_ on the computer, and a connect button. Select the port of the board (which can be found on a Windows machine in _Device Manager_) and click __connect__. If a connection is correctly established, the connect button turns green and now displays the text `Disconnect`. You can disconnect from the board either by clicking this button or simply by closing the window.  
   
@@ -19,9 +19,12 @@ Once the application launches, the first step is to connect to the board. In the
   
 <br>  
   
-### Running the Motor  
+### Run the Motor  
 
-Once connected, the motor can be controlled via the _Motor Control_ frame. Click __Start__ to begin motor operation with the default configuration (_Mode 1_). The motor speed is set to `0 RPM` each time it is started. To change the speed, simply move the slider, or enter a specific value in the motor text field. If the motor does not rotate, ensure that you have correctly connected, and that the motor and carrier board are being powered correctly.
+__Note:__ The RPM must be set to 0 when the `Start` button is pressed.
+
+Click __Start__ to begin motor operation with the default configuration (_Mode 1_). To change the speed, simply move the slider, or enter a specific value in the motor text field. If the motor does not rotate, ensure that you have correctly connected, and that the motor and carrier board are being powered correctly.
+
 When you have finished using the motor, ensure that the motor is stopped before closing the program.   
   
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig26_starting_the_motor.PNG" width="700" hspace="80" />  
@@ -30,13 +33,10 @@ When you have finished using the motor, ensure that the motor is stopped before 
   
 ### Setting Motor Options  
   
-
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig27_motor_options_frame.PNG" width="350" hspace="210" />  
   
 <br>  
  
- 
-
 #### Modes  
 
 A number of modes of motor operation are available within this application. These are predefined configuration which are sent to the motor to demonstrate the effect of a correctly tuned SINC filter. The description of these modes is as follows:  
@@ -86,13 +86,13 @@ The _Down Sample_ option consists of an entry box and a submission button. The e
 
 An alternative way to running the GUI is using a provided Python script. __Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
 
-Python can be run using the GUI or a command shell.
+The Python script can be run using the GUI or a command shell.
 
 #### Using Anaconda GUI
 
 1. Open the Anaconda GUI by typing _Anaconda Navigator_ in the Windows Search bar and running it.
 
-1. Click the ___Environments___ symbol in the left margin and navigate to the __MotorControlGUI/Python/environmet.yml__ for Specificatio File fiels, on the PC and click ___Import___.
+1. Click the ___Environments___ symbol in the left margin and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specificatio File fiels, on the PC and click ___Import___.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
 
@@ -100,7 +100,7 @@ __Note:__ This may take a while for the first time import.
 
 1. Click the ___Home___ symbol in the left margin and Launch the __Spyder__ Application.
 
-1. In the Spyder App widow, open the MotorControlGUI/Python/app.py file.
+1. In the Spyder App widow, open the \<folder location\>/MotorControlGUI/Python/app.py file.
 
 1. Click the ___Run___ button.
 
@@ -109,13 +109,13 @@ __Note:__ This may take a while for the first time import.
 1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.    
 
 1. If the project environment has not been established, import the pre-created one using:   
-   `$ conda create -n motorGUI_env -f <folder location>/MotorControlGUI/Python/environment.yml`
+   `$ conda create -n motorGUI_env -f \<folder location\>/MotorControlGUI/Python/environment.yml`
 
 1. Activate the environment:   
    `$ conda activate motorGUI_env`
   
 1. Run the application, use the commands:   
-    `$ python <folder location>/MotorControlGUI/Python/app.py`   
+    `$ python \<folder location\>/MotorControlGUI/Python/app.py`   
 
 If you want to look at the source code, in the anaconda-supported IDE of your choice (Spyder is recommended for this project), open the _app.py_ file in the _MotorControlGUI_ folder. If you need to install an _IDE_, use the following command, and hit `[y]` on the keyboard when prompted:  
   
@@ -123,7 +123,7 @@ If you want to look at the source code, in the anaconda-supported IDE of your ch
 
 You can then run this IDE in the current environment from the anaconda prompt by typing:  
   
-        $ spyder Your/Path/Here/MotorControlGUI/app.py  
+        $ spyder \<folder location\>/MotorControlGUI/app.py  
 
 
 <br>  
