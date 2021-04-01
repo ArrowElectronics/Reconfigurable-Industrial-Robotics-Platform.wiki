@@ -2,7 +2,7 @@
 
 # Arrow Reconfigurable Industrial Robotics Development Platform featuring technology from Critical Link&reg;, Analog Devices&reg; & Intel&reg;
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL.png" width="900" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_3D.png" width="900" />
 
 
 # Table of Contents
