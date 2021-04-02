@@ -47,6 +47,16 @@ https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Bo
 
 ### Build the demo application
 
+- Acquire the correct ARM&reg; compiler. This step needs to be done only once.
+
+      $ wget https://developer.arm.com/-/media/Files/downloads/gnu-rm/10-2020q4/gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2 
+      $ mkdir ~/opt 
+      $ sudo tar -C ~/opt -xf gcc-arm-none-eabi-10-2020-q4-major-x86_64-linux.tar.bz2
+
+<br>
+
+- Build the application   
+
         $ cd ~/ArrowCMR/sw/ARM/bare-metal/ 
         $ source environment_setup.sh
           - Enter /opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
