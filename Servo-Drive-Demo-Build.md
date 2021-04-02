@@ -59,7 +59,7 @@ https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Bo
 
         $ cd ~/ArrowCMR/sw/ARM/bare-metal/ 
         $ source environment_setup.sh
-          - Enter /opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
+          - Enter ~/opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
 
         $ make
 
