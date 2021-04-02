@@ -8,4 +8,5 @@
 [Servo Motor Demo Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)   
 [Servo Motor Demo User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform-User-Guide)
 
+[Purchase Reconfigurable Industrial Robotics Platform](https://www.arrow.com/en/products/CMR/Reconfigurable-Industrial-Robotics-Platform)  
 [Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)
