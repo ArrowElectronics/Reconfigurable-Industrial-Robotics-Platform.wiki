@@ -130,7 +130,7 @@ If you want to look at the source code, in the anaconda-supported IDE of your ch
 
 You can then run this IDE in the current environment from the anaconda prompt by typing:  
   
-        $ spyder \<folder location\>/MotorControlGUI/app.py  
+        $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
 
 
 <br>  
