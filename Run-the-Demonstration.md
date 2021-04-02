@@ -97,17 +97,17 @@ The Python script can be run using the GUI or a command shell.
 
 1. Open the Anaconda GUI by typing __Anaconda Navigator__ in the Windows Search bar and running it.
 
-1. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of thae pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
+2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of thae pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
 
 __Note:__ This may take a while for the first time import.
 
-1. Click the ___Home___ symbol in the left margin and Launch the __Spyder__ Application.
+3. Click the ___Home___ symbol in the left margin and Launch the __Spyder__ Application.
 
-1. In the Spyder App widow, click the __Open File__ icon and navigate to open the \<folder location\>/MotorControlGUI/Python/app.py file.
+4. In the Spyder App widow, click the __Open File__ icon and navigate to open the \<folder location\>/MotorControlGUI/Python/app.py file.
 
-1. Click the ___Run___ button.
+5. Click the ___Run___ button.
 
    - ___Note:___ The ADI GUI may open behind the Spyder GUI and may not be visible. Look for it.
 
@@ -115,14 +115,17 @@ __Note:__ This may take a while for the first time import.
 
 1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.    
 
-1. If the project environment has not been established, import the pre-created one using:   
+1. If the project environment has not been previously established, import the pre-created one using:   
    `$ conda create -n motorGUI_env -f \<folder location\>/MotorControlGUI/Python/environment.yml`
 
 1. Activate the environment:   
    `$ conda activate motorGUI_env`
   
-1. Run the application using the command:   
-    `$ python \<folder location\>/MotorControlGUI/Python/app.py`   
+1. Run the application using the commands:   
+```
+     $ cd \<folder location\>/MotorControlGUI/Python
+     $ python app.py   
+```
 
 If you want to look at the source code, in the anaconda-supported IDE of your choice (Spyder is recommended for this project), open the _app.py_ file in the _MotorControlGUI_ folder. If you need to install an _IDE_, use the following command, and hit `[y]` on the keyboard when prompted:  
   
@@ -131,6 +134,8 @@ If you want to look at the source code, in the anaconda-supported IDE of your ch
 You can then run this IDE in the current environment from the anaconda prompt by typing:  
   
         $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
+
+Then go to step 5 of "Using Anaconda GUI".
 
 
 <br>  
