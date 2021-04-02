@@ -47,7 +47,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 |A+|Blue/Black|6|
 |A-|Blue|7|
 |B+|Green|8|
-|B-|Breen/Black|9|
+|B-|Green/Black|9|
 |Z+|Yellow|10|
 |Z-|Yellow/Black|11|
 |Shield|Exposed Wire|NC|
