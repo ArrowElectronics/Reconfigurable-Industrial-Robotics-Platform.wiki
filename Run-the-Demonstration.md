@@ -121,7 +121,7 @@ __Note:__ This may take a while for the first time import.
 1. Activate the environment:   
    `$ conda activate motorGUI_env`
   
-1. Run the application, use the commands:   
+1. Run the application using the command:   
     `$ python \<folder location\>/MotorControlGUI/Python/app.py`   
 
 If you want to look at the source code, in the anaconda-supported IDE of your choice (Spyder is recommended for this project), open the _app.py_ file in the _MotorControlGUI_ folder. If you need to install an _IDE_, use the following command, and hit `[y]` on the keyboard when prompted:  
