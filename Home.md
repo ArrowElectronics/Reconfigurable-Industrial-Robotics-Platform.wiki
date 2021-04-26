@@ -46,7 +46,7 @@ The following resources are available for developers creating reference designs 
 
 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams)
-* [Board Schematics](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Boad-Schematics)
+* [Board Schematics](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/80-001318RI-3_SCH_RevB.PDF)
 * [Connector Pinout](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-Connector-pinout)
 * [Motor Wiring](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Motor-Wiring)
 * [Software/VHDL Repository](https://github.com/CriticalLink/ArrowCMR)
