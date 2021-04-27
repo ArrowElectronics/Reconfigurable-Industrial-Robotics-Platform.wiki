@@ -3,9 +3,9 @@
 The Critical Link CMR carrier board contains a 314-pin card edge connector for a MitySOM-5CSx module, Four (4) LPC FMC expansion connectors, Ethernet, USB-A, microUSB-B, HDMI, PMOD, and SD Card connections.
 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd.png" width="800" hspace="20">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd.png" width="700" hspace="20">
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width="800" hspace="20">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_n.png" width="700">
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [MitySoM-5CSx Module](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams#mitysom-5csx-module) \
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  LPC FMC #4  
@@ -36,6 +36,7 @@ The Critical Link CMR carrier board contains a 314-pin card edge connector for a
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_27.png" valign="middle" />  [USB HUB]  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_28.png" valign="middle" />  micro-SD Card Connector  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  [I2C Temp. Sensor]  
+</tr><table>
 
 ### [MitySoM 5CSx Module]
   - Intel&reg; Cyclone&reg; V SX:
