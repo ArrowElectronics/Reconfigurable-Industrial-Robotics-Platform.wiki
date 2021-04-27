@@ -1,6 +1,6 @@
-# Critical Link CMR Carrier Board Block Diagram
+# Reconfigurable Industrial Robotics Platform Block Diagram
 
-The Critical Link CMR carrier board contains a 314-pin card edge connector for a MitySOM-5CSx module, Four (4) LPC FMC expansion connectors, Ethernet, USB-A, microUSB-B, HDMI, PMOD, and SD Card connections.
+The Reconfigurable Industrial Robotics Platform is comprised of a carrier board containing a 314-pin card edge connector for a MitySOM-5CSx module (included), Four (4) LPC FMC expansion connectors, Ethernet, USB-A, microUSB-B, HDMI, PMOD, and SD Card connections.
 
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd.png" width="700" hspace="20">
