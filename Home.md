@@ -12,7 +12,8 @@
 4. [Terms of Use](#terms-of-use)
 
 ## Introduction
-The Critical Link Connected Motion and Robotics (CMR) Development Kit is based on MitySoM System on Module with an Intel Cyclone V SoC on-board. It contains an ethernet PHY capable of 1Gb speeds, HDMI transmitter, SD Card connector, Push Buttons, LED's, micro-USB Console port, and powerful switching-mode power supplies for all on-board voltages.
+The Arrow Reconfigurable Industrial Robotics Development Platform is based on a MitySoM System on Module with an Intel Cyclone V SoC on-board from Critical Link. It contains an ethernet PHY capable of 1Gb speeds, HDMI transmitter, SD Card connector, Push Buttons, LED's, micro-USB Console port, and powerful switching-mode power supplies for all on-board voltages.    \
+The user can add mezzanine cards to it via FMC connectors to expand its functionality with other actuator and sense peripherals not found on the platform board.
 
 ### Key Features
 
