@@ -1,4 +1,4 @@
-# Critical Link CMR Connector Pin Assignments
+# Reconfigurable Industrial Robotics Platform Connector Pin Assignments
 
 This board has four (4) LPC FMC Connectors.
 
