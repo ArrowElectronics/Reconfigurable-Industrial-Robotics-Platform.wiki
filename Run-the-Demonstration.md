@@ -9,7 +9,7 @@ There are two options available to the user to run this application. There is th
 Use the provided Windows app.exe to launch the Demo GUI.
 
       - Open a Windows Explorer window  
-      - go to the folder C:/ArrowCMR/MotrControlGUI/Executable
+      - go to the folder C:/ArrowCMR/MotrControlGUI/Executable (or where you cloned the ArrowCMR repository)
       - double-click "app.exe"
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="600" hspace="80" />  
