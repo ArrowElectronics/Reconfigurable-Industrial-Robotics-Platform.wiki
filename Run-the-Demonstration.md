@@ -1,12 +1,16 @@
-## Running the Demo  
+# Running the Demo  
 
 This section details the basic use of the Windows executable and the Python Motor Control GUI applications. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
 
-### Launch The GUI  
+There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the [_Using Python_](#using-python) section, and the preferred and simpler option is to run the executable (app.exe), which has been designed to run on a Windows machine.   
 
-There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the [_Using Python_](#using-python) section, and the preferred and simpler option is to run the executable (App.exe), which has been designed to run on a Windows machine.   
+## Executable "app.exe" on Windows
 
-   * Launch the ___\<folder location\>/MotorControlGUI/Executable/App.exe___ 
+Use the provided Windows app.exe to launch the Demo GUI.
+
+      - Open a Windows Explorer window  
+      - go to the folder C:/ArrowCMR/MotrControlGUI/Executable
+      - double-click "app.exe"
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="600" hspace="80" />  
   
