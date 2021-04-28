@@ -8,12 +8,12 @@
 # Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Critical Link CMR Development Kit](#critical-link-cmr-development-kit)  \
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Reconfigurable Industrial Robotics Platform](#reconfigurable-industrial-robotics-platform)  \
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Servo Drive Board](#analog-devices-servo-drive-board)  
 
 <br><br>
 
-## Critical Link CMR Development Kit
+## Reconfigurable Industrial Robotics Platform
 
 #### Key Features 
 
