@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit_moons_nice.png" width="900" />
 
@@ -8,11 +8,11 @@ The Reconfigurable Industrial Robotics Platform board is designed to facilitate 
 
 The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brushless servo motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
 
-### Applications
+## Applications
   * Servo Motor Control
 
 
-### Supported Devices
+## Supported Devices
   * [ADP2384](https://www.analog.com/en/products/adp2384.html)
   * [LT4356-1](https://www.analog.com/en/products/lt4356-1.html)
   * [ADUM7701-8](https://www.analog.com/en/products/adum7701.html)
@@ -23,7 +23,7 @@ The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brush
 
 
 
-### Evaluation Boards
+## Evaluation Boards
   * [Servo Drive FMC mezzanine board] (EV-MCS-LVDRV-FMCZ)
 
 This platform is comprised of:
