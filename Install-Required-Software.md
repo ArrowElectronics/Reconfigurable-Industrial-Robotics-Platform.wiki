@@ -27,7 +27,7 @@ The environment pre-created for this project can be imported using Anaconda. Thi
 
 __Requirements:__
 
-   - Anaconda 3  
+   - Anaconda 3 installation
    - The project file (MotorControlGUI) acquired from cloning the repository.
 
 
