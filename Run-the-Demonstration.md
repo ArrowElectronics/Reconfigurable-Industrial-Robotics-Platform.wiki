@@ -73,6 +73,8 @@ Then go to step 5 of "Using Anaconda GUI".
 
 ## Using the GUI
 
+In any of the chosen methods, a GUI opens as shown below:
+
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="700" hspace="80" />  
 
 ### Connect to the Board   
