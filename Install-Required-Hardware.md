@@ -87,7 +87,7 @@ Align the 2 holes on the Servo Drive board to the 2 mounting studs and pressing 
 
 ### 5. Connect USB
 
-Connect a micro-USB-B to J3 on the Critical Link CMR Dev. kit, and it USB-A end to a PC
+Connect a micro-USB-B to J3 on the Platform board, and it USB-A end to a PC
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/hardware_usb.png" width=300 />
 
