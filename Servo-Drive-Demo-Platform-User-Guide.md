@@ -3,7 +3,7 @@
 The Servo Drive Platform is a complete FPGA/SoC development platform for applications using a brushless servo motor.
 The platform is comprised of four (4) components:
 
-   - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" /> Critical Link CMR Development Kit (includes 12VDC power adapter and MitySOM-5CSx Module),
+   - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" /> Critical Link Development Kit (includes 12VDC power adapter and MitySOM-5CSx Module),
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" /> Analog Devices Servo Motor Control Board,
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" /> 24VDC Permanent Magnet Servo Motor ([SM0401HE2-KCD-NNV]),
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" /> 24VDC @ 5A Power Supply for the motor drive
