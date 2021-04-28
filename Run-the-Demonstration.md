@@ -12,8 +12,69 @@ Use the provided Windows app.exe to launch the Demo GUI.
       - go to the folder C:/ArrowCMR/MotrControlGUI/Executable (or where you cloned the ArrowCMR repository)
       - double-click "app.exe"
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="600" hspace="80" />  
+Skip to [Using the GUI](#Using-the-gui) section
+
+## Using Python 
+
+An alternative way to running the GUI is using a provided Python script.
+
+__Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
+
+The Python script can be run using the GUI or a command shell.
+
+   - [Using Anaconda GUI](#using-anaconda-gui)
+   - [Using Anaconda Command Shell](#using-anaconda-command-shell)
+
+### Using Anaconda GUI
+
+1. Open the Anaconda GUI by typing __Anaconda Navigator__ in the Windows Search bar and running it.
+
+2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of thae pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
+
+__Note:__ This may take a while for the first time import.
+
+3. Click the ___Home___ symbol in the left margin and Launch the __Spyder__ Application.
+
+4. In the Spyder App widow, click the __Open File__ icon and navigate to open the \<folder location\>/MotorControlGUI/Python/app.py file.
+
+5. Click the ___Run___ button.
+
+   - ___Note:___ The ADI GUI may open behind the Spyder GUI and may not be visible. Look for it.
+
+### Using Anaconda Command Shell
+
+1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.    
+
+1. If the project environment has not been previously established, import the pre-created one using:   
+   `$ conda create -n motorGUI_env -f \<folder location\>/MotorControlGUI/Python/environment.yml`
+
+1. Activate the environment:   
+   `$ conda activate motorGUI_env`
   
+1. Run the application using the commands:   
+```
+     $ cd \<folder location\>/MotorControlGUI/Python
+     $ python app.py   
+```
+
+If you want to look at the source code, in the anaconda-supported IDE of your choice (Spyder is recommended for this project), open the _app.py_ file in the _MotorControlGUI_ folder. If you need to install an _IDE_, use the following command, and hit `[y]` on the keyboard when prompted:  
+  
+        $ conda install spyder  
+
+You can then run this IDE in the current environment from the anaconda prompt by typing:  
+  
+        $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
+
+Then go to step 5 of "Using Anaconda GUI".
+
+
+
+## Using the GUI
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="700" hspace="80" />  
+
 ### Connect to the Board   
 
 Once the application launches, the first step is to connect to the board. In the connect frame, there is a dropdown, which contains a list of all available _Serial Ports_ on the computer, and a connect button. Select the port of the board (which can be found on a Windows machine in _Device Manager_) and click __connect__. If a connection is correctly established, the connect button turns green and now displays the text `Disconnect`. You can disconnect from the board either by clicking this button or simply by closing the window.  
@@ -86,61 +147,6 @@ An example of the FFT with _Hold Frame_ is shown in the figure below. This plot 
 
 The _Down Sample_ option consists of an entry box and a submission button. The entry box takes an integer argument and updates the motor down sampling factor by this amount. This increases the sampling time for individual data points. Essentially, this multiplies the base timescale of the data (0.02 seconds) by the down sampling factor, to show data over a longer period of time. The number of data samples remains the same (200).  
  
-### Using Python 
-
-An alternative way to running the GUI is using a provided Python script.
-
-__Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
-
-The Python script can be run using the GUI or a command shell.
-
-   - [Using Anaconda GUI](#using-anaconda-gui)
-   - [Using Anaconda Command Shell](#using-anaconda-command-shell)
-
-#### Using Anaconda GUI
-
-1. Open the Anaconda GUI by typing __Anaconda Navigator__ in the Windows Search bar and running it.
-
-2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of thae pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
-
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
-
-__Note:__ This may take a while for the first time import.
-
-3. Click the ___Home___ symbol in the left margin and Launch the __Spyder__ Application.
-
-4. In the Spyder App widow, click the __Open File__ icon and navigate to open the \<folder location\>/MotorControlGUI/Python/app.py file.
-
-5. Click the ___Run___ button.
-
-   - ___Note:___ The ADI GUI may open behind the Spyder GUI and may not be visible. Look for it.
-
-#### Using Anaconda Command Shell
-
-1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.    
-
-1. If the project environment has not been previously established, import the pre-created one using:   
-   `$ conda create -n motorGUI_env -f \<folder location\>/MotorControlGUI/Python/environment.yml`
-
-1. Activate the environment:   
-   `$ conda activate motorGUI_env`
-  
-1. Run the application using the commands:   
-```
-     $ cd \<folder location\>/MotorControlGUI/Python
-     $ python app.py   
-```
-
-If you want to look at the source code, in the anaconda-supported IDE of your choice (Spyder is recommended for this project), open the _app.py_ file in the _MotorControlGUI_ folder. If you need to install an _IDE_, use the following command, and hit `[y]` on the keyboard when prompted:  
-  
-        $ conda install spyder  
-
-You can then run this IDE in the current environment from the anaconda prompt by typing:  
-  
-        $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
-
-Then go to step 5 of "Using Anaconda GUI".
-
 
 <br>  
 
