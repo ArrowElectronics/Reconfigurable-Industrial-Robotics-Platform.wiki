@@ -16,7 +16,7 @@ Cloning (which needs to be done once) the parent folder [ArrowCMR](https://githu
          $ git clone https://github.com/CriticalLink/ArrowCMR.git 
   
 
-## Python Setup 
+# Python Setup 
 
 An alternative to running the GUI is through a Python script. To do so, the user needs to install required tools and set up the environment.
 __Note:__ This is optional and only required to run the GUI as a Python script. 
