@@ -1,15 +1,20 @@
-What needs to be installed. Exe version or interpretive version
-
 # Install Required Software
 
 There are two (2) ways of running the demo GUI:
 
-   1. [App.exe on Windows](#app.exe)
-   2. [Python script/GUI](#python-setup)
+   1. Using an executable "app.exe" on Windows, or
+   2. Using a Python script/GUI (requires initial setup)
 
-## App.exe
+Both methods are provided in the repository folder [MotorControlGUI](https://github.com/CriticalLink/ArrowCMR/tree/main/MotorControlGUI)
 
-If running the demo using the provided Windows App.exe, no software installation is required.
+Cloning (which needs to be done once) the parent folder [ArrowCMR](https://github.com/CriticalLink/ArrowCMR) brings in the MotorControlGUI which contains the necessary software.
+
+   - Launch a Nios II Command Shell  
+   - change directory where the Motor Control demo repository can be cloned from github.
+
+         $ cd C: (or where you want to create the folder)
+         $ git clone https://github.com/CriticalLink/ArrowCMR.git 
+  
 
 ## Python Setup 
 
