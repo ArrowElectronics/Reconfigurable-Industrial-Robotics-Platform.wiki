@@ -23,7 +23,7 @@ __Note:__ This is optional and only required to run the GUI as a Python script.
 
 The service used for package management and code distribution in this project is Anaconda. This allows the user to recreate the python environment used for this project with ease. 
 
-The environment pre-created for this project can be imported using Anaconda. This environment file is MotorControlGUI/Python/environment.yml.  
+The environment pre-created for this project can be imported using Anaconda. This environment file is in the cloned repository at MotorControlGUI/Python/environment.yml.  
 
 __Requirements:__
 
