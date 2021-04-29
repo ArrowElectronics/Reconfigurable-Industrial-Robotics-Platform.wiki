@@ -45,7 +45,8 @@ The following packages must be installed before the script can be run. __Note:__
       $ sudo apt-get install --no-install-recommends -y libguestfs-tools qemu-utils linux-image-generic    
       $ sudo chmod o+r,g+r /boot/vmlinuz-*    
       $ sudo chmod 0666 /dev/kvm    
-      $ sudo usermod -a -G kvm $USER    
+      $ sudo usermod -a -G kvm $USER  
+      $ sudo reboot  
 
 ## SD card structure
 
