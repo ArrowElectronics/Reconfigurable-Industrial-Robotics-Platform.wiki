@@ -10,7 +10,7 @@ Use the provided Windows app.exe to launch the Demo GUI.
 
       - Open a Windows Explorer window  
       - go to the folder C:/ArrowCMR/MotrControlGUI/Executable (or where you cloned the ArrowCMR repository)
-      - double-click "app.exe"
+      - double-click "app.exe" (May take a few seconds to open)
 
 Skip to [Using the GUI](#Using-the-gui) section
 
@@ -79,7 +79,7 @@ In any of the chosen methods, a GUI opens as shown below:
 
 ### Connect to the Board   
 
-Once the application launches, the first step is to connect to the board. In the connect frame, there is a dropdown, which contains a list of all available _Serial Ports_ on the computer, and a connect button. Select the port of the board (which can be found on a Windows machine in _Device Manager_) and click __connect__. If a connection is correctly established, the connect button turns green and now displays the text `Disconnect`. You can disconnect from the board either by clicking this button or simply by closing the window.  
+Once the application launches, the first step is to connect to the board. In the ___Serial Connection___ frame, there is a dropdown, which contains a list of all available _Serial Ports_ on the computer, and a connect button. Select the port (may take a few seconds to populate) of the board (which can be found on a Windows machine in _Device Manager_) and click __connect__. If a connection is correctly established, the connect button turns green and now displays the text `Disconnect`. You can disconnect from the board either by clicking this button or simply by closing the window.  
   
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig25_connection_ser_port.PNG" width="700" hspace="80" />  
