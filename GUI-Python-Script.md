@@ -77,7 +77,7 @@ You can then run this IDE in the current environment from the anaconda prompt by
   
         $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
 
-Then go to step 5 of [Using Anaconda GUI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script/_edit#using-anaconda-gui).
+Then go to step 5 of [Using Anaconda GUI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script/#using-anaconda-gui).
 
 
 ## Using the GUI
