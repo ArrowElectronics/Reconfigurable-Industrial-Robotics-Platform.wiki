@@ -7,8 +7,8 @@ The preferred and simple method to run demo is to use the executable (MotorContr
 - Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
 
    - Open a Windows Explorer window  
-   - go to the <unzipped repository folder>ArrowCMR/MotrControlGUI/Executable
-   - double-click "MotorControlGUI.exe" (May take a few seconds to open)
+   - go to the unzipped repository folder ArrowCMR/MotrControlGUI/Executable
+   - double-click __MotorControlGUI.exe__ (May take a few seconds to open)
 
 ## Using the GUI
 
