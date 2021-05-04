@@ -2,9 +2,9 @@
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/servo_drive_kit_moons_nice.png" width="900" />
 
-The Servo Drive Demo is based on the Arrow Reconfigurable Industrial Robotics Platform which uses [hardware] made by Critical Link with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices [Servo Drive FMC mezzanine board]. 
+The Servo Drive Demo is based on the Arrow Reconfigurable Motion & Robotics Platform which uses [hardware] made by Critical Link with an Intel&reg; Cyclone&reg; V SoC based SOM, and the Analog Devices [Servo Drive FMC mezzanine board]. 
 
-The Reconfigurable Industrial Robotics Platform board is designed to facilitate development of Connected Motion and Robotics using the Critical Link MitySoM System on Module and up to 4 FMC LPC Mezzanine daughter cards. 
+The Reconfigurable Motion & Robotics Platform board is designed to facilitate development of Connected Motion and Robotics using the Critical Link MitySoM System on Module and up to 4 FMC LPC Mezzanine daughter cards. 
 
 The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brushless servo motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
 
