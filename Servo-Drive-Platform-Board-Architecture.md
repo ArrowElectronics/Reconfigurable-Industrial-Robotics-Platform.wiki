@@ -13,7 +13,7 @@
 
 <br><br>
 
-## Reconfigurable Industrial Robotics Platform
+## Reconfigurable Motion & Robotics Platform
 
 #### Key Features 
 
