@@ -3,36 +3,25 @@
 There are two (2) ways of running the demo GUI:
 
    1. Using an executable "app.exe" on Windows, or
-   2. Using a Python script/GUI (requires initial setup)
+   2. Using a [Python script/GUI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script) (for developers)
 
-Both methods are provided in the repository folder [MotorControlGUI](https://github.com/CriticalLink/ArrowCMR/tree/main/MotorControlGUI)
+For the purposes of the Quick Start demo, the ___app.exe___ is used on Windows, and requires cloning the repository folder [ArrowCMR].
 
-Cloning (which needs to be done once) the parent folder [ArrowCMR](https://github.com/CriticalLink/ArrowCMR) brings in the MotorControlGUI which contains the necessary software.
+## Cloning the repository
 
-   - Launch a Nios II Command Shell  
-   - change directory where the Motor Control demo repository can be cloned from github.
+To clone the repository, follow the steps below. This brings in the MotorControlGUI/Executable folder which contains the necessary application software.
 
-         $ cd C: (or where you want to create the folder)
-         $ git clone https://github.com/CriticalLink/ArrowCMR.git 
-  
+   - Click the link [ArrowCMR]  
+   - Click the green __Code__ button and select __Download ZIP__ as shown below.
+   - Unzip the downloaded __ArrowCMR-main.zip__ to your preferred location.
 
-# Python Setup 
-
-An alternative to running the GUI is through a Python script. To do so, the user needs to install required tools and set up the environment.
-__Note:__ This is optional and only required to run the GUI as a Python script. 
-
-The service used for package management and code distribution in this project is Anaconda. This allows the user to recreate the python environment used for this project with ease. 
-
-The environment pre-created for this project can be imported using Anaconda. This environment file is in the cloned repository at MotorControlGUI/Python/environment.yml.  
-
-__Requirements:__
-
-   - Anaconda 3 installation
-   - The project file (MotorControlGUI) acquired from cloning the repository.
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/cloning_win.png" width="750" hspace="20">
 
 
 
 ***
+
+[ArrowCMR]: <https://github.com/CriticalLink/ArrowCMR>
 
 __[Run the Demonstration](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Run-the-Demonstration)__ \
 __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)__
