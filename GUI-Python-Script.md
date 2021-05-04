@@ -1,13 +1,6 @@
-# Install Required Software
+For developers who like to customize the GUI, a python script is provided as an alternative to the windows executable __MotorControlGUI.exe__.
 
-There are two (2) ways of running the demo GUI:
-
-   1. Using an executable "app.exe" on Windows, or
-   2. Using a Python script/GUI (requires initial setup)
-
-Both methods are provided in the repository folder [MotorControlGUI](https://github.com/CriticalLink/ArrowCMR/tree/main/MotorControlGUI)
-
-Cloning (which needs to be done once) the parent folder [ArrowCMR](https://github.com/CriticalLink/ArrowCMR) brings in the MotorControlGUI which contains the necessary software.
+The script is provided in the repository folder [ArrowCMR]/MotorControlGUI/Python which needs to be cloned, if not done already.
 
    - Launch a Nios II Command Shell  
    - change directory where the Motor Control demo repository can be cloned from github.
@@ -84,7 +77,7 @@ You can then run this IDE in the current environment from the anaconda prompt by
   
         $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
 
-Then go to step 5 of "Using Anaconda GUI".
+Then go to step 5 of [Using Anaconda GUI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script/_edit#using-anaconda-gui).
 
 
 ## Using the GUI
@@ -170,6 +163,8 @@ The _Down Sample_ option consists of an entry box and a submission button. The e
 
  
 ***
+
+[ArrowCMR]: <https://github.com/CriticalLink/ArrowCMR>
 
 __[Run the Demonstration](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Run-the-Demonstration)__ \
 __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)__
