@@ -1,75 +1,14 @@
 # Running the Demo  
 
-This section details the basic use of the Windows executable and the Python Motor Control GUI applications. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
+This section details the basic use of the Windows executable for the Motor Control GUI applications. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
 
-There are two options available to the user to run this application. There is the basic python script, which requires additional setup, described in the [_Using Python_](#using-python) section, and the preferred and simpler option is to run the executable (MotorControlGUI.exe), which has been designed to run on a Windows machine.   
+The preferred and simple method to run demo is to use the executable (MotorControlGUI.exe), which has been designed to run on a Windows machine.  
 
-## Executable "MotorControlGUI.exe" on Windows
+- Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
 
-Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
-
-      - Open a Windows Explorer window  
-      - go to the folder C:/ArrowCMR/MotrControlGUI/Executable (or where you cloned the ArrowCMR repository)
-      - double-click "MotorControlGUI.exe" (May take a few seconds to open)
-
-Skip to [Using the GUI](#Using-the-gui) section
-
-## Using Python 
-
-An alternative way to running the GUI is using a provided Python script.
-
-__Note:__ Before using Python, it needs to be set up properly as described in [Install Required Software](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Install-Required-Software#python-setup).  
-
-The Python script can be run using the GUI or a command shell.
-
-   - [Using Anaconda GUI](#using-anaconda-gui)
-   - [Using Anaconda Command Shell](#using-anaconda-command-shell)
-
-### Using Anaconda GUI
-
-1. Open the Anaconda GUI by typing __Anaconda Navigator__ in the Windows Search bar and running it.
-
-2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of thae pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
-
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
-
-__Note:__ This may take a while for the first time import.
-
-3. Click the ___Home___ symbol in the left margin and Launch the __Spyder__ Application.
-
-4. In the Spyder App widow, click the __Open File__ icon and navigate to open the \<folder location\>/MotorControlGUI/Python/app.py file.
-
-5. Click the ___Run___ button.
-
-   - ___Note:___ The ADI GUI may open behind the Spyder GUI and may not be visible. Look for it.
-
-### Using Anaconda Command Shell
-
-1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.    
-
-1. If the project environment has not been previously established, import the pre-created one using:   
-   `$ conda create -n motorGUI_env -f \<folder location\>/MotorControlGUI/Python/environment.yml`
-
-1. Activate the environment:   
-   `$ conda activate motorGUI_env`
-  
-1. Run the application using the commands:   
-```
-     $ cd \<folder location\>/MotorControlGUI/Python
-     $ python app.py   
-```
-
-If you want to look at the source code, in the anaconda-supported IDE of your choice (Spyder is recommended for this project), open the _app.py_ file in the _MotorControlGUI_ folder. If you need to install an _IDE_, use the following command, and hit `[y]` on the keyboard when prompted:  
-  
-        $ conda install spyder  
-
-You can then run this IDE in the current environment from the anaconda prompt by typing:  
-  
-        $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
-
-Then go to step 5 of "Using Anaconda GUI".
-
-
+   - Open a Windows Explorer window  
+   - go to the <unzipped repository folder>ArrowCMR/MotrControlGUI/Executable
+   - double-click "MotorControlGUI.exe" (May take a few seconds to open)
 
 ## Using the GUI
 
