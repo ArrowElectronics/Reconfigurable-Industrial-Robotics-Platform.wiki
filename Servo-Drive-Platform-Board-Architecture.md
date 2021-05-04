@@ -8,7 +8,7 @@
 # Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Reconfigurable Industrial Robotics Platform](#reconfigurable-motion-&-robotics-platform)  \
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Reconfigurable Motion & Robotics Platform](#reconfigurable-motion-&-robotics-platform)  \
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Servo Drive Board](#analog-devices-servo-drive-board)  
 
 <br><br>
