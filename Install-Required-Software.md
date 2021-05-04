@@ -2,10 +2,10 @@
 
 There are two (2) ways of running the demo GUI:
 
-   1. Using an executable "app.exe" on Windows, or
+   1. Using an executable "MotorControlGUI.exe" on Windows, or
    2. Using a [Python script/GUI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script) (for developers)
 
-For the purposes of the Quick Start demo, the ___app.exe___ is used on Windows, and requires cloning the repository folder [ArrowCMR].
+For the purposes of the Quick Start demo, the ___MotorControlGUI.exe___ is used on Windows, and requires cloning the repository folder [ArrowCMR].
 
 ## Cloning the repository
 
