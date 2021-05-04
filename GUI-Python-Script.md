@@ -166,8 +166,7 @@ The _Down Sample_ option consists of an entry box and a submission button. The e
 
 [ArrowCMR]: <https://github.com/CriticalLink/ArrowCMR>
 
-__[Run the Demonstration](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Run-the-Demonstration)__ \
-__[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Quick-Start-Guide)__
+__[Run to Developer Resources](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)__ 
 
 <br>  
 
