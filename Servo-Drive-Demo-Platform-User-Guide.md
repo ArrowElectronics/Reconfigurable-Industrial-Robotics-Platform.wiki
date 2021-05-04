@@ -1,6 +1,6 @@
 ## Introduction
 
-The Reconfigurable Motion & Robotics Platform is a complete FPGA/SoC development platform for applications using a brushless servo motor.
+The Servo Drive Demo Platform is a complete FPGA/SoC development platform for applications using a brushless servo motor.
 The platform is comprised of four (4) components:
 
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" /> Reconfigurable Motion & Robotics Platform (includes 12VDC power adapter),
