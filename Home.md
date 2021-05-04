@@ -1,6 +1,6 @@
-# Reconfigurable Industrial Robotics Platform
+# Reconfigurable Motion & Robotics Platform
 
-# Arrow Reconfigurable Industrial Robotics Development Platform featuring technology from Critical Link&reg;, Analog Devices&reg; & Intel&reg;
+# Arrow Reconfigurable Motion & Robotics Development Platform featuring technology from Critical Link&reg;, Analog Devices&reg; & Intel&reg;
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_3D.png" width="900" />
 
@@ -12,7 +12,7 @@
 4. [Terms of Use](#terms-of-use)
 
 ## Introduction
-The Arrow Reconfigurable Industrial Robotics Development Platform is designed to facilitate development of Connected Motion and Robotics. It is based on a MitySoM System on Module with an Intel Cyclone V SoC on-board from Critical Link. It contains an ethernet PHY capable of 1Gb speeds, HDMI transmitter, SD Card connector, Push Buttons, LED's, micro-USB Console port, and powerful switching-mode power supplies for all on-board voltages.    
+The Arrow Reconfigurable Motion & Robotics Development Platform is designed to facilitate development of Connected Motion and Robotics. It is based on a MitySoM System on Module with an Intel Cyclone V SoC on-board from Critical Link. It contains an ethernet PHY capable of 1Gb speeds, HDMI transmitter, SD Card connector, Push Buttons, LED's, micro-USB Console port, and powerful switching-mode power supplies for all on-board voltages.    
 
 The user can add mezzanine cards to it via the FMC connectors to expand its functionality with other actuator and sense peripherals not found on the platform board.
 
