@@ -16,7 +16,7 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 ***
 
 __[Next- Prepare and Install the SD Card](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Prepare-and-Install-the-SD-Card)__  \
-__[Return to Reconfigurable Motion & Robotics Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)__\
+__[Return to Reconfigurable Motion & Robotics Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Reconfigurable-Motion-and-Robotics-Demo-Platform)__\
 __[Return to Arrow Reconfigurable Industrial Robotics Platform Home](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki)__
 
 
