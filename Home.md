@@ -58,7 +58,7 @@ The following resources are available for developers creating reference designs 
 ## Demo Design
 The following platforms are available
 
-* [Servo Drive Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Demo-Platform)
+* [Reconfigurable Motion & Robotics Demo Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Reconfigurable-Motion-and-Robotics-Demo-Platform)
 
   
 <br>  
