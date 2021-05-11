@@ -31,7 +31,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 
 ####    Servo Motor Encoder wiring connections
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder_moons.jpg" width="400">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Motor_Encoder_moons.jpg" width="300">
 
 
 |Signal|Wire Color|Connector Pin #|
