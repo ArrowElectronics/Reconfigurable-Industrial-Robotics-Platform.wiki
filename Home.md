@@ -51,7 +51,7 @@ The following resources are available for developers creating reference designs 
 * [Board Schematics](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/80-001318RI-3_SCH_RevB.PDF)
 * [Connector Pinout](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-Connector-pinout)
 * [Motor Wiring](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Motor-Wiring)
-* [Software/VHDL Repository](https://github.com/CriticalLink/ArrowCMR)
+* [Software/HDL Repository](https://github.com/CriticalLink/ArrowCMR)
 * [MitySom-5CSX Resources](https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki)
 * [GUI Python Script](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script)
 
