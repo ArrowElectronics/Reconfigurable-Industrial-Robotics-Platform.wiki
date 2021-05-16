@@ -20,7 +20,7 @@ The custom functions implemented on the FPGA are:
 -	**PWM Timer**: a timer for generation of gate drive signals for a 3-phase power inverter. The timer outputs 6 PWM signals (2 per phase) and inserts appropriate dead-time between on/off transitions. The PWM timer also has an input signal, Trip, that shuts down all PWM signals in case of a fault.
 -	**SINC Filters**: a filter block that demodulates a sigma-delta modulated signal from an ADC. At the core of the filter block is a 3rd order SINC filter. The filter also offers fast over current monitoring for protection purposes.
 -	**Incremental Encoder Interface**: a quadrature encoder interface that translates the grey code from an incremental encoder into a multibit rotor position. The block includes filter and glitch functions for improved robustness in noisy environments.
--	**Hall Interface**: a read of 3 commutation signals for detection of initial rotor position with 60o accuracy.   
+-	**Hall Interface**: a read of 3 commutation signals for detection of initial rotor position with 60-degree accuracy.   
   
 <br>  
     
