@@ -38,7 +38,7 @@ The Reconfigurable Motion & Robotics Platform is comprised of a carrier board co
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_29.png" valign="middle" />  [I2C Temp. Sensor]  
 </tr><table>
 
-### [MitySoM 5CSx Module]
+### [MitySoM 5CSx Module] (5CSX-H5-4YA-RI)
   - Intel&reg; Cyclone&reg; V SX:
     -	Dual ARM Cortex&reg; A9 MPU
     -   800MHz clock speed
