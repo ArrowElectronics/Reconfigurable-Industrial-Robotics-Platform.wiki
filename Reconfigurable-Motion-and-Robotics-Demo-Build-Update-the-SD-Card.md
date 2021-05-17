@@ -40,7 +40,7 @@ The following files are required:
       $ sudo chmod +x make_sd.sh       
 ```
  
-The following packages must be installed before the script can be run. __Note:__ You must reboot (reboot what?) after adding the user to the kvm group. 
+The following packages must be installed before the script can be run. __Note:__ The reboot step after adding the user to the kvm group is necessary. 
 
       $ sudo apt-get install --no-install-recommends -y libguestfs-tools qemu-utils linux-image-generic    
       $ sudo chmod o+r,g+r /boot/vmlinuz-*    
