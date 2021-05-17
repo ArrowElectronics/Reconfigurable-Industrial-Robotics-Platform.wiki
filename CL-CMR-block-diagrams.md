@@ -40,13 +40,13 @@ The Reconfigurable Motion & Robotics Platform is comprised of a carrier board co
 
 ### [MitySoM 5CSx Module]
   - Intel&reg; Cyclone&reg; V SX:
-    -	Single or Dual ARM Cortex&reg; A9 MPU
+    -	Dual ARM Cortex&reg; A9 MPU
     -   800MHz clock speed
     -   Dual NEON SIMD Coprocessors
     -   6 High-speed (3.125GHz) Transceivers
     -   85KLE FPGA Fabric
   - Memory
-    -   1GB DDR3 CPU RAM (x32 + ECC)
+    -   1GB DDR3 HPS RAM (x32 + 8-bit ECC)
     -   16MB Boot QSPI NOR Flash
     -   16MB QSPI NOR Flash
 
