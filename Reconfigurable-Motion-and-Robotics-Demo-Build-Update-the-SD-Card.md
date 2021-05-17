@@ -26,7 +26,7 @@ Two file manager windows will open in the VM. The first called 268 MB Volume rep
 
 ## Prerequisits
 
-The following files are required to be in the same directory:  
+The following files are required:  
 
    - dev_5cs.rbf (in ~/ArrowCMR/hw/fpga/cmr_motor_demo)
    - preloader-mkpimage.bin (Preloader in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/generated) 
@@ -106,7 +106,8 @@ As the CMR demo app is a bare-metal application, the filesystem tarball is not u
 
 ## Updating the full SD card
 
-Copy the ___sd_card.img___ file to the windows Host and follow the steps in [Update the SD Card](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Prepare-and-Install-the-SD-Card) starting at step #3.
+    sudo dd if=sd_card.img of=/dev/sdxx bs=4M status=progress (sdxx is determined in an earlier step)
+    sudo sync 
 
 
 ## Eject the SD card adapter
