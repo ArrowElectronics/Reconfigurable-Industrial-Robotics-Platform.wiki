@@ -12,7 +12,7 @@ A Micro SD Card with at least 8GB of capacity is required.
 A USB to Micro SD card adapter is required. [One like this](https://www.amazon.com/Anker-Portable-Reader-RS-MMC-Micro/dp/B006T9B6R2/ref=sr_1_4?crid=23EE0ALWFOPI3&dchild=1&keywords=usb+to+micro+sd+card+reader+adapter&qid=1608830596&sprefix=usb++to+micro+sd+card+reader%2Caps%2C177&sr=8-4) can be used.
 
 
-## Install the VM and software  
+## Install the VM 
 
 A core i5 or i7 machine running Windows is required with at least 50 Gbytes of free disk space. 
 
