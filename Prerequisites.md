@@ -1,4 +1,4 @@
-The following steps are required in order to build the reference design.
+The following items are required in order to build the reference design.
 
 A Linux host running Ubuntu 16.04 LTS  is required to build the hardware and compile the software.
 A Virtual Machine (_VM_) is provided to the reader for this purpose. For convenience, the VM also includes the Quartus and SoC EDS development tools.
