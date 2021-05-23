@@ -28,7 +28,6 @@ The user can add mezzanine cards to it via the FMC connectors to expand its func
 - 16 MB QSPI NORE FLASH
 
 #### __On Board__
-- up to 7 x SMA Connector
 - Analog Devices AD7415ARTZ I2C Temperature Sensor
 - Analog Devices ADV7511W HDMI Transmitter with Connector
 - Analog Devices ADIN1300BCPZ Industrial Ethernet PHY with RJ45+Mag Connector
