@@ -23,9 +23,9 @@ The user can add mezzanine cards to it via the FMC connectors to expand its func
 - Package: UBGA 672 pins
 - Speed Grade: 8
 - Temperature: Industrial (Tj = 0 °C to 100 °C)
-- 1 GB DDR3 SDRAM for HPS
-- 1 GB DDR3 SDRAM for FPGA
-- 32 MB QSPI for HPS
+- 1 GB DDR3 SDRAM for HPS (x32 + ECC)
+- 16 MB boot QSPI NOR FLASH
+- 16 MB QSPI NORE FLASH
 
 #### __On Board__
 - up to 7 x SMA Connector
