@@ -65,6 +65,19 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 |W|Blue|3|
 |Earth|Yellow/Green|4|
 
+####    Servo Motor Power connections
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/motor_power.png" width="150">
+
+
+|Signal|Wire Color|Connector Pin #|
+| :-: | --- | :-: |
+|GND|Black|1|
+|NC |   | 2 |
+|+5V|Red|3|
+
+<br>
+
 ### 2. Insert Motor Cables into Motor Drive board
 
    - Insert the wide 12-pin connector into J3
