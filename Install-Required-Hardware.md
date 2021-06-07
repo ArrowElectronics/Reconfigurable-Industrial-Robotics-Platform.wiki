@@ -74,7 +74,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 | :-: | --- | :-: |
 |GND|Black|1|
 |NC |   | 2 |
-|+5V|Red|3|
+|+24V|Red|3|
 
 <br>
 
