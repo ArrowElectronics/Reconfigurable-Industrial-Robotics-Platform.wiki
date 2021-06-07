@@ -67,7 +67,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 
 ####    Servo Motor Power connections
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/motor_power.png" width="150">
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/motor_power.png" width="250">
 
 
 |Signal|Wire Color|Connector Pin #|
