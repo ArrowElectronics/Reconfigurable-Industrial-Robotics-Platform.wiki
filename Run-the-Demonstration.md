@@ -4,15 +4,29 @@ This section details the basic use of the Windows executable for the Motor Contr
 
 The preferred and simple method to run demo is to use the executable (MotorControlGUI.exe), which has been designed to run on a Windows machine.  
 
-- Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
+## Cloning the Project files in Windows
 
-   - Open a Windows Explorer window  
-   - go to the unzipped repository folder ArrowCMR/MotrControlGUI/Executable
-   - double-click __MotorControlGUI.exe__ (May take a few seconds to open)
+The repository containing the demo application needs to be cloned onto a Windows PC 
+
+- In an Internet browser, navigate to the [Repository](https://github.com/CriticalLink/ArrowCMR).
+- Click the Green __Code__ button and select __Download ZIP__.
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/software-clone-windows.png" width="700" hspace="80" />
+
+- Unzip the downloaded ArrowCMR-main.zip file in a target folder of your choice.
+
 
 ## Using the GUI
 
-In any of the chosen methods, a GUI opens as shown below:
+- Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
+   - Open a Windows Explorer window  
+   - go to the unzipped repository folder ArrowCMR-main/MotrControlGUI/Executable
+
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="700" hspace="80" />  
+
+   - double-click __MotorControlGUI.exe__ (May take a few seconds to open)
+
+A GUI opens as shown below:
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="700" hspace="80" />  
 
