@@ -18,6 +18,9 @@ The repository containing the demo application needs to be cloned onto a Windows
 
 ## Using the GUI
 
+- Prior to running the demo, the the board needs to be powered up and a Micro-USB cable connected between the PC and the board's USB DEBUG (J3) connector.
+
+
 - Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
    - Open a Windows Explorer window  
    - go to the unzipped repository folder ArrowCMR-main/MotrControlGUI/Executable
@@ -31,6 +34,8 @@ A GUI opens as shown below:
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="700" hspace="80" />  
 
 ### Connect to the Board   
+
+__Note:__ In some cases the board may not be recognized as a COM port and the FTDI device driver may need to be installed. To install the driver, download the [CDM21236_Setup.zip](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ftdichip.com%2FDrivers%2FCDM%2FCDM21236_Setup.zip&data=04%7C01%7Cnaji.naufel%40arrow.com%7C60427d41e6c947ec9e0c08d92697c5df%7C0beb0c359cbb4feb99e5589e415c7944%7C1%7C0%7C637583258891607992%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0&sdata=McScohuXQTBCAGfTbd94qMLfXT4Pme8pphmykfj97rM%3D&reserved=0) and install it.
 
 Once the application launches, the first step is to connect to the board. In the ___Serial Connection___ frame, there is a dropdown, which contains a list of all available _Serial Ports_ on the computer, and a connect button. Select the port (may take a few seconds to populate) of the board (which can be found on a Windows machine in _Device Manager_) and click __connect__. If a connection is correctly established, the connect button turns green and now displays the text `Disconnect`. You can disconnect from the board either by clicking this button or simply by closing the window.  
   
