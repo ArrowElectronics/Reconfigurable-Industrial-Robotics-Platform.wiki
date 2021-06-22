@@ -14,7 +14,8 @@ A USB to Micro SD card adapter is required. [One like this](https://www.amazon.c
 
 ## Install the VM 
 
-A core i5 or i7 machine running Windows is required with at least 50 Gbytes of free disk space. 
+- A core i5 or i7 machine running Windows is required with at least 50 Gbytes of free disk space. 
+- The machine must support Virtualization and be enabled in the BIOS.
 
 ### Getting a VM
 1. Download a [VMware Workstation Player&reg;](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) and install it.
@@ -22,10 +23,15 @@ A core i5 or i7 machine running Windows is required with at least 50 Gbytes of f
 1. Open the VMware Workstation Player.
     1. Click on the \"*Open a Virtual Machine*\"
     2. Navigate to the unzipped \"*Ubuntu 64-bit.vmx*\" file and double-click it.
-1. Click \"*Play virtual machine*\". You will be asked about copying or moving it, select \"*I Copied it*\"
+
+   **Note:** The default VM is configured for 32GB memory and 8 Processors. If your machine has less resources, make adjustments in the **_Edit virtual machine settings_**.
+
+4. Click \"*Play virtual machine*\". You will be asked about copying or moving it, select \"*I Copied it*\"
 You should see the Ubuntu 64-bit VM in the image below:
+
 5. The password for this Virtual Machine is *soceds1*
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Ubuntu.png" width="700" hspace="40"/> 
+
 
 <br>
 
