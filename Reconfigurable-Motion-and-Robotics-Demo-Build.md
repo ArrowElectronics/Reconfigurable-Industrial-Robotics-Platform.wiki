@@ -17,27 +17,7 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
   
         $ git clone  https://github.com/CriticalLink/ArrowCMR.git 
 
-### 4 - Execute the build  
-
-        $ cd ArrowCMR/hw/fpga/cmr_motor_demo
-        $ make rbf
-        This will take a few minutes to complete.
-
-        $ make uboot ubootenv
-        This will also take a few minutes to complete.
-  
-This will actually build 4 components that are required to boot.
-
-| Name | Description |
-|:----|:----|
-|output_files/dev_5cs.rbf|FPGA bitstream file|
-|software/preloader/preloader-mkpimage.bin | Preloader executable |
-| software/preloader/uboot-socfpga/u-boot.img | u-boot executable |
-| software/preloader/ubootenv.bin | u-boot environment |
-
-As the preloader is responsible for configuring the FPGA IO pins, you will need to update this image if you change any IO assignments. You will only need to rebuild uboot if you are adding functionality to it. The same is true for the ubootenv target, the default setup will load cmr.bin from the FAT filesystem. If you change the executable name or want to change other boot settings, this target will update the binary uboot environment file, which you can reload onto the sd card.
-
-# Building A Cloned Software Project
+### 4 - Build the Cloned Software Project
 
 The u-boot bootloader is used to load and execute user applications on the MitySoM 5CSX platform. As the ARM CPU is integrated with the FPGA on the CycloneV, building the preloader and u-boot is done as part of the FPGA development process. 
 
@@ -59,13 +39,40 @@ https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Bo
 
         $ cd ~/ArrowCMR/sw/ARM/bare-metal/ 
         $ source environment_setup.sh
-          - Enter ~/opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
+          - Enter /home/soceds/opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
 
         $ make
+        $ exit _(to exit the embedded command shell)_
 
-This will build cmr.bin, which you can copy to the SD card to load onto the dev board. 
+This will build cmr.bin, which you can copy to the SD card to load onto the dev board.  
 
-<br>  
+### 2 - Launch a NIOS Command Shell  
+
+        $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
+
+### 4 - Execute the build  
+        Exit the embedded command shell by typing "exit"
+
+
+        $ cd ~/ArrowCMR/hw/fpga/cmr_motor_demo
+        $ make rbf
+        This will take a few minutes to complete.
+
+        $ make uboot ubootenv
+        This will also take a few minutes to complete.
+  
+This will actually build 4 components that are required to boot.
+
+| Name | Description |
+|:----|:----|
+|output_files/dev_5cs.rbf|FPGA bitstream file|
+|software/preloader/preloader-mkpimage.bin | Preloader executable |
+| software/preloader/uboot-socfpga/u-boot.img | u-boot executable |
+| software/preloader/ubootenv.bin | u-boot environment |
+
+As the preloader is responsible for configuring the FPGA IO pins, you will need to update this image if you change any IO assignments. You will only need to rebuild uboot if you are adding functionality to it. The same is true for the ubootenv target, the default setup will load cmr.bin from the FAT filesystem. If you change the executable name or want to change other boot settings, this target will update the binary uboot environment file, which you can reload onto the sd card.
+
+
    
 ***  
 
