@@ -30,7 +30,7 @@ Determine the device associated with the SD card on the host. Run the command be
 
 The following files are required:  
 
-   - dev_5cs.rbf (in ~/ArrowCMR/hw/fpga/cmr_motor_demo)
+   - dev_5cs.rbf (in ~/ArrowCMR/hw/fpga/cmr_motor_demo/output_files)
    - preloader-mkpimage.bin (Preloader in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/generated) 
    - ubootenv.bin (U-Boot environment in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/generated) 
    - u-boot.img (U-Boot in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/uboot-socfpga) 
@@ -72,7 +72,7 @@ Execute:
 
 ```
    $ cd ~/ArrowCMR   
-   $ ./make_sd.sh -d CycloneV -p ./hw/fpga/cmr_motor_demo/software/preloader/preloader-mkpimage.bin -s 32 -F 16 -u ./hw/fpga/cmr_motor_demo/software/preloader/uboot-socfpga/u-boot.img -e ./hw/fpga/cmr_motor_demo/software/preloader/ubootenv.bin -f ./hw/fpga/cmr_motor_demo/dev_5cs.rbf -f ./sw/ARM/bare-metal/cmr.bin   
+   $ ./make_sd.sh -d CycloneV -p ./hw/fpga/cmr_motor_demo/software/preloader/preloader-mkpimage.bin -s 32 -F 16 -u ./hw/fpga/cmr_motor_demo/software/preloader/uboot-socfpga/u-boot.img -e ./hw/fpga/cmr_motor_demo/software/preloader/ubootenv.bin -f ./hw/fpga/cmr_motor_demo/output_files/dev_5cs.rbf -f ./sw/ARM/bare-metal/cmr.bin   
 
 ```
 
