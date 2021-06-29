@@ -51,8 +51,6 @@ This will build cmr.bin, which you can copy to the SD card to load onto the dev 
         $ ~/intelFPGA_lite/18.1/nios2eds/nios2_command_shell.sh
 
 ### 4 - Execute the build  
-        Exit the embedded command shell by typing "exit"
-
 
         $ cd ~/ArrowCMR/hw/fpga/cmr_motor_demo
         $ make rbf
