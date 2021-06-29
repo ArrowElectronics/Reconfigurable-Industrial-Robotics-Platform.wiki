@@ -35,22 +35,18 @@ https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Bo
 
 <br>
 
-- Build the application   
+### 5 - Build the application   
 
         $ cd ~/ArrowCMR/sw/ARM/bare-metal/ 
         $ source environment_setup.sh
           - Enter /home/soceds/opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
 
         $ make
-        $ exit (to exit the embedded command shell)
 
 This will build cmr.bin, which you can copy to the SD card to load onto the dev board.  
 
-### 2 - Launch a NIOS Command Shell  
 
-        $ ~/intelFPGA_lite/18.1/nios2eds/nios2_command_shell.sh
-
-### 4 - Execute the build  
+### 6 - Execute the build  
 
         $ cd ~/ArrowCMR/hw/fpga/cmr_motor_demo
         $ make rbf
