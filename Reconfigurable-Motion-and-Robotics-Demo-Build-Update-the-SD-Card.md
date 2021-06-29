@@ -31,8 +31,8 @@ Determine the device associated with the SD card on the host. Run the command be
 The following files are required:  
 
    - dev_5cs.rbf (in ~/ArrowCMR/hw/fpga/cmr_motor_demo/output_files)
-   - preloader-mkpimage.bin (Preloader in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/generated) 
-   - ubootenv.bin (U-Boot environment in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/generated) 
+   - preloader-mkpimage.bin (Preloader in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader) 
+   - ubootenv.bin (U-Boot environment in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader) 
    - u-boot.img (U-Boot in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/uboot-socfpga) 
    - cmr.bin (demo application in ~/ArrowCMR/sw/ARM/bare-metal) 
    - make_sd.sh (SD card image generation script. Execute commands below to acquire it)   
