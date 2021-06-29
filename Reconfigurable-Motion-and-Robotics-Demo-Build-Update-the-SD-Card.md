@@ -25,7 +25,6 @@ Determine the device associated with the SD card on the host. Run the command be
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
 
-Two file manager windows will open in the VM. One represents the FAT partition. The other represents the  root file system partition. Close this partition (by clicking on the 'X' in the top left part of the window) since it will not be utilized
 
 ## Prerequisits
 
