@@ -42,7 +42,7 @@ https://support.criticallink.com/redmine/projects/mityarm-5cs/wiki/Building_u-Bo
           - Enter /home/soceds/opt/gcc-arm-none-eabi-10-2020-q4-major when asked for gcc toolchain path
 
         $ make
-        $ exit _(to exit the embedded command shell)_
+        $ exit (to exit the embedded command shell)
 
 This will build cmr.bin, which you can copy to the SD card to load onto the dev board.  
 
