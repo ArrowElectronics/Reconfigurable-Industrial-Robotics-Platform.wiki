@@ -1,4 +1,5 @@
-In the previous sections methods are described to build the FPGA image, the Linux kernel, the Preloader, uboot and software images. These files must be copied to the SD card in order for the system to boot. The following steps describe how to implement this. The instructions below assume that SD card is partitioned properly. 
+In the previous sections, methods are described to build the FPGA image, the Linux kernel, the Preloader, uboot and software images. These files must be copied to the SD card in order for the system to boot. The following steps describe how to implement this. The instructions below assume that SD card is partitioned properly. 
+
 
 # Table of Contents
 
@@ -12,6 +13,8 @@ In the previous sections methods are described to build the FPGA image, the Linu
 ## Insert the SD card adapter
 
 Determine the device associated with the SD card on the host. Run the command below **before and after** inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc). Substitute the letter x with the actual letter in the dd commands listed below. 
+  
+        $ cat /proc/partitions  
 
 
 - Insert the Micro SD Card into the USB to Micro SD card Adapter. 
@@ -22,7 +25,7 @@ Determine the device associated with the SD card on the host. Run the command be
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
 
-Two file manager windows will open in the VM. The first called 268 MB Volume represents the FAT partition. The second called 799 MB Volume represents the  root file system partition. Close this partition (by clicking on the 'X' in the top left part of the window) since it will not be utilized
+Two file manager windows will open in the VM. One represents the FAT partition. The other represents the  root file system partition. Close this partition (by clicking on the 'X' in the top left part of the window) since it will not be utilized
 
 ## Prerequisits
 
@@ -33,7 +36,7 @@ The following files are required:
    - ubootenv.bin (U-Boot environment in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/generated) 
    - u-boot.img (U-Boot in ~/ArrowCMR/hw/fpga/cmr_motor_demo/software/preloader/uboot-socfpga) 
    - cmr.bin (demo application in ~/ArrowCMR/sw/ARM/bare-metal) 
-   - make_sd.sh (SD card image generation script. Execute commands below:)   
+   - make_sd.sh (SD card image generation script. Execute commands below to acquire it)   
 ```
       $ cd ~/ArrowCMR      
       $ git archive --format=tar --remote=git://support.criticallink.com/home/git/meta-cl-socfpga.git rocko recipes-bsp/sd-card-scripts/files/make_sd.sh | tar -xO > make_sd.sh      
