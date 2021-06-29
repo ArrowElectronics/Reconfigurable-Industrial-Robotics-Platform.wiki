@@ -118,9 +118,9 @@ As the CMR demo app is a bare-metal application, the filesystem tarball is not u
 
 To Eject the media :
 
-- Click on the eject button in the file manager partition named BOOT
+- Click on the eject button in the file manager partition named **fpga**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/eject.png" width="200" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/eject_sdcard.png" width="200" hspace="40"/>
 
 <br><br>
   
