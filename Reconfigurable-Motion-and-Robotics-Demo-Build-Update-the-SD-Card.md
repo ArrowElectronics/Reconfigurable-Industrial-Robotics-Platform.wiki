@@ -113,6 +113,7 @@ As the CMR demo app is a bare-metal application, the filesystem tarball is not u
     sudo dd if=sd_card.img of=/dev/sdx bs=4M status=progress
     sudo sync 
 
+The FAT partition named "fpga" should now have 2 files, cmr.bin and dev_5cs.rbf.
 
 ## Eject the SD card adapter
 
