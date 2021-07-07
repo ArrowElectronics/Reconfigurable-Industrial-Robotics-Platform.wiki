@@ -48,12 +48,24 @@ This will build cmr.bin, which you can copy to the SD card to load onto the dev 
 
 ### 6 - Execute the build  
 
-        $ cd ~/ArrowCMR/hw/fpga/cmr_motor_demo
-        $ make rbf
-        This will take a few minutes to complete.
+**Note: Opening a new shell is very important.**
 
-        $ make uboot ubootenv
-        This will also take a few minutes to complete.
+- Open a new shell in the VM player (Ctrl+Alt+T)
+  
+- Launch an Embedded Command Shell  
+
+        $ ~/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh
+
+
+
+```
+     $ cd ~/ArrowCMR/hw/fpga/cmr_motor_demo
+     $ make rbf
+     This will take a few minutes to complete.
+
+     $ make uboot ubootenv
+     This will also take a few minutes to complete.
+```
   
 This will actually build 4 components that are required to boot.
 
