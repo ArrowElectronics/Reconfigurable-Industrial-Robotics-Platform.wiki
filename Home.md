@@ -43,7 +43,7 @@ The user can add mezzanine cards to it via the FMC connectors to expand its func
 
 ## Developer Resources
 
-The following resources are available for developers creating reference designs for the DataStorm DAQ
+The following resources are available for developers creating reference designs for the Reconfigurable Industrial Robots Platform.
 
 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CL-CMR-block-diagrams)
