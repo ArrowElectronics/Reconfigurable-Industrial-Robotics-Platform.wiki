@@ -22,7 +22,7 @@ The user can add mezzanine cards to it via the FMC connectors to expand its func
 - Intel Cyclone&reg; V (800MHz Dual Core ARM&reg; Cortex-A9&reg;, 85KLE fabric, 1024MB SRAM)
 - Package: UBGA 672 pins
 - Speed Grade: 8
-- Temperature: Industrial (Tj = 0 °C to 100 °C)
+- Temperature: Industrial (Tj = -40 °C to +85 °C)
 - 1 GB DDR3 SDRAM for HPS (x32 + ECC)
 - 16 MB boot QSPI NOR FLASH
 - 16 MB QSPI NORE FLASH
