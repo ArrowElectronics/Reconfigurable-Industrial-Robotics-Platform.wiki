@@ -8,5 +8,5 @@
 [Reconfigurable Motion & Robotics Demo Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Reconfigurable-Motion-and-Robotics-Demo-Quick-Start-Guide)   
 [Reconfigurable Motion & Robotics Demo User Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Reconfigurable-Motion-and-Robotics-Platform-User-Guide)
 
-[Purchase Reconfigurable Motion & Robotics Platform](https://www.arrow.com/en/products/CMR/Reconfigurable-Industrial-Robotics-Platform)  
+[Purchase Reconfigurable Motion & Robotics Platform](https://www.arrow.com/en/products/80-001474-1/critical-link?q=80-001474-1)  
 [Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)
