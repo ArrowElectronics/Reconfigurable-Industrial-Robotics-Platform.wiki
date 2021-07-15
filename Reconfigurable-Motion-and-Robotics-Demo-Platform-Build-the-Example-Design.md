@@ -6,7 +6,6 @@
 
 <br>
 
-https://github.com/CriticalLink/ArrowCMR#cmr-bare-metal-application
 <br>  
   
 
