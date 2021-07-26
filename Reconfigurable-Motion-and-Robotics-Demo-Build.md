@@ -12,6 +12,8 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
 
         $ ~/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh
 
+You may receive a warning that SoC EDS may not function correctly without a DS-5 install. This warning is ok and can be ignored.
+
 ### 3 - Clone the repository  
 - navigate to the directory where the project will be stored  
   
