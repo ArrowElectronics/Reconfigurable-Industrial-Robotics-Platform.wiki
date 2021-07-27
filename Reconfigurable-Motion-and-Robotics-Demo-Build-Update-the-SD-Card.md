@@ -46,11 +46,11 @@ The following packages must be installed before the script can be run. __Note:__
 
       $ sudo apt-get install --no-install-recommends -y libguestfs-tools qemu-utils linux-image-generic    
       $ sudo chmod o+r,g+r /boot/vmlinuz-*    
-      $ sudo chmod 0666 /dev/kvm     [*]
+      $ sudo chmod 0666 /dev/kvm     **[*]**
       $ sudo usermod -a -G kvm $USER  
       $ sudo reboot  
 
-[*]: /dev/kvm may not be present if you are working in a virtualized environment. The guestfish tools (which are used to create and manipulate the sd card image) use the kvm system to operate if available. If /dev/kvm does not exist, guestfish should still work, although performance may suffer and you may see warnings regarding /dev/kvm.
+**[*]**: /dev/kvm may not be present if you are working in a virtualized environment. The guestfish tools (which are used to create and manipulate the sd card image) use the kvm system to operate if available. If /dev/kvm does not exist, guestfish should still work, although performance may suffer and you may see warnings regarding /dev/kvm.
 
 ## SD card structure
 
