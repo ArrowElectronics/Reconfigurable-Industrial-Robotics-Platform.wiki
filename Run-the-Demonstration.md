@@ -2,7 +2,7 @@
 
 This section details the basic use of the Windows executable for the Motor Control GUI applications. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
 
-The preferred and simple method to run demo is to use the executable (MotorControlGUI.exe), which has been designed to run on a Windows machine.  
+The preferred and simple method to run the demo is to use the executable (MotorControlGUI.exe), which has been designed to run on a Windows machine.  
 
 ## Cloning the Project files in Windows
 
