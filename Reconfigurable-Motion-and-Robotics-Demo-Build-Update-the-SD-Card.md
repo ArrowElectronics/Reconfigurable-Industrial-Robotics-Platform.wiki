@@ -111,7 +111,7 @@ As the CMR demo app is a bare-metal application, the filesystem tarball is not u
 ## Updating the full SD card
 
     sudo umount /dev/sdx1 (sdx is determined in an earlier step
-    sudo umpount /dev/sdx3
+    sudo umount /dev/sdx3
     sudo dd if=sd_card.img of=/dev/sdx bs=4M status=progress
     sudo sync 
 
