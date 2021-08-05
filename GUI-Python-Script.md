@@ -12,14 +12,14 @@ __Requirements:__
    - Download and install [Anaconda 3](https://www.anaconda.com/products/individual)
    - The project file (MotorControlGUI) acquired from cloning the repository.
 
-The Python script can be run using the GUI or a command shell.
+The Python script can be run using one of either method:
 
-   - Using Anaconda GUI
+   - Using Anaconda Navigator
    - Using Anaconda Command Shell
 
-### Using Anaconda GUI
+### Using Anaconda Navigator
 
-1. Open the Anaconda GUI by typing __Anaconda Navigator__ in the Windows Search bar and running it.
+1. Open Anaconda Navigator by typing __Anaconda Navigator__ in the Windows Search bar and running it.
 
 2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of thae pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
 
@@ -62,9 +62,9 @@ You can then run this IDE in the current environment from the anaconda prompt by
 Then go to step 5 of [Using Anaconda GUI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script/#using-anaconda-gui).
 
 
-## Using the GUI
+## Using the ADI Motor Control GUI application
 
-The Python GUI operates very similarly to the Windows GUI. Further instructions are described in the demonstration section.
+The Python GUI operates very similarly to the Windows GUI. Either method provides a GUI to interface to the platform. Further instructions are described in the demonstration section.
 
 __[Return to Run the Demonstration](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Run-the-Demonstration)__
 
