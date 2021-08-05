@@ -57,9 +57,6 @@ You can then run this IDE in the current environment from the anaconda prompt by
   
         $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
 
-Then go to step 5 of [Using Anaconda GUI](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script/#using-anaconda-gui).
-
-
 ## Using the ADI Motor Control GUI application
 
 The Python GUI operates very similarly to the Windows GUI. Either method provides a GUI to interface to the platform. Further instructions are described in the demonstration section.
