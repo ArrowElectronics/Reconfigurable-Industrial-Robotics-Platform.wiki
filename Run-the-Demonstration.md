@@ -20,6 +20,8 @@ The repository containing the demo application needs to be cloned onto a Windows
 
 - Prior to running the demo, the micro-SD Card needs to be plugged in, the board needs to be powered up and a Micro-USB cable connected between the PC and the board's USB DEBUG (J3) connector.
 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/gui_connections.png" width="500" hspace="40" />
+
 
 - Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
    - Open a Windows Explorer window  
