@@ -5,8 +5,6 @@ __Note:__ This is optional and only required to run the GUI as a Python script.
 
 The service used for package management and code distribution in this project is Anaconda. This allows the user to recreate the python environment used for this project with ease. 
 
-The environment pre-created for this project can be imported using Anaconda. This environment file is in the cloned repository at MotorControlGUI/Python/environment.yml.  
-
 __Requirements:__
 
    - Download and install [Anaconda 3](https://www.anaconda.com/products/individual)
@@ -21,7 +19,7 @@ The Python script can be run using one of either method:
 
 1. Open Anaconda Navigator by typing __Anaconda Navigator__ in the Windows Search bar and running it.
 
-2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of thae pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
+2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of the pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environmet.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
 
