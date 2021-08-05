@@ -2,30 +2,34 @@
 
 This section details the basic use of the Windows executable for the Motor Control GUI applications. It describes the steps taken to connect to a board over the serial port, starting the motor, and the options available to the user.  
 
-The preferred and simple method to run the demo is to use the executable (MotorControlGUI.exe), which has been designed to run on a Windows machine.  
+There are two (2) methods of running the demo GUI:
 
-## Cloning the Project files in Windows
+   1. Using an executable "MotorControlGUI.exe" on Windows (Preferred / Simpler Method)
+   2. Using a Python script/GUI (more customizable)
 
-The repository containing the demo application needs to be cloned onto a Windows PC 
+## Downloading the repository
 
-- In an Internet browser, navigate to the [Repository](https://github.com/CriticalLink/ArrowCMR).
-- Click the Green __Code__ button and select __Download ZIP__.
+Regardless of the above method used, the first step is to download the repository folder by following the steps below. This downloads an archive containing the necessary application software.
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/software-clone-windows.png" width="700" hspace="80" />
+   - Click the link [ArrowCMR]  
+   - Click the green __Code__ button and select __Download ZIP__ as shown below.
+   - Unzip the downloaded __ArrowCMR-main.zip__ to your preferred location.
 
-- Unzip the downloaded ArrowCMR-main.zip file in a target folder of your choice.
-
-
-## Using the GUI
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/cloning_win.png" width="750" hspace="20">
 
 - Prior to running the demo, the micro-SD Card needs to be plugged in, the board needs to be powered up and a Micro-USB cable connected between the PC and the board's USB DEBUG (J3) connector.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/gui_connections.png" width="500" hspace="40" />
 
 
+## If using the Python GUI
+[Further Python Setup](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script)
+
+## Using the ADI Motor Control GUI
+
 - Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
    - Open a Windows Explorer window  
-   - go to the unzipped repository folder ArrowCMR-main/MotrControlGUI/Executable
+   - go to the unzipped repository folder ArrowCMR-main/MotorControlGUI/Executable
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/fig24_mot_ctrl_app.PNG" width="700" hspace="80" />  
 
