@@ -1,6 +1,6 @@
 # Python Setup 
 
-An alternative to running the GUI is through a Python script. To do so, the user needs to install required tools and set up the environment.
+An alternative to running the Windows EXE GUI is through a Python script, which can also run on Windows. This requires installing the following tools and setting up the environment.
 __Note:__ This is optional and only required to run the GUI as a Python script. 
 
 The service used for package management and code distribution in this project is Anaconda. This allows the user to recreate the python environment used for this project with ease. 
