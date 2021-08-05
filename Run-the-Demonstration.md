@@ -115,6 +115,8 @@ The _Down Sample_ option consists of an entry box and a submission button. The e
 
 __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Reconfigurable-Motion-and-Robotics-Demo-Quick-Start-Guide)__
 
+__[Return to Build the Example Design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Reconfigurable-Motion-and-Robotics-Demo-Platform-Build-the-Example-Design)__
+
 <br>  
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
