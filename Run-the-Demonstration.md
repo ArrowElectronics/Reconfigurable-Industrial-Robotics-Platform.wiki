@@ -79,7 +79,7 @@ These descriptions are also available within the application by simply moving th
 
 The __Enable Plot__ option interacts with the plot to toggle the plotting of SINC filter current data. Selecting this option sends a message to the motor to continuously send frames of SINC filter data to the application, which by default is plotted in scaled float format. As this option starts communication to the motor, commands to start, stop and change motor speed are disabled while this option is selected.  
 
-__Log Data__ can be enabled while data is being plotted and continuously logs the last frame of data from the motor. Data are stored in the text file `logfile.txt`.  
+__Log Data__ can be enabled while data is being plotted and continuously logs the last frame of data from the motor. Data are stored in the text file `logfile.log` residing in the same folder as the Executable file.  
 
 __FFT__ is an option which plots the _Fast Fourier Transform_ of the motor current data. This replaces the _Current-against-time_ data and instead plots _Current-against-frequency_.  
  
