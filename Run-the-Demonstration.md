@@ -4,8 +4,8 @@ This section details the basic use of the Windows executable for the Motor Contr
 
 There are two (2) methods of running the demo GUI:
 
-   1. Using an executable "MotorControlGUI.exe" on Windows (Preferred / Simpler Method)
-   2. Using a Python script/GUI (more customizable)
+   1. Using an executable "MotorControlGUI.exe" on Windows (preferred / simpler method)
+   2. Using a Python script/GUI (more customizable / advanced method)
 
 ## Downloading the repository
 
