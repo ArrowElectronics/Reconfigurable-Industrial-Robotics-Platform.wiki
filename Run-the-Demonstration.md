@@ -11,7 +11,7 @@ There are two (2) methods of running the demo GUI:
 
 Regardless of the above method used, the first step is to download the repository folder by following the steps below. This downloads an archive containing the necessary application software.
 
-   - Click the link [ArrowCMR]  
+   - Click the link [ArrowCMR](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform)
    - Click the green __Code__ button and select __Download ZIP__ as shown below.
    - Unzip the downloaded __ArrowCMR-main.zip__ to your preferred location.
 
