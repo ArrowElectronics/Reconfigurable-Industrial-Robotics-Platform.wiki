@@ -21,9 +21,8 @@ Regardless of the above method used, the first step is to download the repositor
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/gui_connections.png" width="500" hspace="40" />
 
-
 ## If using the Python GUI
-[Further Python Setup](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script)
+If using the Python GUI instead of the Windows EXE GUI, refer to the [Further Python Setup](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script) instructions before continuing with the demonstration instructions on this page.
 
 ## Using the ADI Motor Control GUI
 
