@@ -123,7 +123,7 @@ The FAT partition named "fpga" should now have 2 files, cmr.bin and dev_5cs.rbf.
 
 To Eject the media :
 
-- Click on the eject button in the file manager partition named **fpga**
+- Click on the eject button of the SD Card partition in the file manager. The partition may be named **fpga**
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/eject_sdcard.png" width="200" hspace="40"/>
 
