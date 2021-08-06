@@ -38,7 +38,7 @@ __Note:__ This may take a while for the first time import.
 1. Open the Anaconda command shell by typing _Anaconda Prompt_ in the Windows Search bar.    
 
 1. If the project environment has not been previously established, import the pre-created one using:   
-   `$ conda create -n motorGUI_env -f \<folder location\>/MotorControlGUI/Python/environment.yml`
+   `$ conda create env -f <folder location>/MotorControlGUI/Python/environment.yml`
 
 1. Activate the environment:   
    `$ conda activate motorGUI_env`
