@@ -25,7 +25,7 @@ Regardless of the above method used, the first step is to download the repositor
 If using the Python GUI instead of the Windows EXE GUI, refer to the [Further Python Setup](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/GUI-Python-Script) instructions before continuing with the demonstration instructions on this page.
 
 ## Using the ADI Motor Control GUI
-
+Regardless if you are using the Windows EXE GUI or the Python GUI, the following instructions explain the process of connecting to the platform.
 - Use the provided Windows MotorControlGUI.exe to launch the Demo GUI.
    - Open a Windows Explorer window  
    - go to the unzipped repository folder ArrowCMR-main/MotorControlGUI/Executable
