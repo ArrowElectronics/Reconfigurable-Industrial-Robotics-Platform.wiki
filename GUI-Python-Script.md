@@ -19,7 +19,7 @@ The Python script can be run using one of either method:
 
 1. Open Anaconda Navigator by typing __Anaconda Navigator__ in the Windows Search bar and running it.
 
-2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of the pane, and navigate to the __\<folder location\>/MotorControlGUI/Python/environment.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
+2. Click the ___Environments___ symbol in the left margin then click ___Import___ at the bottom of the pane, and navigate to the __<folder location>/MotorControlGUI/Python/environment.yml__ for Specification File fields, on the PC and click the Green ___Import___ button.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/Anaconda_env.png" width="600" hspace="80" />
 
@@ -51,7 +51,7 @@ __Note:__ This may take a while for the first time import.
   
 1. Run the application using the commands:   
 ```
-     $ cd \<folder location\>/MotorControlGUI/Python
+     $ cd <folder location>/MotorControlGUI/Python
      $ python app.py   
 ```
 
@@ -61,7 +61,7 @@ If you want to look at the source code, in the anaconda-supported IDE of your ch
 
 You can then run this IDE in the current environment from the anaconda prompt by typing:  
   
-        $ spyder \<folder location\>/MotorControlGUI/Python/app.py  
+        $ spyder <folder location>/MotorControlGUI/Python/app.py  
 
 ## Using the ADI Motor Control GUI application
 
