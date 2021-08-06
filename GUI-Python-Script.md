@@ -40,7 +40,13 @@ __Note:__ This may take a while for the first time import.
 1. If the project environment has not been previously established, import the pre-created one using:   
    `$ conda create env -f <folder location>/MotorControlGUI/Python/environment.yml`
 
+1. List the environments to confirm that "motorGUI_env" is there:   
+
+   `$ conda env list`
+  
+
 1. Activate the environment:   
+
    `$ conda activate motorGUI_env`
   
 1. Run the application using the commands:   
