@@ -4,7 +4,7 @@ The Reconfigurable Motion and Robotics Demo Platform is a complete FPGA/SoC deve
 The platform is comprised of four (4) components:
 
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" /> Reconfigurable Motion & Robotics Platform (includes 12VDC power adapter),
-   - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" /> Analog Devices Servo Motor Control Board,
+   - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" /> Analog Devices Servo Drive FMC Mezzanine Card,
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_3.png" valign="middle" /> 24VDC Permanent Magnet Servo Motor ([SM0401HE2-KCD-NNV]),
    - <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_4.png" valign="middle" /> 24VDC @ 5A Power Supply for the motor drive
 
