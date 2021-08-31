@@ -9,7 +9,7 @@
 
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_1.png" valign="middle" />  [Reconfigurable Motion & Robotics Platform](#reconfigurable-motion--robotics-platform)  \
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Servo Drive Board](#analog-devices-servo-drive-board)  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_2.png" valign="middle" />  [Analog Devices Servo Drive FMC Mezzanine Card](#Analog-Devices-Servo-Drive-FMC-Mezzanine-Card)  
 
 <br><br>
 
@@ -80,7 +80,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/CL_bd_n.png" width=700 />
 
 
-## Analog Devices Servo Drive Board
+## Analog Devices Servo Drive FMC Mezzanine Card
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MCS_n.png" width=900 />
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/MCS_bd_n.png" width=500 />
@@ -98,7 +98,7 @@
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_11.png" valign="middle" />  [LT4356-1] Surge Stopper  
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/dot_12.png" valign="middle" />  [AD8628] RIO OpAmp  
 
-The Servo Drive option card has the necessary circuits to drive and sense a 3-phase  AC permanent magnet servo motor.
+The Analog Devices Servo Drive FMC Mezzanine Card has the necessary circuits to drive and sense a 3-phase  AC permanent magnet servo motor.
 
 Six (6) PWM signals from the FPGA drive the High-Voltage Gate Driver ([IRS2336D]) which activates the 3 phases of the power inverter.
 
@@ -110,7 +110,7 @@ The board has a Servo Motor power surge stopper ([LT4356-1]) which provides over
 
 The power supply stage gets 12VDC through the FMC connector and steps it down to 5V using the [ADP2384] which then goes through a pair of 5V-5V DC isolation converters ([ADuM5000]) which independently power 2 modulators sensing servo windings W and V. 3.3V is supplied via the VADJ_3 and VADJ_4 pins of the FMC connector.
 
-The Servo Drive option card’s maximum ratings are 48VDC input and 4.5ARMS output current.
+The maximum ratings of the Analog Devices Servo Drive FMC Mezzanine Card are 48VDC input and 4.5ARMS output current.
 
 <br><br>
 
