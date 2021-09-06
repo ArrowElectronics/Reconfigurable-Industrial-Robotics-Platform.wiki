@@ -6,7 +6,7 @@ The Servo Drive Demo is based on the Arrow Reconfigurable Motion & Robotics Plat
 
 The Reconfigurable Motion & Robotics Platform board is designed to facilitate development of Connected Motion and Robotics using the Critical Link MitySoM System on Module and up to 4 FMC LPC Mezzanine daughter cards. 
 
-The Analog Devices Servo Drive board has the logic needed to drive a 24VDC brushless servo motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
+The [Analog Devices Servo Drive FMC Mezzanine Card](Servo-Drive-Platform-Board-Architecture#Analog-Devices-Servo-Drive-FMC-Mezzanine-Card) has the logic needed to drive a 24VDC brushless servo motor. These components are an H-bridge with gate pre-drivers, current sense, and signal conditioning.
 
 ## Applications
   * Servo Motor Control
