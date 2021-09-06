@@ -1,7 +1,7 @@
 # Install Required Hardware
 
 The Servo Drive Demo Kit is comprised of three (4) components:
-* Analog Devices [Servo Drive mezzanine board]
+* [Analog Devices Servo Drive FMC Mezzanine Card](Servo-Drive-Platform-Board-Architecture#Analog-Devices-Servo-Drive-FMC-Mezzanine-Card)
 * Critical Link [Reconfigurable Motion & Robotics Platform] (includes MitySOM-5CSx, and AC/DC 12V@5A Power Supply)
 * Moons 24VDC Permanent Magnet Servo Motor ([SM0401HE4-KCD-NNV])
 * AC-to-DC 24VDC@ 5A power supply for the Motor
@@ -93,7 +93,7 @@ The Servo Motor has two (2) wire harnesses which are terminated by Phoenix conne
 ### 3. Remove the nuts from the mounting studs of FMC1
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/nuts.png" width=300 />
 
-### 4. Insert the Servo Motor Drive board into FMC1 
+### 4. Insert the [Analog Devices Servo Drive FMC Mezzanine Card](Servo-Drive-Platform-Board-Architecture#Analog-Devices-Servo-Drive-FMC-Mezzanine-Card) into FMC1 
 
 Align the 2 holes on the Servo Drive board to the 2 mounting studs and pressing the board into the __FMC1__ connector. Replace the nuts and tighten them.
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/images/studs_moons.png" width=300 />
@@ -121,7 +121,6 @@ Slide Switch S7 in the direction indicated on the PCB to apply power to the kit.
 __[Run the Demonstration](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Run-the-Demonstration)__  \
 __[Return to Quick Start Guide](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Reconfigurable-Motion-and-Robotics-Demo-Quick-Start-Guide)__
 
-[Servo Drive mezzanine board]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#analog-devices-servo-drive-board>
 [Reconfigurable Motion & Robotics Platform]: <https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Servo-Drive-Platform-Board-Architecture#critical-link-cmr-development-kit>
 [SM0401HE4-KCD-NNV]: <https://www.moonsindustries.com/p/m2dc-series-dc-low-voltage-servo-motors/sm0401he4-kcd-nnv-000004611170000383>
 
