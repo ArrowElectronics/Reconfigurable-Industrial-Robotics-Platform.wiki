@@ -1,6 +1,6 @@
 [Arrow Reconfigurable Industrial Robotics Platform](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki)
 <br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Introduction](#introduction)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Introduction](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#introduction)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Developer Resources](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki#developer-resources)
 <br>
 
