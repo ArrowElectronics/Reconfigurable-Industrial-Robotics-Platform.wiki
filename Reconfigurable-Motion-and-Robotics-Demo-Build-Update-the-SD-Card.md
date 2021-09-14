@@ -4,7 +4,7 @@ In the previous sections, methods are described to build the FPGA image, the Lin
 # Table of Contents
 
 1. [Insert the SD card adapter](#insert-the-sd-card-adapter)
-1. [Prerequisits](#prerequisits)
+1. [Prerequisites](#Prerequisites)
 1. [SD card structure](#sd-card-structure)
 1. [Building the SD card image](#building-the-sd-card-image)
 1. [Updating the full SD card](#updating-the-full-sd-card)
