@@ -11,5 +11,5 @@
 [Purchase Reconfigurable Motion & Robotics Platform](https://www.arrow.com/en/products/80-001474-1/critical-link?q=80-001474-1)  
 [Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)
 
-[Reconfigurable Motion & Robotics Platform (GHRD)](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platformq/wiki/Golden-Hardware-Reference-Design)
+[Reconfigurable Motion & Robotics Platform (GHRD)](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Golden-Hardware-Reference-Design)
 
