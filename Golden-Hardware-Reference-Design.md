@@ -1,20 +1,20 @@
 ## Golden Hardware Reference Design
   
-The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/Documentation/GSRDGhrd) for the DataStorm DAQ Board provides a starter reference design. It includes a _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ reference design that maps a number of HDL based [FPGA](
+The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/Documentation/GSRDGhrd) for the Recofigurable Industrial & Robotics Board provides a starter reference design. It includes a _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ reference design that maps a number of HDL based [FPGA](
 https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/resource-center/overview.html) peripherals to the HPS (Hard Processor System) and the _[ARM Cortex-A9](https://developer.arm.com/ip-products/processors/cortex-a/cortex-a9)_ processors. This design is intended as a starting point for new designs.  
 
-The user can either __Create the Design__ from scratch or __Use the Completed Design__
+The user can __Create the Design__ from scratch using the Quartus tools.
 
 ## Table of Contents
 
 1. [Overview](#overview)
 1. [Create the Design](Datastorm-DAQ-GHRD-top-level-files#creating-the-design)
-    1. [Acquiring top-level files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)  
-    1. [Creating project framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)
-    1. [Creating Processor System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)
-    1. [Adding display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)
-    1. [Adding other Peripherals](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-adding-other-peripherals)
-    1. [Creating top-level design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)
+    1. [Acquiring top-level files](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-top-level-files)  
+    1. [Creating project framework](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-project)
+    1. [Creating Processor System](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-hps)
+    1. [Adding display IP](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-add-display)
+    1. [Adding other Peripherals](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-adding-other-peripherals)
+    1. [Creating top-level design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-top-level)
 1. [Use the Completed Design](use-the-completed-design)
   
 ## Overview
