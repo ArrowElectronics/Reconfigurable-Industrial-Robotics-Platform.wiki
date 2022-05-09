@@ -37,3 +37,5 @@ Create a directory where the hdl and linux repositories can be cloned from githu
 - The 4 files listed in the table above are in __~/CMR/hdl/projects/arrow_CMR/partial_source__
 
 ---
+
+**[Next - Create Project Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/CMR-GHRD-create-project)**  
