@@ -8,8 +8,8 @@ The user can __Create the Design__ from scratch using the Quartus tools.
 ## Table of Contents
 
 1. [Overview](#overview)
-1. [Create the Design](Datastorm-DAQ-GHRD-top-level-files#creating-the-design)
-    1. [Acquiring top-level files](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-top-level-files)  
+1. [Create the Design](CMR-GHRD-top-level-files#creating-the-design)
+    1. [Acquiring top-level files](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-top-level-files)  
     1. [Creating project framework](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-project)
     1. [Creating Processor System](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-hps)
     1. [Adding display IP](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-add-display)
