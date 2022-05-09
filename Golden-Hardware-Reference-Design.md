@@ -10,11 +10,11 @@ The user can __Create the Design__ from scratch using the Quartus tools.
 1. [Overview](#overview)
 1. [Create the Design](CMR-GHRD-top-level-files#creating-the-design)
     1. [Acquiring top-level files](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-top-level-files)  
-    1. [Creating project framework](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-project)
-    1. [Creating Processor System](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-hps)
-    1. [Adding display IP](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-add-display)
-    1. [Adding other Peripherals](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-adding-other-peripherals)
-    1. [Creating top-level design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Datastorm-DAQ-GHRD-create-top-level)
+    1. [Creating project framework](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-create-project)
+    1. [Creating Processor System](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-create-hps)
+    1. [Adding display IP](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-add-display)
+    1. [Adding other Peripherals](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-adding-other-peripherals)
+    1. [Creating top-level design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-create-top-level)
 1. [Use the Completed Design](use-the-completed-design)
   
 ## Overview
