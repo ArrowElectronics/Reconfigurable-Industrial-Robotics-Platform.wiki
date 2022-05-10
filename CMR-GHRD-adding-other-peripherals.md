@@ -10,14 +10,14 @@ Other peripherals which the user may find useful are added and the finishing tou
 ## Add the System ID Peripheral IP
 - Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
 - Double-click it to add it to the **System Contents**. 
-- In the wizard, change the **32 bit System ID** parameter to `0xacd51302`
+- In the wizard, change the **32 bit System ID** parameter to `0x1234abcd`
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_VM.png" width="600" /> 
 
 - Rename it **sys_id**.
-- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine.
-- Connect its **reset** port to the **sys_clk/clk_reset** spine.
+- Connect its **clk** port to **sys_hps/h2f_user0_clock** spine.
+- Connect its **reset** port to the **hps/h2f_reset** spine.
 - Connect its **control_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections_VM.png" width="700" /> 
@@ -27,8 +27,8 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**.
 - Rename it **jtag_uart**. 
-- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
+- Connect its **clk** port to **sys_hps/h2f_user0_clock** spine. 
+- Connect its **reset** port to the **sys_hps/h2f_reset** spine. 
 - Connect its **avalon_jtag_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 
@@ -45,10 +45,10 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_VM.png" width="600" /> 
 
 - Rename it **led_pio**. 
-- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
+- Connect its **clk** port to **sys_hps/h2f_user0_clock** spine. 
+- Connect its **reset** port to the **sys_hps/h2f_reset** spine. 
 - Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Double-Click in the Export column of **external_connections** and press the **enter** key
+- Double-Click in the Export column of **external_connections** and rename it **led_pio**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_connections_VM.png" width="700" /> 
 
@@ -57,15 +57,15 @@ Other peripherals which the user may find useful are added and the finishing tou
 -Find the **PIO IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to **4** and the Direction to **Input**
-- Check the **Synchronously capture** boxe in the **Edge capture register** section and set the Edge Type to **FALLING**
+- Check the **Synchronously capture** box in the **Edge capture register** section and set the Edge Type to **FALLING**
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_VM.png" width="600" /> 
 
 - Rename it **button_pio**. 
-- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
+- Connect its **clk** port to **sys_hps/h2f_user0_clock** spine. 
+- Connect its **reset** port to the **sys_hps/h2f_reset** spine. 
 - Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 - Double-Click in the Export column of **external_connections** and press the **enter** key
