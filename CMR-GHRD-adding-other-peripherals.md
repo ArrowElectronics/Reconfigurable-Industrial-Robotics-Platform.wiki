@@ -68,7 +68,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Connect its **reset** port to the **sys_hps/h2f_reset** spine. 
 - Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
-- Double-Click in the Export column of **external_connections** and press the **enter** key
+- Double-Click in the Export column of **external_connections** and rename it **button_pio** key
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_connections_VM.png" width="700" /> 
 
@@ -86,7 +86,6 @@ Interrupt numbers for each IP block are shown in the IRQ column inside an edit b
 | axi_hdmi_tx_0 | 0x000a_0000 | N/A |
 | sys_id | 0x0001_0000 | N/A |
 | jtag_uart | 0x0001_0010 | IRQ #0 |
-| dipsw_pio | 0x0001_0030 | IRQ #2 |
 | led_pio | 0x0001_0040 | N/A |
 | button_pio | 0x0001_0020 | IRQ #1|    
 
