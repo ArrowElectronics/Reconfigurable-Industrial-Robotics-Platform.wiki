@@ -35,28 +35,15 @@ This action opens the **HPS** configuration window.
      | Controller | Pin | Setting | Mode | Setting |
      |:---|:---|:---|:---|:--|  
      | Ethernet Media Access Controller |_EMAC1 pin_ | `HPS I/O Set 0`| _EMAC1 mode_ | `RGMII` |  
-     | Quad SPI Flash Controller | _QSPI pin_ | `HPS I/O Set 0` | _QSPI mode_ | `1SS` |  
+     | Quad SPI Flash Controller | _QSPI pin_ | `HPS I/O Set 1` | _QSPI mode_ | `2SS` |  
      | SD/MMC Controller | _SDIO pin_ | `HPS I/O Set 0` | _SDIO mode_ | `4-bit Data` |  
      | USB Controller | _USB1 pin_ | `HPS I/O Set 0` | _USB1 PHY interface mode_ | `SDR with PHY clock output mode` |  
-     | UART Controller | _UART0 pin_ | `HPS I/O Set 0` | _UART0 mode_ | `No Flow Control` |  
-     | I2C Controller | _I2C0 pin_ | `HPS I/O Set 1` | _I2C1 pin_ | `HPS I/O Set 0` |  
+     | UART Controller | _UART0 pin_ | `HPS I/O Set 2` | _UART0 mode_ | `No Flow Control` |  
+     | I2C Controller | _I2C0 pin_ | `HPS I/O Set 1` | _I2C1 pin_ | `HPS I/O Set 0` | _I2C2 pin_ | `FPGA` | _I2C3 pin_ | `FPGA` | 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins_VM.png" width="700" />  
-<br><br>   
-
-- Scroll down to the bottom of the **Peripheral Pins** window until the **Peripheral Mux Table** is visible.  
-- Scroll the table to the right until the GPIO column is visible and click the following pins:
-  - GPIO00  
-  - GPIO09  
-  - GPIO35  
-  - GPIO40-44  
-  - GPIO48  
-  - GPIO53-59  
-  - GPIO61  
-  - GPIO65
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_mx_table.png" width="800" />  
-<br><br>  
+<br> 
+ 
  
 - Select the **HPS Clocks** tab and keep all settings in the **Input Clocks** sub-tab at defaults.
 
@@ -64,15 +51,14 @@ This action opens the **HPS** configuration window.
 <br><br>  
 
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
-   - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to `80.0 MHz` 
-   - In the **HPS-to-FPGA User Clocks** section, check only the box for **Enable HPS-to-FPGA user 1 clock**
+   - In the **HPS-to-FPGA User Clocks** section, check only the box for **Enable HPS-to-FPGA user 0 clock**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/output_clocks_VM.png" width="500" />  
 <br><br>  
 
 - Select the **SDRAM** tab. 
    - In the **PHY Settings** sub-tab, set:    
-      - **Memory clock frequency** to `333.3 MHz`  
+      - **Memory clock frequency** to `400.0 MHz`  
       - **PLL reference clock frequency** to `25MHz`
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_phy_settings_VM.png" width="500" />  
@@ -84,12 +70,14 @@ This action opens the **HPS** configuration window.
    | Parameter | Setting |  
    |:--|:--|  
    | **Memory device speed grade** | 800.0 MHz |
-   | **Total interface width** | 32 (which will automatically update the Number of DQS groups to 4)| 
+   | **Total interface width** | 40 (which will automatically update the Number of DQS groups to )| 
    | **Row address width** | 15 | 
    | **Column address width** | 10 |   
-   | **Memory CAS latency setting** | 5 | 
-   | **ODT Rtt nominal value** | RZQ/6 |   
-   | **Memory write CAS latency setting** | 5 |
+   | **Memory CAS latency setting** | 3 | 
+   | **Output drive strength setting** | RZQ/7 |   
+   | **ODT Rtt nominal value** | RZQ/4 |   
+   | **Auto selfrefresh method** | Automatic |   
+   | **Memory write CAS latency setting** | 6 |
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_parameters_VM_rev03_hw.png" width="500" />  
 <br><br>  
