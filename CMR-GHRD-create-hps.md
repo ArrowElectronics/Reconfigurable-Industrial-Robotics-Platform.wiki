@@ -120,7 +120,6 @@ __Note:__ For this and future steps, all signals with possible connection paths 
 <br>  
 <br>  
 
-**[Next - Adding HDMI Display](**[Back to Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**  
-)**  
+**[Next - Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**   
 **[Back to Create the Project Framework](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-create-project)**  
 **[Back to GHRD Top](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Golden-Hardware-Reference-Design)** 
