@@ -35,30 +35,11 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections_VM.png" width="700" /> 
 
 
-## Add DIP Switch IP
-- Find the **PIO IP** in the IP Catalog. 
-- Double-click it to add it to the **System Contents**. 
-- Set the Width to `2` and the Direction to `Input`
-- Check both boxes in the **Edge capture register** section and set the **Edge Typ:** to **ANY**
-- Check the **Generate IRQ** box and set the **IRQ Type:** to **LEVEL**
-- Click **Finish**.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_VM.png" width="600" /> 
-
-- Rename it **dipsw_pio**. 
-- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
-- Double-Click in the Export column of **external_connections** and press the **enter** key
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_connections_VM.png" width="700" /> 
-
 
 ## Add LED IP
 -Find the **PIO IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to `2` and the Direction to **Output**
+- Set the Width to `8` and the Direction to **Output**
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_VM.png" width="600" /> 
@@ -75,7 +56,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 ## Add Push Button IP
 -Find the **PIO IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- Set the Width to **1** and the Direction to **Input**
+- Set the Width to **4** and the Direction to **Input**
 - Check the **Synchronously capture** boxe in the **Edge capture register** section and set the Edge Type to **FALLING**
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
 - Click **Finish**.
