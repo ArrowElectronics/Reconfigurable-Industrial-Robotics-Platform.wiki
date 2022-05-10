@@ -96,23 +96,20 @@ This action opens the **HPS** configuration window.
 - Click **Finish** in the bottom right corner of the window.
 
 In the **System Contents** tab do the following:
-- Rename the **clk_0** module to **sys_clk** by right-clicking the name -> Rename,
+- Remove the **clk_0** module by right-clicking the name -> Remove,
 - Rename the **hps_0** module to **sys_hps**, 
-- Double-click in the **memory** row **Export** column and call it **sys_hps_memory**,
-- Double-click in the **hps_io** row **Export** column and call it **sys_hps_hps_io**,
-- Double-click in the **h2f_reset** row **Export** column and call it **sys_hps_h2f_reset**,
-- Under **sys_clk** row, double-click the **Export** column in **clk_in** row and rename it **sys_clk**,
-- Still under **sys_clk**, double-click in **Export** column in **clk_in_reset** row and rename it **sys_rst**,
+- Double-click in the **memory** row **Export** column and call it **hps_ddr**,
+- Keep the **hps_io** name,
+- Double-click in the **i2c2_scl_in** row **Export** column and call it **i2c2_scl_in**,
+- Double-click in the **i2c2_clk** row **Export** column and call it **i2c2_clk**,
+- Double-click in the **i2c2** row **Export** column and call it **i2c2**,
+- Double-click in the **i2c3_scl_in** row **Export** column and call it **i2c3_scl_in**,
+- Double-click in the **i2c3_clk** row **Export** column and call it **i2c3_clk**,
+- Double-click in the **i2c3** row **Export** column and call it **i2c3**,
 - Form signal connections. \
 __Note:__ For this and future steps, all signals with possible connection paths are shown with light grey line segments. Each possible connection point is shown as an empty bubble at the vertex of the line segments. Form a connection by clicking on this bubble and then the line turns dark black to show the completed connection. Hover the mouse over the vertex to see the names of the signals of the connection. 
 
-   - Now connect the **sys_hps_h2f_user1_clock** to the following signals under the Hard Processor System **sys_hps**:
-      - **f2h_sdram0_clock** 
-      - **f2h_sdram1_clock**
-      - **f2h_sdram2_clock**
-      - **h2f_axi_clock**
-      - **f2h_axi_clock**
-      - **h2f_lw_axi_clock**
+   - Now connect the **sys_hps/h2f_user0_clock** to the **h2f_lw_axi_clock**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps_VM.png" width="700" />  
   
