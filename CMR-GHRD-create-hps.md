@@ -24,9 +24,11 @@ This action opens the **HPS** configuration window.
 
 - In the **FPGA Interfaces** tab, 
    - un-check all boxes.  
-   - In the **AXI Bridges** set the **FPGA-to-HPS interface width** and **HPS-to-FPGA interface width** to **Unused**.
+   - In the **AXI Bridges** set the **FPGA-to-HPS interface width** to 64-bit and **HPS-to-FPGA interface width** to **Unused**.
    - In the **FPGA-to-HPS SDRAM Interface** section:
-     - Use the `-` to remove the **f2h_sdram0**. 
+     - Set the **f2h_sdram0** Type to **Avalon-MM Bidirectional** with a width of 64. 
+
+- In the **Interrupts section**, check the box to **Enable FPGA-to-HPS interrupts**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/fpga_interfaces_VM.png" width="800" />  
 <br><br>  
