@@ -47,13 +47,17 @@ This action opens the **HPS** configuration window.
 <br> 
 
 - Scroll down to the bottom of the **Peripheral Pins** window until the **Peripheral Mux Table** is visible.  
-- Scroll the table to the right until the LOANIO column is visible and click the following pins:
+- Scroll the table to the right until the GPIO and LOANIO columns are visible and click the following pins:
+  - GPIO00
+  - GPIO09
+  - GPIO28
+  - GPIO37
   - LOANIO43
   - LOANIO57
   - LOANIO58
   - LOANIO61
 
-These pins are used for I2C2 and I2C3.
+These pins are used for some USB1, I2C2 and I2C3 signals.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_mx_table.png" width="800" />  
 
