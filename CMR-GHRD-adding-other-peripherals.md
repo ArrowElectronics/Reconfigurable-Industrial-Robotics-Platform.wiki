@@ -116,12 +116,9 @@ If there are no messages in red color (or error messages), do the following:
 - Optionally, close the [Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf) by clicking **Finish** in the lower right corner of the window.
 
 
-<br>  
-
 ***  
-<br>  
-<br>  
 
-**[ Next - Creating Top-Level Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)**  
-**[Back to Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**  
-**[Back to GHRD Top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)** 
+
+**[ Next - Creating Top-Level Design](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-create-top-level)**  
+**[Back to Adding Display IP](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-add-display)**  
+**[Back to GHRD Top](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Golden-Hardware-Reference-Design)** 
