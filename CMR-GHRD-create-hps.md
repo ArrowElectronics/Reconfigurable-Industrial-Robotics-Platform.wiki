@@ -45,7 +45,18 @@ This action opens the **HPS** configuration window.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins_VM.png" width="700" />  
 <br> 
- 
+
+- Scroll down to the bottom of the **Peripheral Pins** window until the **Peripheral Mux Table** is visible.  
+- Scroll the table to the right until the LOANIO column is visible and click the following pins:
+  - LOANIO43
+  - LOANIO57
+  - LOANIO58
+  - LOANIO61
+
+These pins are used for I2C2 and I2C3.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_mx_table.png" width="800" />  
+
  
 - Select the **HPS Clocks** tab and keep all settings in the **Input Clocks** sub-tab at defaults.
 
