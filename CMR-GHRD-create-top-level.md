@@ -18,12 +18,10 @@
  
 
 
-- Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" valign="middle" />. A % completion status can be observed in the bottom right corner of the Quartus window.
-  
-<br>  
+- Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" valign="middle" />. A % completion status can be observed in the bottom right corner of the Quartus window. 
 
 ***
-<br>  
+
 
 **[Next - Build Bootloader](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/Bootloader)**  
 **[Back to Making Connections in Platform Designer](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-finish-qsys)**  
