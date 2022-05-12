@@ -77,7 +77,7 @@ These pins are used for some USB1, I2C2 and I2C3 signals.
    - In the **PHY Settings** sub-tab, set:    
       - **Memory clock frequency** to `400.0 MHz`  
       - **PLL reference clock frequency** to `25MHz`
-      - **Supply Voltage** to 1.35V DDR3L
+      - **Supply Voltage** to `1.35V DDR3L`
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_phy_settings_VM.png" width="500" />  
 <br><br>  
