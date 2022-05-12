@@ -38,4 +38,4 @@ Create a directory where the hdl and linux repositories can be cloned from githu
 
 ---
 
-**[Next - Create Project Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/CMR-GHRD-create-project)**  
+**[Next - Create Project Framework](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-create-project)**  
