@@ -10,9 +10,9 @@ Files needed:
 
 | File | Description |
 | --- | --- |
-|system_top.v | top-level Verilog file |
-|CMR_system_assign.tcl| Pin Assignment |
-|system_constr.sdc | Timing Constraints |
+|dev_5cs.vhd | top-level Verilog file |
+|pin_constraints.tcl| Pin Assignment |
+|dev_5cs.sdc | Timing Constraints |
   
 ## Acquiring Source Files
 
