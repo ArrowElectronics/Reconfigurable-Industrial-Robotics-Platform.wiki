@@ -15,18 +15,16 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
    - Change the **outclk0** **Desired Frequency** to 148.5 MHz,
    - Click **Finish**.  
   
-<br>  
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_VM.png" width="500" />  
-  
-<br>  
-<br>  
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_VM.png" width="500" />   
+
   
 
 - Rename it in the System Contents tab to **hdmi_pll** by right click the name -> Rename,
-- Under **sys_hps**, connect its **refclk** port to the **h2f_user0_clock** spine,
-- Under **sys_hps**, connect its **reset** port to the **clk_reset** spine,  
+- Connect its **refclk** port to the **sys_hps/h2f_user0_clock** spine,
+- Connect its **reset** port to the **sys_hps/h2f_reset** spine,  
   
 <br>  
   
