@@ -127,16 +127,16 @@ In the **System Contents** tab do the following:
 - Form signal connections. \
 __Note:__ For this and future steps, all signals with possible connection paths are shown with light grey line segments. Each possible connection point is shown as an empty bubble at the vertex of the line segments. Form a connection by clicking on this bubble and then the line turns dark black to show the completed connection. Hover the mouse over the vertex to see the names of the signals of the connection. 
 
-   - Now connect the **sys_hps/h2f_user0_clock** to the **h2f_lw_axi_clock**
+   - Connect the **sys_hps/h2f_user0_clock** to the **f2h_sdram0_clock**
+   - Connect the **sys_hps/h2f_user0_clock** to the **f2h_axi_clock**
+   - Connect the **sys_hps/h2f_user0_clock** to the **h2f_lw_axi_clock**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps_VM.png" width="700" />  
   
-<br>  
-<br>  
+ 
 
 ***
-<br>  
-<br>  
+ 
 
 **[Next - Adding Display IP](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-add-display)**   
 **[Back to Create the Project Framework](https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/wiki/CMR-GHRD-create-project)**  
