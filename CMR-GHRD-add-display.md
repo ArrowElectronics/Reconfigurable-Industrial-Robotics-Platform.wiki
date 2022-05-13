@@ -41,21 +41,16 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
    - Check the __Features__ boxes for __Cyclic Transfer Support__ and __2D Transfer Support__, 
    - Check the __AXI Stream interface common configuration__ box for ___AXI Stream interface has TLAST___
    - Click __Finish__.  
-
-<br>  
   
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_dmac_VM.png" width="500" />  
   
-<br>  
-<br>  
-  
 
 - Rename it in the System Contents tab to __hdmi_dmac_0__ by right clicking the name -> **Rename**,
-- Under **sys_hps**, connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __h2f_user0_clock__ port. 
-- Under **sys_clk**, connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __clk_reset__ spine. 
-- Under **sys_hps**, connect its __s_axi__ bus to the __h2f_lw_axi_master__ port. 
-- Under **sys_hps**, connect its __interrupt_sender__ port to both the __f2h_irq0__ and __f2h_irq1__ ports.
-- Under **sys_hps**, connect is __m_src_axi__ bus to the __f2h_sdram0_data__ bus.
+- Connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __sys_hps/h2f_user0_clock__ port. 
+- Connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __sys_hps/h2f_reset__ spine. 
+- Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ port. 
+- Connect its __interrupt_sender__ port to both the __sys_hps/f2h_irq0__ and __sys_hps/f2h_irq1__ ports.
+- Connect is __m_src_axi__ bus to the __sys_hps/f2h_sdram0_data__ bus.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections_VM.png" width="800" /> 
 
