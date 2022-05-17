@@ -36,42 +36,6 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 
 
-## Add LED IP
--Find the **PIO IP** in the IP Catalog. 
-- Double-click it to add it to the **System Contents**. 
-- Set the Width to `8` and the Direction to **Output**
-- Click **Finish**.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_VM.png" width="600" /> 
-
-- Rename it **led_pio**. 
-- Connect its **clk** port to **sys_hps/h2f_user0_clock** spine. 
-- Connect its **reset** port to the **sys_hps/h2f_reset** spine. 
-- Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Double-Click in the Export column of **external_connections** and rename it **led_pio**
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_connections_VM.png" width="700" /> 
-
-
-## Add Push Button IP
--Find the **PIO IP** in the IP Catalog. 
-- Double-click it to add it to the **System Contents**. 
-- Set the Width to **4** and the Direction to **Input**
-- Check the **Synchronously capture** box in the **Edge capture register** section and set the Edge Type to **FALLING**
-- Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
-- Click **Finish**.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_VM.png" width="600" /> 
-
-- Rename it **button_pio**. 
-- Connect its **clk** port to **sys_hps/h2f_user0_clock** spine. 
-- Connect its **reset** port to the **sys_hps/h2f_reset** spine. 
-- Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
-- Double-Click in the Export column of **external_connections** and rename it **button_pio** key
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_connections_VM.png" width="700" /> 
-
 
 ## Assign Base Addresses and Interrupt Numbers
 
@@ -86,9 +50,6 @@ Interrupt numbers for each IP block are shown in the IRQ column inside an edit b
 | axi_hdmi_tx_0 | 0x000a_0000 | N/A |
 | sys_id | 0x0001_0000 | N/A |
 | jtag_uart | 0x0001_0010 | IRQ #0 |
-| led_pio | 0x0001_0040 | N/A |
-| button_pio | 0x0001_0020 | IRQ #1|    
-
 
 <br>  
 
@@ -99,9 +60,6 @@ Interrupt numbers for each IP block are shown in the IRQ column inside an edit b
    - Assign axi_hdmi_tx_0 to Base address 0x000a_0000
    - Assign sys_id to Base address 0x0001_0000
    - Assign jtag_uart to Base address 0x0001_0010 and IRQ #0
-   - Assign dipsw_pio to Base address 0x0001_0030 and IRQ #2
-   - Assign led_pio to Base address 0x0001_0040
-   - Assign button_pio to Base address 0x0001_0020 and IRQ #1  
 -->  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/base_address_VM.png" width="850" /> 
