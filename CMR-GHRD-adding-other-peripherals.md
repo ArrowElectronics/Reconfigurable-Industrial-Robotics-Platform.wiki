@@ -62,7 +62,7 @@ Interrupt numbers for each IP block are shown in the IRQ column inside an edit b
    - Assign jtag_uart to Base address 0x0001_0010 and IRQ #0
 -->  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/base_address_VM.png" width="850" /> 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/base_address_VM.png" width="850" /> 
 
 ## Conclude settings in Platform Designer
 
