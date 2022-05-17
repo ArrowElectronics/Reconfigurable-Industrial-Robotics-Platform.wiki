@@ -4,12 +4,12 @@
   
 
    - `Tools -> Platform Designer` menu, or 
-   - Click on its icon <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/qsys_symbol.png" width="30" valign="middle"/> 
+   - Click on its icon <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/qsys_symbol.png" width="30" valign="middle"/> 
 in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **unsaved.qsys**. 
 - Do a `File -> Save As …` to give it the name **system_bd.qsys**. This saves the file in the project folder .../quartus_project/.
 - When _Saving_ is done, click __Close__.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_bd_VM.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/system_bd_VM.png" width="800" /> 
 
 ### Add peripheral modules from the IP Catalog
 
@@ -17,7 +17,7 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **
 
 Either type `HPS` in the _IP Catalog_ search bar or, expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps_VM.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/add_hps_VM.png" width="800" />  
 <br><br>  
 
 This action opens the **HPS** configuration window.
@@ -30,8 +30,8 @@ This action opens the **HPS** configuration window.
 
 - In the **Interrupts section**, check the box to **Enable FPGA-to-HPS interrupts**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/fpga_interfaces_VM.png" width="800" />  
-<br><br>  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/fpga_interfaces_VM.png" width="800" />  
+<br> 
 
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
      | Controller | Pin | Setting | Mode | Setting |
@@ -43,7 +43,7 @@ This action opens the **HPS** configuration window.
      | UART Controller | _UART0 pin_ | `HPS I/O Set 2` | _UART0 mode_ | `No Flow Control` |  
      | I2C Controller | _I2C0 pin_ | `HPS I/O Set 1` | _I2C1 pin_ | `HPS I/O Set 0` | _I2C2 pin_ | `FPGA` | _I2C3 pin_ | `FPGA` | 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins_VM.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/peripheral_pins_VM.png" width="700" />  
 <br> 
 
 - Scroll down to the bottom of the **Peripheral Pins** window until the **Peripheral Mux Table** is visible.  
@@ -52,6 +52,19 @@ This action opens the **HPS** configuration window.
   - GPIO09
   - GPIO28
   - GPIO37
+  - GPIO40
+  - GPIO41
+  - GPIO42
+  - GPIO44
+  - GPIO48
+  - GPIO49
+  - GPIO50
+  - GPIO53
+  - GPIO54
+  - GPIO55
+  - GPIO56
+  - GPIO60
+  - GPIO62
   - LOANIO43
   - LOANIO57
   - LOANIO58
@@ -59,18 +72,18 @@ This action opens the **HPS** configuration window.
 
 These pins are used for some USB1, I2C2 and I2C3 signals.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_mx_table.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/peripheral_mx_table.png" width="800" />  
 
  
 - Select the **HPS Clocks** tab and keep all settings in the **Input Clocks** sub-tab at defaults.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/input_clocks_VM.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/input_clocks_VM.png" width="500" />  
 <br><br>  
 
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
    - In the **HPS-to-FPGA User Clocks** section, check only the box for **Enable HPS-to-FPGA user 0 clock**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/output_clocks_VM.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/output_clocks_VM.png" width="500" />  
 <br><br>  
 
 - Select the **SDRAM** tab. 
@@ -79,7 +92,7 @@ These pins are used for some USB1, I2C2 and I2C3 signals.
       - **PLL reference clock frequency** to `25MHz`
       - **Supply Voltage** to `1.35V DDR3L`
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_phy_settings_VM.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/sdram_phy_settings_VM.png" width="500" />  
 <br><br>  
 
 - Select the **Memory Parameters** sub-tab and set the following:  
@@ -97,18 +110,18 @@ These pins are used for some USB1, I2C2 and I2C3 signals.
    | **Auto selfrefresh method** | Automatic |   
    | **Memory write CAS latency setting** | 6 |
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_parameters_VM_rev03_hw.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/sdram_memory_parameters_VM_rev03_hw.png" width="500" />  
 <br><br>  
 
 - Select the **Memory Timing** sub-tab and set the values as shown in the figure below:
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_timing_VM.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/sdram_memory_timing_VM.png" width="500" />  
 <br><br>  
 
 - Select the **Board Settings** sub-tab. 
    - In the **Board Skews** section change the setting to match the figure below:
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_board_settings_VM.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/sdram_board_settings_VM.png" width="500" />  
 <br><br>  
 
 - Click **Finish** in the bottom right corner of the window.
@@ -131,7 +144,7 @@ __Note:__ For this and future steps, all signals with possible connection paths 
    - Connect the **sys_hps/h2f_user0_clock** to the **f2h_axi_clock**
    - Connect the **sys_hps/h2f_user0_clock** to the **h2f_lw_axi_clock**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps_VM.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/ghrd_images/sys_hps_VM.png" width="700" />  
   
  
 
