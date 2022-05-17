@@ -31,7 +31,8 @@ This action opens the **HPS** configuration window.
 - In the **Interrupts section**, check the box to **Enable FPGA-to-HPS interrupts**.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/fpga_interfaces_VM.png" width="800" />  
-<br> 
+
+<br><br>
 
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
      | Controller | Pin | Setting | Mode | Setting |
@@ -41,7 +42,8 @@ This action opens the **HPS** configuration window.
      | SD/MMC Controller | _SDIO pin_ | `HPS I/O Set 0` | _SDIO mode_ | `4-bit Data` |  
      | USB Controller | _USB1 pin_ | `HPS I/O Set 0` | _USB1 PHY interface mode_ | `SDR with PHY clock output mode` |  
      | UART Controller | _UART0 pin_ | `HPS I/O Set 2` | _UART0 mode_ | `No Flow Control` |  
-     | I2C Controller | _I2C0 pin_ | `HPS I/O Set 1` | _I2C1 pin_ | `HPS I/O Set 0` | _I2C2 pin_ | `FPGA` | _I2C3 pin_ | `FPGA` | 
+     | I2C Controller | _I2C0 pin_ | `HPS I/O Set 1` | _I2C1 pin_ | `HPS I/O Set 0`  
+     | I2C Controller |_I2C2 pin_ | `FPGA` | _I2C3 pin_ | `FPGA` |
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/peripheral_pins_VM.png" width="700" />  
 <br> 
@@ -70,7 +72,7 @@ This action opens the **HPS** configuration window.
   - LOANIO58
   - LOANIO61
 
-These pins are used for some USB1, I2C2 and I2C3 signals.
+These pins are used for HPS_GPIO and HPS_LOANIO signals.
 
 <img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/peripheral_mx_table.png" width="800" />  
 
@@ -144,7 +146,7 @@ __Note:__ For this and future steps, all signals with possible connection paths 
    - Connect the **sys_hps/h2f_user0_clock** to the **f2h_axi_clock**
    - Connect the **sys_hps/h2f_user0_clock** to the **h2f_lw_axi_clock**
 
-<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/ghrd_images/sys_hps_VM.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/sys_hps_VM.png" width="700" />  
   
  
 
