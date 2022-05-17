@@ -12,7 +12,7 @@
 
 - Set the project’s working directory to __/home/soceds/najiCMR/quartus_project__ . Set the project name to be **system_top**, and click **Next**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/project_name.png" width="700" />  
   
 - On the next screen select **Empty project** and click **Next**.  
 
@@ -20,7 +20,7 @@
 
   ___Note:___ _Only the `.vhd` file may be visible.  In the File Name category, select __All Files__ to see all files._  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_files2.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/add_files2.png" width="700" />  
 <br>    
 
 - click **Next** to add files.  
@@ -28,18 +28,18 @@
 
 - On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SX Extended Features](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf) SoC** devices to arrive at the **5CSXFC5C6U23I7** and select it. Then click **Next**, then **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection3.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/device_selection3.png" width="700" />  
 <br><br>  
 
 <!--
 - Add the Analog Devices&reg; libraries to [Quartus Prime](https://www.youtube.com/watch?v=Ah6XQUHTumo)
    - In Quartus, click the __Assignments__ drop-down menu and select __Settings__
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/assignment_settings1.png" width="300" />
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/assignment_settings1.png" width="300" />
 
    - Select the ___IP Catalog Search Locations___ in the left margin under the ___IP Settings___
    - In both panes, type __/home/soceds/datastorm_daq/hdl/library/**/*__ and Click the __Add__ button, as shown below.
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/IP_search_path3.png" width="700" />  
-<br><br>  
+<img src="https://github.com/ArrowElectronics/Reconfigurable-Industrial-Robotics-Platform/blob/main/GHRD_images/IP_search_path3.png" width="700" />  
+<br>
 
    - Click __OK__.
 <br>  
