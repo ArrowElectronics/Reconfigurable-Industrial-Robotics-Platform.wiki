@@ -43,18 +43,17 @@ This will build cmr.bin, which you can copy to the SD card to load onto the dev 
 
         $ ~/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh
 
-  
-This will actually build 4 components that are required to boot.
+  ```
+   cd ~/najiCMR/quartus_project 
+   make
+```
+
+This will build the preloader required to boot.
 
 | Name | Description |
 |:----|:----|
-|output_files/dev_5cs.rbf|FPGA bitstream file|
-|software/preloader/preloader-mkpimage.bin | Preloader executable |
-| software/preloader/uboot-socfpga/u-boot.img | u-boot executable |
-| software/preloader/ubootenv.bin | u-boot environment |
-
-As the preloader is responsible for configuring the FPGA IO pins, you will need to update this image if you change any IO assignments. You will only need to rebuild uboot if you are adding functionality to it. The same is true for the ubootenv target, the default setup will load cmr.bin from the FAT filesystem. If you change the executable name or want to change other boot settings, this target will update the binary uboot environment file, which you can reload onto the sd card.
-
+|output_files/system_top.rbf|FPGA bitstream file|
+| software/spl_bsp/preloader-mkpimage.bin | Preloader executable |
 
    
 ***  
